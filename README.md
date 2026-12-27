@@ -17,7 +17,9 @@ Settings are optional: copy `.env.example` to `.env.local` to change them. Never
 
 ## Put it online
 
-The site needs a server that runs Node.js: `npm run build`, then `npm start`. **GitHub Pages does not work**, because it only serves fixed files, and the live launches, satellites and ISS come from our own server.
+`render.yaml` holds all settings for [Render](https://render.com). Sign in there, choose **New > Blueprint**, pick this repository and confirm. It uses the smallest paid plan with a 1 GB disk. `LAUNCH_LIBRARY_API_KEY` may stay empty. After that, every push to `main` goes online by itself.
+
+For another host: the site needs a server that runs Node.js: `npm run build`, then `npm start`. **GitHub Pages does not work**, because it only serves fixed files, and the live launches, satellites and ISS come from our own server.
 
 That server needs a disk that survives restarts, set with `DATA_CACHE_DIR`. Our sources limit how often we may download, so the last good copy is kept there. On hosting without such a disk, replace `fileStore` in `src/lib/data/store.ts` first. See decision 9 in `docs/decisions.md`.
 

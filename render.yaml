@@ -1,0 +1,27 @@
+# Puts the site online at Render. See "Put it online" in README.md.
+services:
+  - type: web
+    name: apogee
+    runtime: node
+    plan: 0.5c-512mb
+    region: frankfurt
+    branch: main
+    buildCommand: npm ci --include=dev && npm run build
+    # Less memory than the 512 MB of this plan, so the server cleans up in time.
+    startCommand: node --max-old-space-size=360 node_modules/next/dist/bin/next start
+    # A page that needs no other service, so an outage elsewhere never stops the site.
+    healthCheckPath: /glossary
+    envVars:
+      # The version we test with.
+      - key: NODE_VERSION
+        value: 26.13.1
+      - key: DATA_CACHE_DIR
+        value: /var/data
+      - key: LAUNCH_LIBRARY_API_KEY
+        # Optional. Render asks for it; it may stay empty.
+        sync: false
+    # Keeps the last good copy of the live data through restarts.
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1

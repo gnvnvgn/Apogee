@@ -325,3 +325,10 @@ The user asked for the Roman page, and for a glossary and a launch list in the s
 - **Sunset is the start of the simulator.**
 - **Our own controls for the films.** They lie under the film. YouTube still shows the title for about three seconds after a start or a jump. Its rules do not allow us to cover that, so we do not.
 - **Places on planets have a ring that names what it marks.** The ring for the mountains under the sea was on Hawaii without saying so. Mauna Kea now zooms in on Hawaii, and the mountains under the sea show Iceland, where that ridge rises above the water.
+
+## 42. Ready for Render (27 December 2026)
+
+- **Why Render.** The site needs a server that keeps running and a disk that survives restarts (decision 9). Render offers both without changes to our code. Its free plan has no disk and sleeps after 15 minutes, so the live data would be downloaded too often. `render.yaml` holds the settings.
+- **The smallest paid plan is enough.** With 12 visitors at a time asking for pages, films and maps as fast as they could, the server stayed under 270 MB of the 512 MB.
+- **One server only.** A disk belongs to one server, so the site cannot be spread over several, and it is away for a moment during an update.
+- **No downloads during a build.** `/api/sky` waits for a real visitor. Before, a first build cut its downloads short and blocked them for 15 minutes.
