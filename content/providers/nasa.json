@@ -1,0 +1,52 @@
+{
+  "id": "nasa",
+  "kind": "provider",
+  "name": "NASA",
+  "summary": "NASA is the space agency of the United States.",
+  "explanation": [
+    "NASA explores space and studies Earth and aircraft. It has done so for more than 65 years, and has 20 centres and other sites across the United States.",
+    "It built the [[saturn-v|Saturn V]] Moon rocket and the [[space-shuttle|Space Shuttle]]. Its telescopes include [[hubble|Hubble]], [[webb|James Webb]] and [[roman|Roman]]. It is also one of the five agencies behind the [[iss|International Space Station]].",
+    "NASA also uses rockets built by companies. It works like a museum that hires a moving firm: the museum cares for the painting, and the firm brings the lorry. The Roman telescope, for example, flew on a [[falcon-heavy|Falcon Heavy]] from [[spacex|SpaceX]]."
+  ],
+  "facts": [
+    {
+      "label": "Country",
+      "value": "United States",
+      "source": 1
+    },
+    {
+      "label": "Centres and facilities",
+      "value": "20",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "About NASA",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/about/"
+    },
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    },
+    {
+      "title": "Space station facts and figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    },
+    {
+      "title": "Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

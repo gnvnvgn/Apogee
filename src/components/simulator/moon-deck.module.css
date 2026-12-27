@@ -1,0 +1,132 @@
+/* From Earth to the Moon, by way of a black screen. */
+.black {
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  background: #000;
+  text-align: center;
+}
+
+.black[data-phase="leaving"] {
+  opacity: 0;
+  pointer-events: none;
+  animation: dark 2.2s linear 2.7s forwards;
+}
+
+.black[data-phase="moon"] {
+  opacity: 0;
+  pointer-events: none;
+  animation: bright 2.4s linear backwards;
+}
+
+.black p:first-child {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-stretch: 112%;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.black p:last-child {
+  margin-top: 0.6rem;
+  color: var(--glow);
+  font-size: clamp(1.125rem, 1.6vw, 1.5rem);
+}
+
+/* Half an orbit goes by. */
+.dip {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  animation: bright 1.8s linear backwards;
+}
+
+@keyframes dark {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bright {
+  from {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .black > div {
+    animation: come 900ms var(--ease) 400ms backwards;
+  }
+
+  .walk i {
+    animation-duration: 26.6s;
+  }
+}
+
+@keyframes come {
+  from {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+}
+
+.walk h1 {
+  font-size: clamp(2rem, 3.6vw, 3.5rem);
+}
+
+.rocks {
+  fill: #9a968e;
+}
+
+.clear {
+  fill: none;
+  stroke: var(--good);
+  stroke-width: 4;
+}
+
+.craft {
+  fill: var(--glow);
+  stroke: var(--glow);
+  stroke-width: 2;
+}
+
+.sink {
+  color: var(--soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.stick:not([hidden]) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.stick button {
+  justify-content: center;
+  padding-inline: 0.25rem;
+  font-size: 0.9375rem;
+}
+
+.stick[hidden] {
+  display: none;
+}
+
+.real {
+  display: grid;
+  gap: 0.35rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--glow);
+  line-height: 1.45;
+}
+
+.real h2 {
+  font-size: 1.0625rem;
+}
+
+.real p:last-child {
+  color: var(--soft);
+  font-size: 0.9375rem;
+}

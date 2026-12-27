@@ -1,0 +1,48 @@
+{
+  "id": "rideshare",
+  "kind": "term",
+  "name": "Rideshare launch",
+  "matches": ["mission:Dedicated Rideshare"],
+  "summary": "A rideshare is a launch that several satellites share.",
+  "explanation": [
+    "A small [[satellite]] does not need a whole large [[rocket]]. So its owners can buy one place on a rocket that carries many. The price is split, as it is on a bus.",
+    "The catch is also the same as on a bus. The rocket leaves at a fixed time and goes to one area, and everyone has to accept that. Owners who need a special [[orbit]] or date may choose a small rocket of their own, such as [[electron|Electron]].",
+    "Many passengers are CubeSats, satellites built from standard blocks of 10 by 10 by 10 centimetres. One flight of India's [[pslv|PSLV]] carried 104 satellites."
+  ],
+  "facts": [
+    {
+      "label": "Smallest CubeSat unit",
+      "value": "10 × 10 × 10 cm",
+      "source": 3
+    },
+    {
+      "label": "PSLV flight C37",
+      "value": "104 satellites",
+      "source": 4
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "Electron",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/launch/electron/"
+    },
+    {
+      "title": "What are SmallSats and CubeSats?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/what-are-smallsats-and-cubesats/"
+    },
+    {
+      "title": "PSLV",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/PSLV_CON.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,63 @@
+{
+  "telescopes": [
+    {
+      "id": "hubble",
+      "name": "Hubble",
+      "hook": "A sharp view above the air",
+      "since": "1990",
+      "mirror": 2.4,
+      "place": "In orbit around Earth, about 483 km up",
+      "light": "Visible, ultraviolet and some infrared light",
+      "good": "Sharp pictures in the colours we can see, and more",
+      "pictures": "https://science.nasa.gov/mission/hubble/multimedia/hubble-images/",
+      "sources": [
+        {
+          "title": "About Hubble",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/"
+        }
+      ]
+    },
+    {
+      "id": "webb",
+      "name": "James Webb",
+      "hook": "The first galaxies, in infrared",
+      "since": "2021",
+      "mirror": 6.5,
+      "place": "Near L2, 1.5 million km from Earth",
+      "light": "Infrared light",
+      "good": "Very distant galaxies, and stars that form inside dust",
+      "pictures": "https://science.nasa.gov/mission/webb/multimedia/images/",
+      "sources": [
+        {
+          "title": "Webb fact sheet",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/webb/fact-sheet/"
+        }
+      ]
+    },
+    {
+      "id": "roman",
+      "name": "Roman",
+      "hook": "The big picture",
+      "since": "2026",
+      "mirror": 2.4,
+      "place": "Near L2, 1.5 million km from Earth",
+      "light": "Visible and infrared light",
+      "good": "Very wide pictures, with at least 100 times more sky than Hubble's",
+      "pictures": "https://science.nasa.gov/mission/roman-space-telescope/images/",
+      "sources": [
+        {
+          "title": "Roman observatory",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-observatory/"
+        },
+        {
+          "title": "Roman frequently asked questions",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+        }
+      ]
+    }
+  ]
+}

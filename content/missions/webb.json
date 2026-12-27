@@ -1,0 +1,47 @@
+{
+  "id": "webb",
+  "kind": "mission",
+  "name": "James Webb Space Telescope",
+  "summary": "Webb is a large space telescope that sees heat-like light from very distant galaxies.",
+  "explanation": [
+    "Webb was launched on 25 December 2021 on an Ariane 5 [[rocket]] from French Guiana. NASA calls it the largest telescope ever placed in space. It was too big for the rocket, so it was folded up like origami and opened out on the way.",
+    "It sees [[infrared]] light, which we feel as heat. Webb must therefore stay very cold. A shield with five layers keeps it in the shade. The whole telescope is nearly as big as a tennis court.",
+    "Webb does not circle Earth. It stays near a point called [[lagrange-point|L2]], 1.5 million kilometres away. Its goal is to see galaxies as they were more than 13.5 billion years ago. [[nasa|NASA]], [[esa|ESA]] and Canada's space agency built it together."
+  ],
+  "facts": [
+    {
+      "label": "Launched",
+      "value": "25 December 2021",
+      "source": 1
+    },
+    {
+      "label": "Distance from Earth",
+      "value": "1.5 million km",
+      "source": 1
+    },
+    {
+      "label": "Sunshield",
+      "value": "5 layers",
+      "source": 2
+    },
+    {
+      "label": "Mirror",
+      "value": "18 segments",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "James Webb Space Telescope",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/"
+    },
+    {
+      "title": "About Webb",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/about-overview/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

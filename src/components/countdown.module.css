@@ -1,0 +1,47 @@
+.clock {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem clamp(0.75rem, 2vw, 2rem);
+}
+
+.clock .part {
+  display: grid;
+}
+
+/* A rough time reads as a sentence: "In about 2 hours". */
+.rough {
+  font-size: var(--size-title);
+  font-weight: 600;
+}
+
+.figure {
+  color: var(--flare);
+  font-size: var(--size-figure);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 0.9;
+}
+
+.passed {
+  max-width: 34ch;
+  font-size: var(--size-title);
+  font-weight: 600;
+}
+
+.digit {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .digit {
+    animation: roll var(--move) var(--ease);
+  }
+
+  @keyframes roll {
+    from {
+      opacity: 0;
+      transform: translateY(0.22em);
+    }
+  }
+}

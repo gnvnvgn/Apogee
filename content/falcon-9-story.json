@@ -1,0 +1,240 @@
+{
+  "id": "falcon-9",
+  "title": "Falcon 9, up and back in ten minutes",
+  "intro": "On 21 December 2015 a [[falcon-9|Falcon 9]] took 11 small satellites towards [[orbit]]. Then its lower part turned round, flew back to Florida and landed standing up. No rocket had done that on a satellite launch before.",
+  "introSources": [1, 3],
+  "light": "night",
+  "stagesTitle": "One part goes on, one part comes back",
+  "stagesIntro": "A Falcon 9 has two [[stage|stages]]: two rockets stacked on top of each other. This story follows the lower one.",
+  "stagesSources": [1],
+  "stages": [
+    {
+      "part": "first",
+      "name": "First stage",
+      "text": "The lower part, 47 metres tall, with nine engines. It does the heavy pushing at the start. This is the part that lands.",
+      "sources": [1, 3]
+    },
+    {
+      "part": "second",
+      "name": "Second stage",
+      "text": "The upper part, with one engine. It carries the satellites the rest of the way to orbit.",
+      "sources": [1]
+    },
+    {
+      "part": "nose",
+      "name": "Nose cone",
+      "text": "The [[fairing]] is a shell around the satellites. On this flight it was due to come off about three minutes after lift-off.",
+      "sources": [2]
+    }
+  ],
+  "beats": [
+    {
+      "id": "lift-off",
+      "title": "Lift-off",
+      "status": "Lift-off",
+      "zone": "sky",
+      "state": "lift-off",
+      "time": "0 seconds",
+      "height": 0,
+      "speed": 0,
+      "text": [
+        "It is 8:29 in the evening in Florida. All nine engines are burning, and the Falcon 9 leaves the ground.",
+        "On top are 11 satellites, each about the size of a small fridge. They will pass on messages and help to track ships."
+      ],
+      "sources": [1]
+    },
+    {
+      "id": "pressure",
+      "title": "The hardest moment for the rocket",
+      "status": "Max Q",
+      "zone": "sky",
+      "state": "pressure",
+      "time": "About 1 minute",
+      "timePlanned": true,
+      "text": [
+        "The rocket goes faster and faster, but the air around it is still thick. Now the air pushes back hardest.",
+        "Cycle into a strong wind and you feel the same thing, only much weaker. Engineers call this moment \"max Q\"."
+      ],
+      "sources": [2]
+    },
+    {
+      "id": "separation",
+      "title": "The two parts split",
+      "status": "Split",
+      "zone": "edge",
+      "state": "separation",
+      "time": "2 minutes 24 seconds",
+      "timePlanned": true,
+      "height": 80,
+      "speed": 6000,
+      "text": [
+        "The nine engines stop, and the first stage lets go. A few seconds later the engine of the second stage lights. It takes the satellites on to orbit.",
+        "Until now, a used first stage usually fell into the ocean and was lost. This one still has some fuel left, and a plan."
+      ],
+      "sources": [1, 2, 3]
+    },
+    {
+      "id": "turn",
+      "title": "The U-turn",
+      "status": "U-turn",
+      "zone": "edge",
+      "state": "turn",
+      "time": "About 4 minutes",
+      "timePlanned": true,
+      "text": [
+        "The stage is racing away from the coast, so it has to turn round. Small jets of nitrogen gas swing it about.",
+        "Then three of its engines light again. They cancel its speed away from land and push it back towards Florida. All this time it keeps climbing."
+      ],
+      "sources": [2, 3, 5]
+    },
+    {
+      "id": "top",
+      "title": "The highest point",
+      "status": "Highest point",
+      "zone": "orbit",
+      "state": "top",
+      "time": "Between 4 and 8 minutes",
+      "timePlanned": true,
+      "height": 200,
+      "basis": "planned",
+      "text": [
+        "The engines are off. Like a ball thrown into the air, the stage slows down, reaches its highest point and starts to fall.",
+        "It is in space, but not in orbit. To stay up, it would have to fly sideways at about 27,000 kilometres an hour, like the [[iss|space station]]."
+      ],
+      "sources": [2, 4, 5]
+    },
+    {
+      "id": "re-entry",
+      "title": "Braking before the thick air",
+      "status": "Braking",
+      "zone": "edge",
+      "state": "re-entry",
+      "time": "About 8 minutes",
+      "timePlanned": true,
+      "hot": true,
+      "text": [
+        "The stage falls tail first, faster than sound. Three engines light again to slow it down as it comes back into the air.",
+        "Four fins near the top steer it. They look like metal grids, and they tilt to guide the stage towards its landing spot."
+      ],
+      "sources": [1, 2, 3]
+    },
+    {
+      "id": "landing",
+      "title": "Standing on the ground again",
+      "status": "Landing",
+      "zone": "sky",
+      "state": "landing",
+      "time": "About 10 minutes",
+      "height": 0,
+      "speed": 0,
+      "text": [
+        "One engine lights for the last time. Seconds before the landing, four legs fold out. The stage slows to a stop just as it touches the ground.",
+        "It stands about 9 kilometres from the place where it took off. A loud bang rolls over the coast, because the stage came down faster than sound."
+      ],
+      "sources": [1, 4, 7]
+    }
+  ],
+  "facts": [
+    {
+      "value": "200",
+      "unit": "km",
+      "label": "The highest point of the first stage, as planned",
+      "sources": [2, 4, 5]
+    },
+    {
+      "value": "6,000",
+      "unit": "km an hour",
+      "label": "Speed when the two parts split",
+      "sources": [1, 2, 3]
+    },
+    {
+      "value": "10",
+      "unit": "minutes",
+      "label": "Roughly how long the first stage was away",
+      "sources": [1, 4, 7]
+    },
+    {
+      "value": "9",
+      "unit": "engines",
+      "label": "On the first stage. One was enough to land",
+      "sources": [1]
+    },
+    {
+      "value": "11",
+      "unit": "satellites",
+      "label": "On their way to orbit in one launch",
+      "sources": [1]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Planned times",
+      "text": "Times marked \"planned\" come from the timeline SpaceX gave out before the launch. Reports put the landing nine or ten minutes after lift-off."
+    },
+    {
+      "title": "Height and speed",
+      "text": "The height and speed at the split come from news reports and are rounded. Elon Musk of SpaceX named a lower speed that evening: 5,000 kilometres an hour. The highest point is what SpaceX expected during its live broadcast."
+    },
+    {
+      "title": "What we do not know",
+      "text": "We found no full table of measured figures for this flight. For three steps we found no height we could trust, so we give none, and the background colour there is our estimate."
+    },
+    {
+      "title": "The drawings",
+      "text": "They are our own and simplified. They are not at one scale, and the angles are not measured. Names and flags are drawn because they were on the real rocket. Apogee has no link with SpaceX."
+    }
+  ],
+  "noteSources": [1, 2, 3, 4, 7],
+  "next": [
+    {
+      "title": "The satellites",
+      "text": "About 15 to 20 minutes after lift-off the second stage let go of all 11 satellites."
+    },
+    {
+      "title": "The rocket",
+      "text": "The stage that landed was put on show in August 2016, outside the SpaceX offices in Hawthorne, California."
+    },
+    {
+      "title": "Flying again",
+      "text": "On 30 March 2017 another used first stage flew for a second time. Read more about the [[falcon-9|Falcon 9]] and about [[reusable-rocket|rockets that fly again]]."
+    }
+  ],
+  "nextSources": [3, 4, 6],
+  "sources": [
+    {
+      "title": "Round-trip rocket flight gives SpaceX a trifecta of successes",
+      "publisher": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2015/12/22/round-trip-rocket-flight-gives-spacex-a-trifecta-of-successes/"
+    },
+    {
+      "title": "ORBCOMM-2 press kit",
+      "publisher": "SpaceX, copy at the Internet Archive",
+      "url": "https://web.archive.org/web/20151223213343/http://www.spacex.com/sites/spacex/files/spacex_orbcomm_press_kit_final2.pdf"
+    },
+    {
+      "title": "SpaceX puts historic flown rocket on permanent display",
+      "publisher": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2016/08/20/spacex-puts-historic-flown-rocket-on-permanent-display/"
+    },
+    {
+      "title": "SpaceX Falcon 9 returns to flight, sticks landing",
+      "publisher": "The Planetary Society",
+      "url": "https://www.planetary.org/articles/20151221-spacex-rtf-sticks-landing"
+    },
+    {
+      "title": "Background on tonight's launch",
+      "publisher": "SpaceX, copy at the Internet Archive",
+      "url": "https://web.archive.org/web/20170308172650/http://www.spacex.com/news/2015/12/21/background-tonights-launch"
+    },
+    {
+      "title": "SpaceX flies rocket for second time",
+      "publisher": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2017/03/31/spacex-flies-rocket-for-second-time-in-historic-test-of-cost-cutting-technology/"
+    },
+    {
+      "title": "SpaceX returns to flight with OG2, nails historic core return",
+      "publisher": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2015/12/spacex-rtf-core-return-attempt-og2/"
+    }
+  ]
+}

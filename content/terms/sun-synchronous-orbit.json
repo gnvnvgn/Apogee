@@ -1,0 +1,33 @@
+{
+  "id": "sun-synchronous-orbit",
+  "kind": "term",
+  "name": "Sun-synchronous orbit",
+  "matches": ["orbit:Sun-Synchronous Orbit"],
+  "summary": "A Sun-synchronous orbit passes over each place at the same local time every day.",
+  "explanation": [
+    "Imagine taking a photo of your garden every day at noon. The shadows always look alike, so any change you see is a real change: a new plant, or a missing one.",
+    "A Sun-synchronous [[orbit]] does this for the whole Earth. It is a special [[polar-orbit|polar orbit]]. A [[satellite]] in it might pass over Paris at noon every day. Scientists can then compare pictures over weeks or years, to follow forests, ice, floods or cities.",
+    "These satellites usually fly 600 to 800 kilometres up. At 800 kilometres, they travel at about 7.5 kilometres per second."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "usually 600 to 800 km",
+      "source": 1
+    },
+    {
+      "label": "Speed at 800 km",
+      "value": "about 7.5 km per second",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

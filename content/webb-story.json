@@ -1,0 +1,226 @@
+{
+  "launched": "2021-12-25T12:20:00Z",
+  "title": "Webb sees the first galaxies",
+  "intro": "The largest [[space-telescope|space telescope]] ever launched does not see ordinary light. It sees [[infrared]] light, which we feel as heat.",
+  "introSources": [1],
+  "whole": "The sunshield is 21 metres long and 14 metres wide, about as big as a tennis court.",
+  "wholeSources": [3],
+  "newest": {
+    "label": "See the latest pictures at NASA",
+    "url": "https://science.nasa.gov/mission/webb/multimedia/images/"
+  },
+  "parts": [
+    {
+      "part": "mirror",
+      "name": "Golden mirror",
+      "text": "18 pieces work as one mirror of 6.5 metres. A very thin layer of gold makes it better at reflecting infrared light.",
+      "sources": [2]
+    },
+    {
+      "part": "helper",
+      "name": "Small mirror",
+      "text": "This round mirror is 74 centimetres wide and stands on three arms. It catches the light from the golden mirror and sends it to the instruments.",
+      "sources": [2, 9]
+    },
+    {
+      "part": "shield",
+      "name": "Sunshield",
+      "text": "Five layers, each thinner than a human hair. They keep out the heat of the Sun, Earth and Moon, like a giant parasol.",
+      "sources": [3]
+    },
+    {
+      "part": "instruments",
+      "name": "Instruments",
+      "text": "Four instruments take pictures and split light into its colours. One of them can study up to 100 objects at the same time.",
+      "sources": [4, 1]
+    },
+    {
+      "part": "panels",
+      "name": "Solar panel",
+      "text": "It turns sunlight into electricity. It opened by itself, soon after Webb let go of its rocket.",
+      "sources": [5, 12]
+    },
+    {
+      "part": "antenna",
+      "name": "Antenna",
+      "text": "It sends Webb's data to large dishes in Australia, Spain and California, up to twice a day.",
+      "sources": [6]
+    }
+  ],
+  "unfoldingTitle": "Unfolding like origami",
+  "unfolding": [
+    {
+      "id": "pallets",
+      "date": "28 December 2021",
+      "title": "Two frames swing down",
+      "text": "Webb was folded up to fit in its rocket. The frames hold the packed sunshield. Lowering each one took about 20 minutes.",
+      "sources": [7, 5]
+    },
+    {
+      "id": "booms",
+      "date": "31 December 2021",
+      "title": "The sunshield spreads out",
+      "text": "Two long arms slid out to the sides and pulled the sunshield into the shape of a kite.",
+      "sources": [8]
+    },
+    {
+      "id": "tight",
+      "date": "4 January 2022",
+      "title": "Five layers are pulled tight",
+      "text": "Now there is a gap between the layers. The sunshield is ready.",
+      "sources": [10]
+    },
+    {
+      "id": "helper",
+      "date": "5 January 2022",
+      "title": "The small mirror swings out",
+      "text": "Its three arms unfold in front of the place where the golden mirror will be.",
+      "sources": [9]
+    },
+    {
+      "id": "wings",
+      "date": "8 January 2022",
+      "title": "The golden mirror is complete",
+      "text": "The two sides of the mirror close, and the last one locks. The large pieces are all in place.",
+      "sources": [11]
+    }
+  ],
+  "trip": {
+    "title": "Straight to its place",
+    "km": 1500000,
+    "moonKm": 384400,
+    "arrived": "Arrived on 24 January 2022",
+    "text": "Webb went there without first circling Earth. It flies around [[lagrange-point|L2]], almost four times as far away as the Moon.",
+    "sources": [13, 6, 5, 14]
+  },
+  "cold": {
+    "title": "Hot below, cold above",
+    "text": "Webb looks for faint heat from far away. To do that it must be very cold itself. Each layer of the sunshield is cooler than the one before.",
+    "hot": 85,
+    "cold": -233,
+    "hotLabel": "on the side of the Sun",
+    "coldLabel": "on the side of the mirror",
+    "note": "The two temperatures are NASA's approximate figures. The figure that counts down between them, and the colours of the layers, only show that it gets colder. In our model the layers are further apart than in reality.",
+    "sources": [3, 1]
+  },
+  "dust": {
+    "title": "Look through the dust",
+    "text": "New stars form inside clouds of dust. The dust stops ordinary light, but infrared light can get through.",
+    "before": "Visible light",
+    "after": "Infrared light",
+    "control": "Move the line between visible and infrared light",
+    "note": "This is our own drawing of a made-up cloud, not a photo. The effect is real. People cannot see infrared light, so scientists give it colours that we can see.",
+    "sources": [4, 15, 16]
+  },
+  "goalsTitle": "Looking far back in time",
+  "goals": [
+    {
+      "value": "13.5 billion years",
+      "label": "is how far back Webb can look. Light takes that long to reach us",
+      "sources": [4]
+    },
+    {
+      "value": "280 million years",
+      "label": "after the Big Bang: so early do we see galaxy MoM-z14, the most distant one found",
+      "sources": [12]
+    },
+    {
+      "value": "20 years",
+      "label": "or more: so long the fuel can last",
+      "sources": [12]
+    }
+  ],
+  "goalsNote": "NASA's page with the most distant galaxy was updated in December 2026. A newer record is always possible.",
+  "end": {
+    "title": "See what Webb sees",
+    "text": "The first colour pictures came out in July 2022. NASA still adds new ones.",
+    "link": {
+      "label": "Look at Webb's pictures at NASA",
+      "url": "https://science.nasa.gov/mission/webb/multimedia/images/"
+    },
+    "name": "The telescope is named after James Webb, who led NASA from 1961 to 1968.",
+    "sources": [15, 1]
+  },
+  "sources": [
+    {
+      "title": "About Webb",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/about-overview/"
+    },
+    {
+      "title": "Webb's mirrors",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+    },
+    {
+      "title": "Webb's sunshield",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/webbs-sunshield/"
+    },
+    {
+      "title": "Webb fact sheet",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/fact-sheet/"
+    },
+    {
+      "title": "Webb's deployment",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/deployment/"
+    },
+    {
+      "title": "Webb's orbit",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/orbit/"
+    },
+    {
+      "title": "Sunshield frames lowered, 28 December 2021",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/webb/2021/12/28/aft-sunshield-pallet-deployed/"
+    },
+    {
+      "title": "Sunshield takes shape, 31 December 2021",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/webb/2021/12/31/with-webbs-mid-booms-extended-sunshield-takes-shape/"
+    },
+    {
+      "title": "Small mirror in place, 5 January 2022",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/webb/2022/01/05/secondary-mirror-deployment-confirmed/"
+    },
+    {
+      "title": "Sunshield fully deployed, 4 January 2022",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/webb/2022/01/04/webb-team-tensions-fifth-layer-sunshield-fully-deployed/"
+    },
+    {
+      "title": "Mirror complete, 8 January 2022",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/webb/2022/01/08/primary-mirror-wings-deployed-all-major-deployments-complete/"
+    },
+    {
+      "title": "Webb frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/faqs-full/"
+    },
+    {
+      "title": "Webb arrives at L2, 24 January 2022",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/webb/2022/01/24/orbital-insertion-burn-a-success-webb-arrives-at-l2/"
+    },
+    {
+      "title": "Moon facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "title": "Webb mission timeline",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/webb-mission-timeline/"
+    },
+    {
+      "title": "Hubble frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/faqs/"
+    }
+  ]
+}

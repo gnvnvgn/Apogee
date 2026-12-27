@@ -1,0 +1,42 @@
+{
+  "id": "edge-of-space",
+  "kind": "term",
+  "name": "The edge of space",
+  "summary": "Space has no sharp edge, but many scientists place it 100 kilometres above the ground.",
+  "explanation": [
+    "If you could drive straight up at motorway speed, you would reach space in about an hour. The air does not suddenly stop. It gets thinner and thinner, like the sound of a train moving away.",
+    "To have a clear line, many scientists use the Kármán line, 100 kilometres up. On the way up you pass through layers of air. Our weather happens in the lowest, up to about 12 kilometres. Then comes the stratosphere, up to about 50. The mesosphere follows, where most shooting stars burn up.",
+    "Apogee uses these heights too. The background colour of a page or scene shows how high up you are."
+  ],
+  "facts": [
+    {
+      "label": "Kármán line",
+      "value": "100 km",
+      "source": 1
+    },
+    {
+      "label": "Weather layer",
+      "value": "up to about 12 km",
+      "source": 1
+    },
+    {
+      "label": "Stratosphere",
+      "value": "about 12 to 50 km",
+      "source": 1
+    },
+    {
+      "label": "Mesosphere",
+      "value": "about 50 to 80 km",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Earth's atmosphere: a multi-layered cake",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

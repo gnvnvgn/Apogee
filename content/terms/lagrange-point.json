@@ -1,0 +1,43 @@
+{
+  "id": "lagrange-point",
+  "kind": "term",
+  "name": "Lagrange point",
+  "matches": ["orbit:Sun-Earth L2"],
+  "summary": "A Lagrange point is a parking spot in space where gravity helps a spacecraft keep its place.",
+  "explanation": [
+    "Two large objects, such as the Sun and Earth, both pull on a spacecraft. In five special places those pulls balance with the spacecraft's motion. There it can keep pace with Earth using very little fuel. These places are named L1 to L5, after the mathematician Joseph-Louis Lagrange.",
+    "L2 is the favourite for telescopes. It lies about 1.5 million kilometres from Earth, on the side away from the Sun. That is roughly four times as far as the Moon. The Sun, Earth and Moon are all on the same side there. One shield can block them all, like a parasol.",
+    "[[webb|Webb]] and [[roman|Roman]] both circle around L2."
+  ],
+  "facts": [
+    {
+      "label": "Number of points",
+      "value": "5",
+      "source": 1
+    },
+    {
+      "label": "Distance of L1 and L2",
+      "value": "about 1.5 million km",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "What are Lagrange points?",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/solar-system/resources/faq/what-are-lagrange-points/"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Roman arrives at L2, 11 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

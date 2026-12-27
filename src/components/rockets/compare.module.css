@@ -1,0 +1,88 @@
+.compare {
+  display: grid;
+  gap: 2rem clamp(1.5rem, 5vw, 5rem);
+}
+
+@media (width >= 48rem) {
+  .compare {
+    grid-template-columns: minmax(16rem, 1fr) 2fr;
+  }
+}
+
+.choices {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.choices label {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.choices select {
+  min-height: 2.75rem;
+  max-width: 22rem;
+  padding: 0 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.45);
+  border-radius: 999px;
+  background: #0a1626;
+  color-scheme: dark;
+  color: var(--ink);
+  font: inherit;
+}
+
+.result {
+  /* Three lines are kept free, so the page below does not move. */
+  min-height: 3.6em;
+  font-size: var(--size-title);
+  line-height: 1.2;
+}
+
+.stage {
+  --space: min(68svh, 44rem);
+  --metre: calc(var(--space) / var(--tallest));
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: clamp(0.5rem, 5vw, 5rem);
+  /* The drawing, plus the height above it and the name below it. */
+  min-height: calc(var(--space) + 5rem);
+}
+
+.stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.stage[data-three] [data-id] > svg {
+  visibility: hidden;
+}
+
+.stage figure {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  min-width: 5.5rem;
+}
+
+.stage figcaption {
+  height: 2.9em;
+  text-align: center;
+}
+
+.height {
+  color: #ffc79a;
+  font-variant-numeric: tabular-nums;
+}
+
+.person {
+  flex: none;
+  fill: #ffc79a;
+}

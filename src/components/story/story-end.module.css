@@ -1,0 +1,386 @@
+.end {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: clamp(3rem, 6vw, 5rem);
+  padding: calc(var(--header-height) + 2rem) clamp(1.25rem, 4vw, 4rem) 5rem;
+}
+
+.end > section,
+.columns {
+  width: 100%;
+  max-width: 128rem;
+  min-width: 0;
+}
+
+.end h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* The figure to remember is the largest block; the others stand beside it. */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+  list-style: none;
+}
+
+.facts li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 9.5rem;
+  padding: 1.1rem 1.2rem;
+  background: rgb(150 190 230 / 0.09);
+}
+
+.facts strong {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.45rem;
+  font-size: clamp(2rem, 3.4vw, 3.25rem);
+  font-stretch: 85%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.facts strong span {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.facts p {
+  max-width: 28ch;
+}
+
+.facts li:first-child {
+  grid-column: 1 / -1;
+  min-height: 14rem;
+  padding: 1.5rem;
+  background: linear-gradient(160deg, #061328, #12365c);
+  color: #f4f8fa;
+}
+
+.facts li:first-child strong {
+  font-size: clamp(4.5rem, 10vw, 9rem);
+}
+
+.facts li:first-child strong span {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+}
+
+.facts li:first-child p {
+  font-size: 1.125rem;
+}
+
+.columns {
+  display: grid;
+  gap: clamp(3rem, 5vw, 4.5rem) clamp(2rem, 4vw, 4rem);
+}
+
+.columns > section {
+  min-width: 0;
+}
+
+/* Table */
+.table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.table thead {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+
+.table tr {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.table tbody th,
+.table td[data-label="Time"] {
+  grid-column: 1 / -1;
+}
+
+.table th,
+.table td {
+  text-align: start;
+  vertical-align: top;
+}
+
+.table td::before {
+  content: attr(data-label) / "";
+  display: block;
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.figure {
+  white-space: nowrap;
+}
+
+@media (width >= 48rem) {
+  .table thead {
+    position: static;
+    display: table-header-group;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+
+  .table tr {
+    display: table-row;
+    border-top: 0;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.8rem 1.25rem 0.8rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .table thead th {
+    padding-top: 0;
+    color: var(--soft);
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  .table td::before {
+    content: none;
+  }
+
+  .table tbody tr:hover {
+    background: rgb(150 190 230 / 0.09);
+  }
+}
+
+.tag {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border: 1px solid var(--line);
+  color: var(--soft);
+  font-size: 0.8125rem;
+}
+
+.unknown {
+  color: var(--soft);
+}
+
+.bar {
+  display: block;
+  width: calc(100% * var(--share));
+  height: 3px;
+  margin-top: 0.4rem;
+  background: linear-gradient(90deg, #5e88ab, #12365c);
+}
+
+/* Notes */
+.notes details {
+  border-top: 1px solid var(--line);
+}
+
+.notes details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.notes summary {
+  position: relative;
+  padding: 0.85rem 2rem 0.85rem 0;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.notes summary::-webkit-details-marker {
+  display: none;
+}
+
+.notes summary::before,
+.notes summary::after {
+  content: "";
+  position: absolute;
+  top: 1.5rem;
+  right: 0.25rem;
+  width: 0.8rem;
+  height: 2px;
+  background: currentColor;
+}
+
+.notes summary::after {
+  transform: rotate(90deg);
+}
+
+.notes details[open] summary::after {
+  transform: none;
+}
+
+.notes details p {
+  max-width: 54ch;
+  padding-bottom: 1.1rem;
+}
+
+/* What came next, as a line through time. */
+.next ol {
+  display: grid;
+  gap: 1.75rem;
+  border-left: 2px solid var(--line);
+  list-style: none;
+}
+
+.next li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.next li::before {
+  content: "";
+  position: absolute;
+  top: 0.35rem;
+  left: calc(-0.4rem - 1px);
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: #7fa8cc;
+}
+
+.next h3 {
+  margin-bottom: 0.25rem;
+  font-size: 1.125rem;
+}
+
+.next p {
+  max-width: 52ch;
+}
+
+/* Other rockets, all at one scale and standing on one line. */
+.others ul {
+  overflow: clip;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: linear-gradient(#0b2f60, #2a506e);
+  color: #f4f8fa;
+  list-style: none;
+}
+
+.others li > * {
+  display: grid;
+  align-content: end;
+  justify-items: center;
+  height: 100%;
+  grid-template: 1fr 2.6em 2.6em / minmax(0, 1fr);
+  padding: 1.5rem 0.3rem 1.1rem;
+  font-size: clamp(0.8125rem, 2.6vw, 1rem);
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+
+.others li > * > span {
+  text-wrap: balance;
+}
+
+.others li > a strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.others li > a:hover {
+  background: rgb(255 255 255 / 0.12);
+}
+
+.others li > a:focus-visible {
+  outline-color: #fff;
+  outline-offset: -4px;
+}
+
+.others li > div {
+  background: rgb(3 10 24 / 0.35);
+}
+
+.rocket {
+  align-self: end;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: calc(19rem * var(--tall));
+  margin-bottom: 0.9rem;
+}
+
+/* Narrow columns must not shrink a drawing: all four keep the same scale. */
+.rocket svg {
+  flex: none;
+  width: auto;
+  pointer-events: none;
+}
+
+.others > p {
+  margin-top: 0.9rem;
+}
+
+.sources {
+  display: grid;
+  gap: 0.6rem;
+  padding-left: 1.1rem;
+}
+
+@media (width >= 64rem) {
+  .facts {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  .facts li:first-child {
+    grid-column: 1;
+    grid-row: span 2;
+  }
+
+  .columns {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .steps {
+    grid-column: span 8;
+  }
+
+  .notes {
+    grid-column: span 4;
+  }
+
+  .next {
+    grid-column: span 5;
+  }
+
+  .others {
+    grid-column: span 7;
+  }
+}
+
+/* Very wide screens: the steps, the notes and what came next stand side by side. */
+@media (width >= 110rem) {
+  .steps {
+    grid-column: span 6;
+  }
+
+  .notes,
+  .next {
+    grid-column: span 3;
+  }
+
+  .others {
+    grid-column: 1 / -1;
+  }
+
+  .rocket {
+    height: calc(24rem * var(--tall));
+  }
+}

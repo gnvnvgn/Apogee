@@ -1,0 +1,48 @@
+{
+  "id": "gilmour-space",
+  "kind": "provider",
+  "name": "Gilmour Space",
+  "launchLibraryIds": [188],
+  "summary": "Gilmour Space is an Australian company that builds rockets, satellites and its own launch site.",
+  "explanation": [
+    "Gilmour Space started on the Gold Coast in Queensland, Australia. It builds the [[eris|Eris]] [[rocket]] and small satellites. It also owns and runs Bowen Orbital Spaceport, which it describes as Australia's first licensed site for launches to [[orbit]].",
+    "It is as if one firm made the parcels, drove the vans and owned the depot. The company hopes this will make launches simpler to plan.",
+    "Australia gave it the country's first permit for an orbital launch in November 2024. The first Eris test flight followed in July 2025. The company is now preparing for regular service from Bowen."
+  ],
+  "facts": [
+    {
+      "label": "Rocket",
+      "value": "Eris",
+      "source": 2
+    },
+    {
+      "label": "Launch site",
+      "value": "Bowen Orbital Spaceport",
+      "source": 2
+    },
+    {
+      "label": "Launch permit",
+      "value": "November 2024",
+      "source": 1
+    },
+    {
+      "label": "First Eris flight",
+      "value": "July 2025",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Gilmour Space",
+      "publisher": "Gilmour Space",
+      "url": "https://www.gspace.com/about"
+    },
+    {
+      "title": "Eris launch vehicle",
+      "publisher": "Gilmour Space",
+      "url": "https://www.gspace.com/launch"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

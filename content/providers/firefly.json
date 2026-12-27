@@ -1,0 +1,43 @@
+{
+  "id": "firefly",
+  "kind": "provider",
+  "name": "Firefly Aerospace",
+  "launchLibraryIds": [265],
+  "summary": "Firefly Aerospace is an American company that builds small rockets and Moon landers.",
+  "explanation": [
+    "Firefly makes [[firefly-alpha|Alpha]], a small [[rocket]] for satellites of up to about one tonne. It also builds spacecraft that land on the Moon and vehicles that move around in space.",
+    "The company says it was the first commercial company to land successfully on the Moon. Before that, soft landings were the work of governments.",
+    "Firefly also works on being ready fast. It says it was the first to launch a satellite with only 24 hours' notice. Think of the difference between booking a holiday months ahead and calling an ambulance. For some satellites, such as those used in an emergency, speed is what counts most."
+  ],
+  "facts": [
+    {
+      "label": "Main rocket",
+      "value": "Alpha",
+      "source": 2
+    },
+    {
+      "label": "Moon landing",
+      "value": "first successful one by a commercial company, says Firefly",
+      "source": 1
+    },
+    {
+      "label": "Fast launch",
+      "value": "24 hours' notice",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Company",
+      "publisher": "Firefly Aerospace",
+      "url": "https://fireflyspace.com/company/"
+    },
+    {
+      "title": "Alpha",
+      "publisher": "Firefly Aerospace",
+      "url": "https://fireflyspace.com/alpha/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

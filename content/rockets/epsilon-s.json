@@ -1,0 +1,48 @@
+{
+  "id": "epsilon-s",
+  "kind": "rocket",
+  "name": "Epsilon S",
+  "launchLibraryIds": [115],
+  "summary": "Epsilon S is a small Japanese rocket in development for small satellites.",
+  "explanation": [
+    "Epsilon is a family of small Japanese rockets that burn solid [[propellant|fuel]]. The space agency [[jaxa|JAXA]] designed it to make space easier to reach.",
+    "Rockets shake and roar, and that can damage delicate satellites. Epsilon is built to give a gentler ride, with less vibration, less noise and softer bumps when the satellite is released. Think of a delivery van with good suspension. The fifth Epsilon placed nine satellites in [[orbit]] on one flight.",
+    "Epsilon S is the next version. It is planned to share technology with the larger [[h3|H3]] rocket. JAXA has planned its first test flight for 1 February 2027, from the Uchinoura Space Center in Japan."
+  ],
+  "facts": [
+    {
+      "label": "Fuel",
+      "value": "Solid",
+      "source": 1
+    },
+    {
+      "label": "Status",
+      "value": "In development",
+      "source": 1
+    },
+    {
+      "label": "Satellites on Epsilon 5",
+      "value": "9",
+      "source": 1
+    },
+    {
+      "label": "First flight",
+      "value": "planned for 1 February 2027",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Epsilon launch vehicle",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/projects/rockets/epsilon/"
+    },
+    {
+      "title": "Launch schedule of the Epsilon-7, 1 December 2026",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/press/2026/12/20261201-1_e.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

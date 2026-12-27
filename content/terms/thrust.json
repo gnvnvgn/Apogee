@@ -1,0 +1,42 @@
+{
+  "id": "thrust",
+  "kind": "term",
+  "name": "Thrust",
+  "summary": "Thrust is the push that a rocket engine gives.",
+  "explanation": [
+    "Blow up a balloon and let it go. Air rushes out one way and the balloon shoots off the other way. That push is thrust. A [[rocket]] makes it by throwing hot gas out of its engines.",
+    "To leave the ground, the thrust must be greater than the weight of the rocket. The [[saturn-v|Saturn V]] weighed 2.8 million kilograms and had 34.5 million newtons of thrust at launch. The newton is the unit for force.",
+    "More engines give more thrust. [[falcon-heavy|Falcon Heavy]] uses 27 at once, as much push as about eighteen 747 airliners."
+  ],
+  "facts": [
+    {
+      "label": "Saturn V",
+      "value": "34.5 million newtons",
+      "source": 2
+    },
+    {
+      "label": "Falcon Heavy",
+      "value": "more than 5 million pounds of force",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a rocket?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket-grades-5-8/"
+    },
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    },
+    {
+      "title": "Falcon Heavy",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-heavy/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

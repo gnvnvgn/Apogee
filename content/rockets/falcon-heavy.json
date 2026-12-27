@@ -1,0 +1,63 @@
+{
+  "id": "falcon-heavy",
+  "kind": "rocket",
+  "name": "Falcon Heavy",
+  "launchLibraryIds": [161],
+  "summary": "Falcon Heavy is a large SpaceX rocket made from three Falcon 9 lower stages side by side.",
+  "explanation": [
+    "Falcon Heavy is what you get when you strap three [[falcon-9|Falcon 9]] lower [[stage|stages]] together. That gives it 27 engines, all firing at lift-off. SpaceX compares the push to about eighteen 747 airliners at full power.",
+    "It is used for loads that are too heavy, or going too far, for a single Falcon 9. The two outer parts drop off first and can fly back to land. The middle part keeps burning a little longer, then the second stage takes the [[payload]] the rest of the way.",
+    "It first flew on 6 February 2018. On 30 August 2026 it launched NASA's [[roman|Roman Space Telescope]], and both side boosters landed back in Florida."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "70 m",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "12.2 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "1,420,788 kg",
+      "source": 1
+    },
+    {
+      "label": "Engines at lift-off",
+      "value": "27",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "up to 63,800 kg",
+      "source": 1
+    },
+    {
+      "label": "First flight",
+      "value": "6 February 2018",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon Heavy",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-heavy/"
+    },
+    {
+      "title": "Mission and milestones",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/mission/"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

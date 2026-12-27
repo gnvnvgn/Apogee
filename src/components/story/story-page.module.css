@@ -1,0 +1,385 @@
+/*
+ * --p and --enter run from 0 to 1 and come from flight.tsx. Without that script,
+ * or when somebody asks for less motion, each step is a normal section in its final state.
+ */
+.flight {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Dark skies everywhere, so the same light text works from the ground to deep space. */
+.opening.opening,
+.beat.beat {
+  --side: clamp(1.25rem, 4vw, 4rem);
+
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(var(--top), var(--middle) 58%, var(--bottom));
+}
+
+/* The sky of the last step gets dark slowly, so there is no edge with what follows. */
+.beat:nth-last-child(1 of .beat)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0;
+  height: 60svh;
+  background: linear-gradient(transparent, #04080d);
+  pointer-events: none;
+}
+
+/* A large rocket that turns must not make the page wider. */
+.flight[data-motion] {
+  overflow-x: clip;
+}
+
+/* The moving sky takes over from the still backgrounds. */
+.flight[data-motion] .opening,
+.flight[data-motion] .beat {
+  background: none;
+}
+
+.title {
+  grid-area: title;
+  display: grid;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.opening {
+  grid-template-areas: "title" "choices" "rocket" "texts";
+}
+
+.opening,
+.scene {
+  display: grid;
+  gap: 2rem clamp(2rem, 5vw, 6rem);
+  padding: calc(var(--header-height) + 2rem) var(--side) 3rem;
+}
+
+.scene {
+  align-items: center;
+}
+
+.text {
+  display: grid;
+  align-content: start;
+  gap: 1.1rem;
+  min-width: 0;
+}
+
+.story {
+  max-width: 54ch;
+  font-family: var(--font-reading);
+  font-size: var(--size-explanation);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* A soft light moves over the text while you scroll, with a wide edge so it never jumps. */
+.mark {
+  --head: calc(var(--mark, 0) * 145%);
+
+  padding-inline: 0.1em;
+}
+
+.flight[data-motion] .mark {
+  background-image: linear-gradient(
+    90deg,
+    rgb(255 255 255 / 0.12) calc(var(--head) - 45%),
+    transparent var(--head)
+  );
+  /* A little lower than the line, so the lines do not touch. */
+  background-position: 0 50%;
+  background-size: 100% 86%;
+  background-repeat: no-repeat;
+}
+
+.zone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  color: var(--soft);
+}
+
+.zone::before {
+  content: "";
+  width: calc(3rem * clamp(0, (var(--enter, 1) - 0.4) * 2, 1));
+  height: 2px;
+  background: #f4f8fa;
+}
+
+.zone strong {
+  color: var(--ink);
+}
+
+.height {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+  font-size: var(--size-figure);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 0.95;
+}
+
+.height > [aria-hidden] {
+  color: #fff;
+}
+
+.unit {
+  color: var(--soft);
+  font-size: var(--size-title);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.text dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+}
+
+.text dt,
+.basis {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.text dd {
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.speed {
+  min-width: 12rem;
+}
+
+/* How this speed compares with the fastest moment of the flight. */
+.gauge {
+  position: relative;
+  display: block;
+  height: 3px;
+  margin-top: 0.5rem;
+  background: rgb(255 255 255 / 0.22);
+}
+
+.gauge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(255 255 255 / 0.55), #fff);
+  clip-path: inset(
+    0 calc(100% - 100% * var(--speed) * clamp(0, (var(--enter, 1) - 0.5) * 2, 1)) 0 0
+  );
+}
+
+/* Stays out of sight until somebody tabs to it. */
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.drawing {
+  height: 58svh;
+  min-height: 20rem;
+}
+
+.whole {
+  position: relative;
+}
+
+.whole svg {
+  /* Small enough to see the buttons, the rocket and the text together. */
+  height: 40svh;
+  min-height: 17rem;
+}
+
+.whole figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  color: var(--soft);
+}
+
+/* A falling line: there is more below. */
+.cue {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  height: 3.5rem;
+  overflow: hidden;
+}
+
+.cue::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, #fff);
+}
+
+.flight[data-motion] .cue::after {
+  animation: fall 2.2s var(--ease) infinite;
+}
+
+.flight[data-paused] .cue::after {
+  animation-play-state: paused;
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(-100%);
+  }
+
+  70%,
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@media (width >= 48rem) {
+  .opening {
+    grid-template:
+      "title rocket" auto "choices rocket" auto "texts rocket" 1fr / minmax(0, 1fr)
+      minmax(0, 1fr);
+    align-content: center;
+    min-height: 100svh;
+    padding-bottom: 5rem;
+  }
+
+  .whole svg {
+    height: calc(100svh - var(--header-height) - 8rem);
+  }
+
+  .scene {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    min-height: 100svh;
+  }
+
+  .drawing {
+    height: 74svh;
+  }
+}
+
+/*
+ * With motion the scenes stand still on top of each other while the page scrolls below them,
+ * so nothing has to be moved back by a script. A step begins one screen early, over the end
+ * of the one before it: that is where it takes over. See track.ts.
+ */
+@media (width >= 48rem) and (height >= 40rem) {
+  .flight[data-motion] .beat {
+    height: 370svh;
+    margin-top: -200svh;
+    pointer-events: none;
+    scroll-margin-top: -100svh;
+  }
+
+  .flight[data-motion] .opening + .beat {
+    margin-top: -100svh;
+  }
+
+  .flight[data-motion] .beat:nth-last-child(1 of .beat) {
+    height: 310svh;
+  }
+
+  .flight[data-motion] .beat[data-live] {
+    pointer-events: auto;
+  }
+
+  .flight[data-motion] .scene {
+    --in: clamp(0, (var(--arrive, 1) - 0.5) * 4, 1);
+    --out: clamp(0, (var(--depart, 0) - 0.24) * 4, 1);
+
+    position: fixed;
+    inset: 0;
+    height: 100svh;
+  }
+
+  /* The last scene leaves with the page. */
+  .flight[data-motion] .beat:nth-last-child(1 of .beat) .scene {
+    position: sticky;
+    inset: 0 auto auto;
+  }
+
+  .flight[data-motion] .opening + .beat .scene {
+    --in: clamp(0, (var(--arrive, 1) - 0.62) * 3.4, 1);
+  }
+
+  .flight[data-motion] .opening > :not(figure, :has(figure)) {
+    opacity: calc(1 - 2 * var(--away, 0));
+  }
+
+  .flight[data-motion] .scene .text > * {
+    opacity: calc(var(--in) - var(--out));
+    transform: translateY(
+      calc((1 - var(--in)) * (2rem + 1.2rem * var(--order, 0)) - var(--out) * 3rem)
+    );
+  }
+
+  .flight[data-motion] .scene .text > :nth-child(2) {
+    --order: 1;
+  }
+
+  .flight[data-motion] .scene .text > :nth-child(3) {
+    --order: 2;
+  }
+
+  .flight[data-motion] .scene .text > :nth-child(n + 4) {
+    --order: 3;
+  }
+
+  /* The rocket flies on from step to step, see choreography.ts. */
+  .flight[data-motion] .scene .drawing svg {
+    transform-origin: 0 0;
+    pointer-events: none;
+  }
+}
+
+/* Room for the ruler at the right edge. */
+@media (width >= 64rem) {
+  .scene {
+    padding-right: 14rem;
+  }
+}
+
+@media (width < 64rem) {
+  .scene {
+    padding-right: calc(var(--side) + 0.75rem);
+  }
+}
+
+/* Low laptop screens: the same scene, set tighter so that all text fits. */
+@media (width >= 48rem) and (40rem <= height < 52rem) {
+  .scene {
+    padding-block: calc(var(--header-height) + 0.5rem) 0.75rem;
+  }
+
+  .scene .text {
+    gap: 0.6rem;
+  }
+
+  .scene .height {
+    font-size: clamp(3.25rem, 15svh, 6.5rem);
+  }
+
+  .scene .story {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+}

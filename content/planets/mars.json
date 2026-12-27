@@ -1,0 +1,48 @@
+{
+  "id": "mars",
+  "kind": "planet",
+  "name": "Mars",
+  "summary": "Mars is a cold, dry desert planet that once had water on its surface.",
+  "explanation": [
+    "Mars is about half as wide as [[earth|Earth]]. It looks red because the iron in its soil has rusted.",
+    "A day on Mars is almost as long as ours: 24.6 hours. A year is nearly twice as long, 687 days. It is cold there. The warmest days reach 20 °C, but it can drop to −153 °C.",
+    "Mars has the biggest volcano in the Solar System, Olympus Mons. Its longest canyon, Valles Marineris, is about 3,870 km long.",
+    "Large floods of water ran over Mars about 3.5 billion years ago. Robots now search there for signs of old life. Mars has two small moons, Phobos and Deimos."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "6,792 km",
+      "source": 1
+    },
+    {
+      "label": "Average temperature",
+      "value": "−65 °C",
+      "source": 1
+    },
+    {
+      "label": "Moons",
+      "value": "2",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Mars: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "title": "Viking 1",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/viking-1/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

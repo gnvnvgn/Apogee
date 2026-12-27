@@ -1,0 +1,53 @@
+{
+  "id": "electron",
+  "kind": "rocket",
+  "name": "Electron",
+  "launchLibraryIds": [26],
+  "summary": "Electron is a small rocket from Rocket Lab that takes small satellites to space.",
+  "explanation": [
+    "Electron is small for a [[rocket]]. At 18 metres it is about a quarter of the height of a [[falcon-9|Falcon 9]]. It can carry up to 300 kilograms to [[low-earth-orbit|low Earth orbit]], roughly the weight of four adults.",
+    "Why use a small rocket? A small satellite can share a ride on a big one, but then it must go where and when the main customer goes. That is like taking a bus. Electron works more like a taxi: it goes to the orbit the customer wants.",
+    "Its body is made of carbon composite, a light and stiff material. Rocket Lab says its engines are the world's first to be 3D-printed and fed by electric pumps. It lists more than 100 launches."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "18 m",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "1.2 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "13,000 kg",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "300 kg",
+      "source": 1
+    },
+    {
+      "label": "Stages",
+      "value": "2, plus a small kick stage",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electron",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/launch/electron/"
+    },
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

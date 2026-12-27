@@ -1,0 +1,887 @@
+@property --lap {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+/*
+ * The homepage: one Earth behind everything, and as few words as possible in front of it.
+ * Everything is in its final state without scripts or with less motion.
+ */
+@property --go {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 1;
+}
+
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+  --glow: #ffc79a;
+
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.earth {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.earth[data-ready] {
+  opacity: 1;
+  transition: opacity 900ms linear;
+}
+
+.main h2 {
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+.loading,
+.quiet {
+  min-height: 20rem;
+  font-size: 1.25rem;
+}
+
+.quiet {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 1.5rem;
+}
+
+/* 1. The next launch */
+.launch {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 3svh, 2rem);
+  min-height: 100svh;
+  padding: calc(var(--header-height) + clamp(1rem, 5svh, 4rem)) var(--side) 32svh;
+}
+
+.what {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.names {
+  font-size: var(--size-title);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.names > span,
+.mission {
+  color: var(--soft);
+}
+
+.mission {
+  display: flex;
+  align-items: center;
+  font-size: 1.125rem;
+}
+
+.frame {
+  position: relative;
+  align-self: start;
+  padding: clamp(1.25rem, 2.6vw, 2.4rem) clamp(1.25rem, 3.4vw, 3.25rem);
+  border-radius: 28px;
+  background: rgb(4 10 24 / 0.42);
+}
+
+.frame [role="timer"] {
+  gap: 0.5rem clamp(1rem, 3vw, 3.25rem);
+}
+
+.frame [role="timer"] > span > span:first-child {
+  color: #fff;
+}
+
+/* Without days there is room for larger figures. */
+.frame [role="timer"]:not(:has(> :nth-child(4))) > span > span:first-child {
+  font-size: var(--size-figure-short, clamp(4.25rem, min(12.5vw, 21svh), 14rem));
+}
+
+.when {
+  margin-top: clamp(0.75rem, 2svh, 1.5rem);
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+.outline {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: none;
+  pointer-events: none;
+}
+
+.outline > rect {
+  stroke: rgb(255 255 255 / 0.32);
+  stroke-width: 1px;
+}
+
+/* Many faint lines, each a little shorter: together a light with a long, soft tail. */
+.light {
+  --lap: 0px;
+}
+
+.light rect {
+  stroke: var(--glow);
+  stroke-dasharray: var(--length) calc(60px - var(--length));
+  stroke-dashoffset: calc(var(--length) - var(--lap));
+  stroke-opacity: 0.1;
+  stroke-width: 1.75px;
+}
+
+/* A soft shine that travels with the front of the light. */
+.glow {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.glow::before {
+  content: "";
+  position: absolute;
+  width: 15rem;
+  height: 15rem;
+  background: radial-gradient(
+    closest-side,
+    rgb(255 199 154 / 0.3),
+    rgb(255 199 154 / 0.13) 22%,
+    rgb(255 199 154 / 0.045) 52%,
+    transparent
+  );
+  offset-path: inset(0 round 28px);
+  offset-distance: 0%;
+  offset-rotate: 0deg;
+}
+
+/* Browsers that cannot move it along the edge leave it out. */
+@supports not (offset-path: inset(0 round 28px)) {
+  .glow {
+    display: none;
+  }
+}
+
+[data-motion] .light {
+  animation: lap 60s linear infinite;
+  animation-delay: var(--passed, 0ms);
+}
+
+[data-motion] .glow::before {
+  animation: shine 60s linear infinite;
+  animation-delay: var(--passed, 0ms);
+}
+
+:is(.main[data-paused] *, [data-paused] .light, [data-paused] .glow::before) {
+  animation-play-state: paused;
+}
+
+@keyframes lap {
+  to {
+    --lap: 60px;
+  }
+}
+
+@keyframes shine {
+  to {
+    offset-distance: 100%;
+  }
+}
+
+/* The whole frame leads to the launch's own page. */
+.open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  font-weight: 600;
+  text-underline-offset: 0.25em;
+}
+
+.open::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 28px;
+}
+
+.frame:has(.open) {
+  transition: background-color var(--move) linear;
+}
+
+.frame:has(.open:hover) {
+  background: rgb(20 38 70 / 0.55);
+}
+
+.stale {
+  color: var(--glow);
+}
+
+/* The script puts this name next to the light on the launch site. */
+.pad {
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pad span {
+  position: absolute;
+  top: -0.7em;
+  left: 1.6rem;
+  font-weight: 600;
+  text-shadow: 0 0 10px #03060d;
+  white-space: nowrap;
+}
+
+.pad[data-left] span {
+  right: 1.6rem;
+  left: auto;
+}
+
+/* Straight to a place worth seeing. Phones have the large pictures right below. */
+.doors {
+  display: none;
+}
+
+.doors ul {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.doors a {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-height: 3.75rem;
+  padding: 0.35rem 1.4rem 0.35rem 0.45rem;
+  border: 1px solid rgb(255 255 255 / 0.32);
+  border-radius: 999px;
+  background: rgb(4 10 24 / 0.9);
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    background-color var(--quick, 160ms) linear,
+    border-color var(--quick, 160ms) linear;
+}
+
+.doors a:hover {
+  border-color: var(--glow);
+  background: rgb(20 38 70 / 0.9);
+}
+
+.doors a > span {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: #0a1730;
+  overflow: hidden;
+}
+
+.doors img {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: contain;
+}
+
+.main[data-motion] .doors img {
+  transition: transform 500ms var(--ease);
+}
+
+.main[data-motion] .doors a:hover img {
+  transform: scale(1.18) rotate(-6deg);
+}
+
+/* Places to discover: large pictures on the sky itself, each with its own size. */
+.discover {
+  display: grid;
+  gap: clamp(1rem, 4svh, 3rem);
+  padding: 16svh var(--side) 10svh;
+}
+
+.head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+}
+
+.places {
+  display: grid;
+  gap: 5rem;
+  list-style: none;
+}
+
+.places li {
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.places img {
+  width: 100%;
+  height: auto;
+}
+
+.places li > div {
+  position: relative;
+  max-width: 24rem;
+}
+
+.places h3 {
+  font-size: clamp(1.9rem, 3.6vw, 3.75rem);
+  font-stretch: 108%;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.places h3 a {
+  text-decoration: none;
+}
+
+/* The arrow stays with the last word. */
+.places h3 a > span {
+  white-space: nowrap;
+}
+
+/* The picture is part of the link. */
+.places h3 a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.places li > div {
+  position: static;
+}
+
+.places h3 a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.12em;
+}
+
+.places p {
+  margin-top: 0.75rem;
+  color: var(--soft);
+  font-size: 1.1875rem;
+  line-height: 1.45;
+}
+
+.main[data-motion] .places img {
+  transition: scale 900ms var(--ease);
+}
+
+.main[data-motion] .places li:hover img {
+  scale: 1.035;
+}
+
+.places [data-place="mars"] img {
+  width: 112%;
+  margin-left: 6%;
+}
+
+.places [data-place="roman"] img,
+.places [data-place="hubble"] img {
+  width: 52%;
+}
+
+.places [data-place="rocket"] img {
+  justify-self: end;
+  width: 42%;
+}
+
+/* 2. Four flights */
+.fly {
+  display: grid;
+  gap: clamp(1.25rem, 4svh, 2.5rem);
+  padding-top: clamp(4rem, 12svh, 8rem);
+}
+
+.fly > h2 {
+  padding-inline: var(--side);
+}
+
+.flights {
+  display: grid;
+  border-block: 1px solid rgb(255 255 255 / 0.22);
+  list-style: none;
+}
+
+.flights li {
+  --go: 0;
+  --p: var(--go);
+
+  position: relative;
+  display: flex;
+  overflow: clip;
+  min-height: 62svh;
+  background: rgb(3 8 20 / 0.5);
+  transition:
+    --go 1500ms linear,
+    flex-grow 900ms var(--ease);
+}
+
+.flights li + li {
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+.flights li[data-active],
+.main:not([data-motion]) .flights li {
+  --go: 0.9;
+}
+
+.main:not([data-motion]) .flights li {
+  --go: 1;
+}
+
+/* The sky behind the rocket in the flight itself. */
+.flights li::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--top), var(--middle) 58%, var(--bottom));
+  opacity: 0;
+  transition: opacity 700ms linear;
+}
+
+.flights li[data-active]::before {
+  opacity: 1;
+}
+
+.flights li [data-fire] {
+  transition: opacity 400ms linear;
+}
+
+.main[data-motion] .flights li:not([data-active]) [data-fire] {
+  opacity: 0;
+}
+
+.rocket {
+  position: absolute;
+  top: 8%;
+  right: 0;
+  width: 46%;
+  height: 84%;
+  transition: transform 1500ms var(--ease);
+}
+
+.main[data-motion] .flights li[data-active] .rocket {
+  transform: translateY(-3%);
+}
+
+.flight {
+  position: relative;
+  display: grid;
+  align-self: end;
+  justify-items: start;
+  gap: 0.6rem;
+  max-width: 62%;
+  padding: 1.75rem var(--side);
+}
+
+.flight h3 {
+  font-size: clamp(1.75rem, 2.6vw, 2.75rem);
+  font-stretch: 105%;
+  line-height: 1;
+}
+
+.flight p {
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+.flight a {
+  margin-top: 0.6rem;
+  white-space: nowrap;
+}
+
+/* The whole panel is the button. */
+.flight a::after {
+  content: "";
+  position: absolute;
+  inset: -100svh -100vw;
+}
+
+.flights li[data-active] a {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+/* 3. Satellites */
+.satellites {
+  height: 210svh;
+}
+
+/* The words wait while the camera flies back and the satellites appear. */
+.pin {
+  position: sticky;
+  top: 0;
+}
+
+.pin,
+.end {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.75rem;
+  height: 100svh;
+  padding: calc(var(--header-height) + 1rem) var(--side) 2rem;
+}
+
+.count {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.count h2 {
+  display: grid;
+  gap: 0.9rem;
+  font-size: var(--size-title);
+  font-stretch: 100%;
+}
+
+.big {
+  margin-left: -0.04em;
+  font-size: clamp(4.5rem, 14vw, 14rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  line-height: 0.95;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+/* 4. The launches after that */
+.next {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: clamp(1.5rem, 5svh, 3rem);
+  min-height: 100svh;
+  padding: 15svh var(--side);
+}
+
+.rows {
+  width: 100%;
+  border-bottom: 1px solid rgb(255 255 255 / 0.22);
+  list-style: none;
+}
+
+.rows li {
+  position: relative;
+  display: grid;
+  gap: 0.35rem 2rem;
+  padding-block: clamp(1.1rem, 2.6svh, 1.75rem);
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+/* A light runs along the line of the row you point at. */
+.rows li::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--glow));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--reveal) var(--ease);
+}
+
+.rows li:hover::before,
+.rows li:focus-within::before {
+  transform: none;
+}
+
+.rows li > a {
+  font-size: clamp(1.375rem, 2.6vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  transition: transform var(--move) var(--ease);
+}
+
+.rows li > a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.date,
+.by {
+  color: var(--soft);
+}
+
+.by a {
+  display: inline-block;
+  padding-block: 0.3rem;
+}
+
+/* 5. The end: back at the edge of the Earth */
+.end {
+  justify-content: flex-start;
+  gap: clamp(1.5rem, 5svh, 3rem);
+  padding-top: 18svh;
+}
+
+.end ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 3rem;
+  list-style: none;
+}
+
+.end a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  font-size: var(--size-title);
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+}
+
+/* The globe needs the lower half of a narrow screen. */
+@media (width < 48rem) {
+  .pin {
+    justify-content: flex-start;
+    padding-top: calc(var(--header-height) + 5svh);
+  }
+}
+
+@media (width >= 66rem) and (height >= 34rem) {
+  .launch {
+    position: relative;
+  }
+
+  .doors {
+    position: absolute;
+    top: calc(var(--header-height) + clamp(1rem, 5svh, 4rem));
+    right: var(--side);
+    display: block;
+    width: min(23rem, 27vw);
+  }
+}
+
+@media (width >= 48rem) {
+  .places {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0 1.5rem;
+  }
+
+  .places li {
+    align-items: center;
+  }
+
+  /* Mars is larger than the screen has room for. */
+  .places [data-place="mars"] {
+    grid-column: 1 / -1;
+    grid-template-columns: 4fr 8fr;
+    margin-top: -12svh;
+  }
+
+  .places [data-place="mars"] img {
+    order: 1;
+    width: 108%;
+    margin: 0 calc(var(--side) * -1) 0 0;
+  }
+
+  .places [data-place="roman"] {
+    grid-column: 1 / 8;
+    grid-template-columns: 4fr 5fr;
+    gap: 2rem;
+    margin-top: -14vw;
+  }
+
+  .places [data-place="roman"] img {
+    justify-self: center;
+    width: 88%;
+  }
+
+  .places [data-place="rocket"] {
+    grid-column: 8 / -1;
+    grid-template-columns: 6fr 5fr;
+    margin-top: 6vw;
+  }
+
+  .places [data-place="rocket"] img {
+    order: 1;
+    width: 96%;
+  }
+
+  .places [data-place="rocket"] > div {
+    align-self: end;
+    padding-bottom: 12%;
+  }
+
+  .places [data-place="saturn"] {
+    grid-column: 1 / -1;
+    grid-template-columns: 8fr 4fr;
+    margin-block: 4vw 6vw;
+  }
+
+  .places [data-place="saturn"] img {
+    width: 112%;
+    margin-left: -9%;
+  }
+
+  .places [data-place="webb"] {
+    grid-column: 1 / 8;
+    grid-template-columns: 5fr 4fr;
+  }
+
+  .places [data-place="hubble"] {
+    grid-column: 8 / -1;
+    grid-template-columns: 5fr 5fr;
+    margin-top: 10vw;
+  }
+
+  .places [data-place="hubble"] img {
+    width: 100%;
+  }
+
+  .flights {
+    display: flex;
+    height: 78svh;
+    min-height: 30rem;
+  }
+
+  .flights li {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .flights li + li {
+    border-top: 0;
+    border-left: 1px solid rgb(255 255 255 / 0.22);
+  }
+
+  .flights li[data-active] {
+    flex-grow: 1.9;
+  }
+
+  .rocket {
+    top: 8%;
+    left: 0;
+    width: 100%;
+    height: 63%;
+  }
+
+  .flight {
+    width: 100%;
+    max-width: none;
+    padding: 1.75rem clamp(1rem, 2vw, 2.25rem);
+  }
+
+  .rows li {
+    grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr) minmax(9rem, 1fr);
+    align-items: baseline;
+  }
+
+  .by {
+    text-align: right;
+  }
+
+  .main[data-motion] .rows li:hover > a {
+    transform: translateX(0.75rem);
+  }
+}
+
+/* Arriving. Browsers without scroll timelines show everything at once. */
+@media (prefers-reduced-motion: no-preference) {
+  .launch > * {
+    animation: rise 900ms var(--ease) backwards;
+  }
+
+  .launch > .pad {
+    animation: none;
+  }
+
+  .launch > .frame {
+    animation-delay: 140ms;
+  }
+
+  .outline > rect {
+    stroke-dasharray: 60;
+    animation: draw 1600ms var(--ease) 200ms backwards;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+  }
+
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 60;
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .fly > h2,
+    .head > h2,
+    .places li > div,
+    .next > *,
+    .rows li,
+    .end > * {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 75%;
+    }
+
+    /* Large things pass by at their own pace. */
+    .main[data-motion] .places img {
+      animation: pass linear both;
+      animation-timeline: view();
+    }
+
+    @keyframes pass {
+      from {
+        transform: translateY(9%) rotate(-2.5deg);
+      }
+
+      to {
+        transform: translateY(-9%) rotate(2.5deg);
+      }
+    }
+
+    /* The rockets come up from below, one after another. */
+    .main[data-motion] .rocket svg {
+      animation: arrive linear both;
+      animation-timeline: view();
+      animation-range: entry calc(var(--order) * 7%) entry calc(75% + var(--order) * 7%);
+    }
+
+    @keyframes arrive {
+      from {
+        transform: translateY(45%);
+      }
+    }
+  }
+}

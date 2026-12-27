@@ -1,0 +1,67 @@
+.sky {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+[data-motion] > .sky {
+  display: block;
+}
+
+.pause {
+  position: fixed;
+  z-index: 4;
+  bottom: 1rem;
+  right: clamp(1.25rem, 2.5vw, 3rem);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding-inline: 0.9rem;
+  border: 1px solid #8fa9b8;
+  background: rgb(4 12 32 / 0.78);
+  color: #f1f6f7;
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+/* There is nothing to pause next to the table. */
+main:not([data-flying]) > .pause {
+  visibility: hidden;
+}
+
+.pause:hover {
+  background: #0c2650;
+}
+
+.pause:focus-visible {
+  outline-color: #f1f6f7;
+}
+
+.pause svg {
+  width: 0.75rem;
+  fill: currentColor;
+}
+
+/* On small screens only the sign shows, out of the way of the text. */
+@media (width < 48rem) {
+  .pause {
+    right: 0.5rem;
+    justify-content: center;
+    width: 2.75rem;
+    padding: 0;
+  }
+
+  .pause span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}

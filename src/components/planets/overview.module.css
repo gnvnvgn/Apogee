@@ -1,0 +1,335 @@
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.opening {
+  display: grid;
+  align-items: end;
+  gap: 1rem 3rem;
+  padding: calc(var(--header-height) + clamp(1.25rem, 4svh, 3rem)) var(--side)
+    clamp(1.25rem, 3svh, 2.25rem);
+}
+
+.opening h1,
+.block h2 {
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+.opening p,
+.block p,
+.text {
+  max-width: 42ch;
+  color: var(--soft);
+  font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+}
+
+/* 1. Eight planets to choose from */
+.row {
+  position: relative;
+}
+
+.panels {
+  display: grid;
+  border-block: 1px solid rgb(255 255 255 / 0.22);
+  list-style: none;
+}
+
+.panels li {
+  position: relative;
+  min-width: 0;
+}
+
+.panels li + li {
+  border-top: 1px solid rgb(255 255 255 / 0.16);
+}
+
+.panels li::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgb(68 104 146 / 0.42),
+    rgb(20 38 62 / 0.2) 45%,
+    transparent 78%
+  );
+  opacity: 0;
+  transition: opacity 700ms linear;
+  content: "";
+}
+
+.panels li[data-active]::before {
+  opacity: 1;
+}
+
+.panels a {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr minmax(8rem, 42%);
+  align-items: center;
+  height: 100%;
+  padding: 0.75rem var(--side);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.panels a:focus-visible {
+  outline-offset: -6px;
+}
+
+.slot {
+  order: 2;
+  display: grid;
+  height: 8.5rem;
+  place-items: center;
+}
+
+.slot > * {
+  width: 7rem;
+}
+
+.panels[data-three] .slot > * {
+  visibility: hidden;
+}
+
+@media (scripting: enabled) {
+  .panels:not([data-three], [data-flat]) .slot > * {
+    animation: wait 6s;
+  }
+}
+
+@keyframes wait {
+  from,
+  to {
+    opacity: 0;
+  }
+}
+
+.canvas {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 900ms linear;
+}
+
+.panels[data-three] + .canvas {
+  opacity: 1;
+}
+
+.words {
+  display: grid;
+  justify-items: start;
+  gap: 0.35rem;
+}
+
+.words strong {
+  font-size: clamp(1.5rem, 1.9vw, 2.25rem);
+  font-stretch: 104%;
+  line-height: 1;
+}
+
+.hook {
+  color: var(--soft);
+}
+
+.go {
+  display: none;
+}
+
+/* 2. At their real sizes */
+.block {
+  display: grid;
+  gap: clamp(1.5rem, 4svh, 3rem);
+  padding: clamp(5rem, 14svh, 9rem) var(--side) 0;
+}
+
+.block:last-child {
+  padding-bottom: 7rem;
+}
+
+.sizes {
+  /* The four small ones need room for their names, the rest is planets and rings. */
+  --km: calc((min(100vw, 130rem) - 2 * var(--side) - 23rem) / 520000);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.sizes li {
+  display: grid;
+  grid-template-rows: calc(142984 * var(--km)) auto;
+  align-items: center;
+  justify-items: center;
+  gap: 1rem;
+  flex: none;
+  min-width: 4.25rem;
+  white-space: nowrap;
+}
+
+.sizes li > span:first-child {
+  width: calc(var(--wide) * var(--km));
+}
+
+/* Room for the rings on both sides. */
+.sizes li:has([data-planet="saturn"]) {
+  margin-inline: calc(76000 * var(--km));
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.scroll table {
+  width: 100%;
+  min-width: 56rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.scroll :is(th, td) {
+  padding: 0.9rem 1.5rem 0.9rem 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.2);
+  text-align: start;
+}
+
+.scroll thead th {
+  color: var(--soft);
+  font-weight: 500;
+}
+
+.scroll tbody th {
+  font-size: 1.25rem;
+}
+
+@media (width >= 60rem) {
+  .first {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 100svh;
+  }
+
+  .opening {
+    grid-template-columns: auto minmax(20rem, 32rem);
+    justify-content: space-between;
+  }
+
+  .opening h1 {
+    white-space: nowrap;
+  }
+
+  .row {
+    min-height: 30rem;
+  }
+
+  .panels {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    border-bottom: 0;
+  }
+
+  .panels li {
+    flex: 1 1 0;
+    transition: flex-grow 900ms var(--ease);
+  }
+
+  .panels li + li {
+    border-top: 0;
+    border-left: 1px solid rgb(255 255 255 / 0.16);
+  }
+
+  .panels li[data-active] {
+    flex-grow: 3.1;
+  }
+
+  .panels a {
+    grid-template: minmax(0, 1fr) 13.5rem / minmax(0, 1fr);
+    padding: 0;
+    overflow: clip;
+  }
+
+  .slot {
+    order: 0;
+    height: 100%;
+    margin-inline: 6%;
+  }
+
+  .slot > * {
+    width: min(100%, 22rem);
+  }
+
+  .words {
+    align-self: start;
+    align-content: start;
+    gap: 0.6rem;
+    /* The words do not wrap again while the panel grows. */
+    padding-inline: clamp(0.75rem, 1.2vw, 1.5rem);
+  }
+
+  .panels li[data-active] strong {
+    font-size: clamp(2.25rem, 3.4vw, 3.75rem);
+  }
+
+  .hook,
+  .go {
+    width: 17rem;
+    opacity: 0;
+    transition: opacity var(--quick) linear;
+  }
+
+  .hook {
+    font-size: 1.125rem;
+  }
+
+  .go {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    width: fit-content;
+    min-height: 3rem;
+    margin-top: 0.4rem;
+    padding-inline: 1.35rem;
+    border-radius: 999px;
+    background: #f4f8fa;
+    color: #0b2247;
+    font-weight: 600;
+  }
+
+  .panels li[data-active] :is(.hook, .go) {
+    opacity: 1;
+    transition: opacity var(--move) linear 320ms;
+  }
+}
+
+@media (width < 60rem) {
+  /* Eight in a row would be dots on a phone: there they go on two lines. */
+  .sizes {
+    --km: calc((100vw - 2 * var(--side)) / 330000);
+
+    flex-wrap: wrap;
+    gap: 2rem 0.75rem;
+  }
+
+  .sizes li {
+    grid-template-rows: auto auto;
+    min-width: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panels li {
+    transition: none;
+  }
+}

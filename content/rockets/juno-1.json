@@ -1,0 +1,47 @@
+{
+  "id": "juno-1",
+  "kind": "rocket",
+  "name": "Juno I",
+  "summary": "Juno I is the rocket that launched the first American satellite, Explorer 1.",
+  "explanation": [
+    "Juno I began as a missile too. Its first [[stage]] was a changed version of the Redstone, an American army missile. The whole rocket stood 21.7 metres tall, about as high as a seven-storey building.",
+    "On top sat three small upper stages that burned solid [[propellant]]. The second stage was a bundle of 11 small rockets and the third a bundle of three. They sat together in a round “tub”. The fourth stage carried the [[satellite]].",
+    "It launched Explorer 1 from Cape Canaveral in Florida on 31 January 1958. That was less than four months after Sputnik 1. The rocket is also known by the name Jupiter-C."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "71.25 ft (21.7 m)",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "29 tonnes",
+      "source": 1
+    },
+    {
+      "label": "Stages",
+      "value": "4",
+      "source": 1
+    },
+    {
+      "label": "Launch of Explorer 1",
+      "value": "31 January 1958",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Explorer 1",
+      "publisher": "NASA JPL",
+      "url": "https://explorer1.jpl.nasa.gov/about"
+    },
+    {
+      "title": "Rocket Garden",
+      "publisher": "Kennedy Space Center Visitor Complex",
+      "url": "https://www.kennedyspacecenter.com/blog/rocket-garden"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

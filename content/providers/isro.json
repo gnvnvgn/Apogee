@@ -1,0 +1,53 @@
+{
+  "id": "isro",
+  "kind": "provider",
+  "name": "ISRO",
+  "launchLibraryIds": [31],
+  "summary": "ISRO is India's space agency, which builds rockets, satellites and Moon and Mars missions.",
+  "explanation": [
+    "ISRO stands for Indian Space Research Organisation. It was formed on 15 August 1969 and took over from an earlier committee set up in 1962.",
+    "Its main aim is to use space for everyday needs in India. Its satellites carry TV and other signals, watch the weather, help people find their way and keep an eye on land and water. That is similar to how a country builds roads or power lines: most people use them without thinking about it.",
+    "ISRO also builds its own rockets, including [[pslv|PSLV]], [[lvm3|LVM3]] and the small [[sslv|SSLV]]. PSLV launched its missions Chandrayaan-1 to the Moon and the Mars Orbiter to Mars."
+  ],
+  "facts": [
+    {
+      "label": "Formed",
+      "value": "15 August 1969",
+      "source": 1
+    },
+    {
+      "label": "Country",
+      "value": "India",
+      "source": 1
+    },
+    {
+      "label": "Rockets",
+      "value": "PSLV, LVM3, SSLV and others",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "About ISRO",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/profile.html"
+    },
+    {
+      "title": "PSLV",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/PSLV_CON.html"
+    },
+    {
+      "title": "LVM3",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/GSLVmk3_CON.html"
+    },
+    {
+      "title": "Small Satellite Launch Vehicle",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/sslv_CON.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

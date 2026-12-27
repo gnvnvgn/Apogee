@@ -1,0 +1,403 @@
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+  --glow: #ffc79a;
+
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  overflow-x: clip;
+}
+
+.loading {
+  display: grid;
+  align-content: start;
+  gap: 2rem;
+  /* Holds the space of the list, so the page does not jump when it arrives. */
+  min-height: 200svh;
+  padding: calc(var(--header-height) + clamp(1rem, 5svh, 4rem)) var(--side);
+}
+
+.top {
+  display: grid;
+  align-content: start;
+  gap: clamp(1.5rem, 4svh, 2.5rem);
+  min-height: 100svh;
+  padding: calc(var(--header-height) + clamp(1rem, 5svh, 4rem)) var(--side) 2rem;
+}
+
+.tools {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.filters {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  max-width: 34rem;
+}
+
+.filters label {
+  position: relative;
+  min-width: 0;
+}
+
+.filters :is(select, button) {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0 2.5rem 0 1.2rem;
+  border: 1px solid rgb(255 255 255 / 0.5);
+  border-radius: 999px;
+  background: rgb(3 8 20 / 0.55);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  appearance: none;
+  transition: background-color var(--quick) linear;
+}
+
+.filters option {
+  background: #0a1626;
+  color: #f1f6f7;
+}
+
+.filters :is(select, button):hover {
+  background-color: rgb(40 56 78 / 0.8);
+}
+
+.filters select[data-used] {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+/* A drawn arrow in place of the browser's own. */
+.filters label:has(select)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 1.15rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  pointer-events: none;
+  transform: translateY(-70%) rotate(45deg);
+}
+
+.filters label:has([data-used])::after {
+  color: #0b2247;
+}
+
+.filters button {
+  padding-inline: 1.2rem;
+  border-color: transparent;
+  background: none;
+  text-decoration: underline;
+}
+
+.none {
+  font-size: var(--size-title);
+  font-weight: 600;
+}
+
+.tag {
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tag span {
+  position: absolute;
+  top: -0.7em;
+  left: 1.4rem;
+  max-width: 11rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-shadow:
+    0 0 6px #03060d,
+    0 0 12px #03060d;
+  width: max-content;
+}
+
+.tag[data-left] span {
+  right: 1.4rem;
+  left: auto;
+  text-align: right;
+}
+
+.list {
+  display: grid;
+  gap: 14svh;
+  padding: 0 var(--side) 20svh;
+}
+
+.list h2 {
+  margin-bottom: 1.5rem;
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+.list h2 span {
+  color: var(--glow);
+  font-size: 0.4em;
+  font-stretch: 100%;
+  vertical-align: 1.05em;
+}
+
+.list ul {
+  list-style: none;
+}
+
+.list > section > ul > li {
+  position: relative;
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+}
+
+.list > section > ul > li::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, var(--glow), transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--reveal) var(--ease);
+}
+
+.list li[data-active]::before {
+  transform: none;
+}
+
+.launch > summary {
+  display: grid;
+  grid-template-columns: 5.25rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.1rem 1rem;
+  padding-block: 1.1rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.launch > summary::-webkit-details-marker {
+  display: none;
+}
+
+.day,
+.rough {
+  grid-row: span 3;
+}
+
+.day {
+  display: grid;
+  color: #a3b5c1;
+  font-variant-numeric: tabular-nums;
+  transition: color var(--quick) linear;
+}
+
+.day b {
+  font-size: clamp(3rem, 5vw, 4.75rem);
+  font-stretch: 75%;
+  font-weight: 600;
+  line-height: 0.9;
+}
+
+.rough {
+  color: #a3b5c1;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.launch h3 {
+  color: #c3d3dc;
+  font-size: clamp(1.25rem, 2vw, 2rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  transition:
+    color var(--quick) linear,
+    transform var(--move) var(--ease);
+}
+
+.list li[data-active] :is(.day, .rough, h3),
+.launch[open] :is(.day, .rough, h3) {
+  color: #fff;
+}
+
+.rocket,
+.left {
+  grid-column: 2;
+}
+
+.rocket {
+  color: var(--soft);
+}
+
+.left {
+  color: var(--glow);
+  font-variant-numeric: tabular-nums;
+}
+
+.left:empty {
+  display: none;
+}
+
+.body {
+  --size-figure: clamp(2.75rem, 3.4vw, 5rem);
+  --size-figure-short: clamp(3.25rem, 5vw, 7rem);
+
+  display: grid;
+  justify-items: start;
+  gap: 2rem;
+  padding: 0.75rem 0 3rem;
+}
+
+.about,
+.unsure {
+  max-width: 54ch;
+}
+
+.about blockquote {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.about figcaption,
+.news span {
+  color: var(--soft);
+}
+
+.about figcaption {
+  margin-top: 0.5rem;
+}
+
+.unsure {
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+/* The sources button lines up with the text. */
+.body > div:last-child {
+  margin-left: -0.75rem;
+}
+
+.body > dl {
+  width: 100%;
+}
+
+.body h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.news {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+
+@media (width >= 48rem) {
+  .launch > summary {
+    grid-template-columns: 8rem minmax(0, 1fr) auto;
+  }
+
+  .day,
+  .rough {
+    grid-row: span 2;
+  }
+
+  .day {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+
+  .left {
+    grid-area: 1 / 3 / span 2;
+  }
+
+  .body {
+    padding-left: 9rem;
+  }
+}
+
+@media (width >= 60rem) {
+  .top,
+  .list {
+    width: 53%;
+    padding-right: 0;
+  }
+
+  .top {
+    min-height: 0;
+    padding-bottom: 12svh;
+  }
+}
+
+/* Filters need scripts. Without them the whole list is shown. */
+@media (scripting: none) {
+  .filters {
+    display: none;
+  }
+
+  .top {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .top > * {
+    animation: rise 900ms var(--ease) backwards;
+  }
+
+  .filters {
+    animation-delay: 140ms;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.25rem);
+    }
+  }
+
+  /* Opening unrolls the text. Browsers that cannot do this show it at once. */
+  @supports (interpolate-size: allow-keywords) {
+    .launch {
+      interpolate-size: allow-keywords;
+    }
+
+    .launch::details-content {
+      height: 0;
+      overflow: clip;
+      overflow-clip-margin: 24px;
+      opacity: 0;
+      transition:
+        height var(--reveal) var(--ease),
+        opacity var(--move) linear,
+        content-visibility var(--reveal) allow-discrete;
+    }
+
+    .launch[open]::details-content {
+      height: auto;
+      opacity: 1;
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .list h2,
+    .launch > summary {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}

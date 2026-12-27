@@ -1,0 +1,45 @@
+.planet {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  isolation: isolate;
+}
+
+.planet > span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at 32% 30%,
+      transparent 32%,
+      rgb(2 5 12 / 0.45) 62%,
+      rgb(2 5 12 / 0.94) 90%
+    ),
+    var(--map) 38% 50% / 200% 100%;
+}
+
+/* The far half of the rings is behind the ball, the near half in front of it. */
+.planet[data-planet="saturn"]::before,
+.planet[data-planet="saturn"]::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 24% -63%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    transparent 55%,
+    rgb(160 146 122 / 0.35) 56% 66%,
+    #a89a82 67% 84%,
+    transparent 85% 87%,
+    #827a6c 88% 97%,
+    transparent 98%
+  );
+  rotate: 14deg;
+}
+
+.planet[data-planet="saturn"]::after {
+  z-index: 1;
+  clip-path: inset(50% 0 0);
+}

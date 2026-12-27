@@ -1,0 +1,82 @@
+/* The canvas fills the first screen, so the path may pass behind the words. */
+.room {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.room:active {
+  cursor: grabbing;
+}
+
+.room > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+.room[data-three] > canvas {
+  opacity: 1;
+}
+
+.slot {
+  position: absolute;
+  inset: var(--orbit-top) var(--orbit-right) var(--orbit-bottom) var(--orbit-left);
+  height: var(--orbit-tall, var(--orbit-high));
+}
+
+.flat {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 8%;
+}
+
+.room[data-three] .flat {
+  opacity: 0;
+}
+
+.marks span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  font-weight: 600;
+  line-height: 1.2;
+  text-shadow:
+    0 0 0.4rem #000,
+    0 0 1rem rgb(0 0 0 / 0.8);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.controls {
+  position: absolute;
+  right: var(--orbit-right);
+  bottom: calc(var(--orbit-bottom) - 3.75rem);
+  left: var(--orbit-left);
+  display: grid;
+  justify-content: center;
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .room > canvas {
+    transition: opacity 1200ms linear;
+  }
+
+  .room:not([data-three]) .flat {
+    animation: wait 5s;
+  }
+
+  @keyframes wait {
+    from,
+    to {
+      opacity: 0;
+    }
+  }
+}

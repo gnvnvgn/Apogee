@@ -1,0 +1,42 @@
+{
+  "id": "sls",
+  "kind": "rocket",
+  "name": "Space Launch System",
+  "summary": "The Space Launch System, or SLS, is NASA's rocket for sending astronauts towards the Moon.",
+  "explanation": [
+    "The Space Launch System is built to send people far beyond low [[orbit]]. In its first version, called Block 1, it stands 98 metres tall. NASA points out that this is taller than the Statue of Liberty.",
+    "The large core [[stage]] has four engines. Two solid [[booster|boosters]] stand beside it. At its strongest, the rocket pushes 15 per cent harder than the [[saturn-v|Saturn V]] did. NASA saves time and money by using proven parts from the [[space-shuttle|Space Shuttle]].",
+    "It first flew on 16 November 2022, on the Artemis I mission. It sent an empty Orion spacecraft on a trip around the Moon. Orion has room for four astronauts."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "322 ft (98 m), Block 1",
+      "source": 1
+    },
+    {
+      "label": "Weight with fuel",
+      "value": "5.75 million lb (about 2,600 tonnes)",
+      "source": 1
+    },
+    {
+      "label": "To the Moon",
+      "value": "more than 27 tonnes",
+      "source": 1
+    },
+    {
+      "label": "First flight",
+      "value": "16 November 2022",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Space Launch System",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/space-launch-system/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

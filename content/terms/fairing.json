@@ -1,0 +1,47 @@
+{
+  "id": "fairing",
+  "kind": "term",
+  "name": "Fairing",
+  "summary": "The fairing is the protective nose cone around a satellite during launch.",
+  "explanation": [
+    "A [[satellite]] is delicate, and the start of a launch is rough. The [[rocket]] races through thick air, which presses, heats and shakes everything on the outside. The fairing is a smooth shell that takes this beating instead.",
+    "It works like a cycle helmet: it is needed during the risky part and is only extra weight afterwards. Once the air is thin enough, the fairing splits in two and falls away. On [[falcon-9|Falcon 9]] this happens about three minutes after lift-off.",
+    "The size of the fairing limits the size of the satellite. The [[webb|Webb]] telescope had to be folded to fit. SpaceX collects its fairings and uses them again."
+  ],
+  "facts": [
+    {
+      "label": "Falcon 9 fairing",
+      "value": "13.1 m tall, 5.2 m wide",
+      "source": 1
+    },
+    {
+      "label": "Falls away after",
+      "value": "about 3 minutes on Falcon 9",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "Vega-C",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    },
+    {
+      "title": "About Webb",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/about-overview/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

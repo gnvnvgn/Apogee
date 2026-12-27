@@ -1,0 +1,43 @@
+{
+  "id": "vulcan",
+  "kind": "rocket",
+  "name": "Vulcan",
+  "launchLibraryIds": [479],
+  "summary": "Vulcan is a newer American rocket from the makers of Atlas V.",
+  "explanation": [
+    "Vulcan is [[ula|United Launch Alliance]]'s newer rocket. Its main [[stage]] is pushed by two BE-4 engines. Those are made by another rocket company, [[blue-origin|Blue Origin]], which also uses seven of them on [[new-glenn|New Glenn]].",
+    "Vulcan can fly with no side [[booster|boosters]], or with two, four or six. More boosters mean more push. The most powerful version can lift 27,200 kilograms to [[low-earth-orbit|low Earth orbit]]. That equals about 18 cars weighing 1.5 tonnes each.",
+    "The upper stage is called Centaur V. It is built to keep working for a long time in space, so it can reach distant or unusual [[orbit|orbits]]. Vulcan carries satellites for governments, scientists and companies."
+  ],
+  "facts": [
+    {
+      "label": "Main engines",
+      "value": "2 BE-4 engines",
+      "source": 1
+    },
+    {
+      "label": "Solid boosters",
+      "value": "0, 2, 4 or 6",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "up to 27,200 kg",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulcan",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/rockets/vulcan-centaur"
+    },
+    {
+      "title": "New Glenn",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/new-glenn"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

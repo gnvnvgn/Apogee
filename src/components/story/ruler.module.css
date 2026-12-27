@@ -1,0 +1,151 @@
+/* On small screens only the line with the light shows, at the edge. */
+.ruler {
+  --row: clamp(2.75rem, 7svh, 4rem);
+  --place: calc(var(--at, 0) * 100%);
+
+  position: fixed;
+  z-index: 3;
+  top: 50%;
+  right: 0.4rem;
+  visibility: hidden;
+  opacity: 0;
+  transform: translate(1rem, -50%);
+  transition:
+    opacity var(--move) linear,
+    transform var(--move) var(--ease),
+    visibility var(--move);
+}
+
+.ruler.ruler {
+  background: none;
+}
+
+.ruler[data-shown] {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(-50%);
+}
+
+.ruler nav {
+  display: none;
+}
+
+.track {
+  position: relative;
+  width: 2px;
+  height: 46svh;
+  margin-inline: auto 0.35rem;
+  background: rgb(255 255 255 / 0.25);
+}
+
+/* The part of the flight that is behind you. */
+.fill {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--place);
+  background: linear-gradient(rgb(255 255 255 / 0.5), #fff);
+}
+
+.marker {
+  position: absolute;
+  top: var(--place);
+  left: 50%;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 0 0.3rem rgb(255 255 255 / 0.16),
+    0 0 1.1rem rgb(190 220 255 / 0.6);
+  transform: translate(-50%, -50%);
+  transition: box-shadow var(--move) var(--ease);
+}
+
+.ruler[data-moving] .marker {
+  box-shadow:
+    0 0 0 0.55rem rgb(255 255 255 / 0.2),
+    0 0 1.8rem rgb(190 220 255 / 0.95);
+}
+
+@media (width >= 64rem) and (height >= 34rem) {
+  .ruler {
+    right: clamp(1.25rem, 2.5vw, 3rem);
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 0.4rem;
+    width: 10rem;
+  }
+
+  .ruler nav {
+    display: block;
+    flex: 1;
+  }
+
+  .track {
+    height: auto;
+    margin: calc(var(--row) / 2) 0;
+  }
+}
+
+.ruler ol {
+  display: grid;
+  grid-auto-rows: var(--row);
+  list-style: none;
+}
+
+/* Every name starts at the same distance from the line. */
+.ruler a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--row);
+  padding-left: 1.5rem;
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+/* The nearer a tick is to the step you are in, the longer. It stays lit once passed. */
+.ruler a::before {
+  content: "";
+  position: absolute;
+  left: -0.4rem;
+  width: 1.25rem;
+  height: 1px;
+  background: #fff;
+  opacity: 0.45;
+  transform: scaleX(calc(0.4 + 0.6 * var(--near, 0)));
+  transform-origin: left;
+}
+
+.ruler li[data-passed] a::before,
+.ruler a[aria-current]::before {
+  opacity: 1;
+}
+
+/* What happens there, with the height below it. */
+.label {
+  display: grid;
+  line-height: 1.25;
+  transform-origin: left;
+  transition: transform var(--move) var(--ease);
+  white-space: nowrap;
+}
+
+.label strong {
+  font-weight: 600;
+}
+
+.label span {
+  font-size: 0.75rem;
+}
+
+.ruler a:hover .label,
+.ruler a[aria-current] .label {
+  transform: scale(1.15);
+}
+
+.ruler a[aria-current] {
+  color: #fff;
+}

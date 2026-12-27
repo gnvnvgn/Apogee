@@ -1,0 +1,58 @@
+{
+  "id": "jupiter",
+  "kind": "planet",
+  "name": "Jupiter",
+  "summary": "Jupiter is the largest planet, a giant ball of gas and liquid with a storm wider than Earth.",
+  "explanation": [
+    "Jupiter is 11 times as wide as [[earth|Earth]]. It has no ground to stand on. It is made mostly of hydrogen and helium, the same as the Sun.",
+    "The stripes are cold, windy clouds of ammonia and water. The Great Red Spot is a storm bigger than Earth. People have watched it for more than 300 years.",
+    "Jupiter turns faster than any other planet. A day lasts only 9.9 hours. A year takes about 12 Earth years.",
+    "It has thin, dark rings that are hard to see, and more than a hundred moons. The Juno spacecraft has been in orbit around it since 2016."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "142,984 km",
+      "source": 1
+    },
+    {
+      "label": "Length of a day",
+      "value": "9.9 hours",
+      "source": 1
+    },
+    {
+      "label": "Known moons",
+      "value": "115",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Jupiter: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "title": "Pioneer 10",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/pioneer-10/"
+    },
+    {
+      "title": "Galileo",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/galileo/"
+    },
+    {
+      "title": "Juno",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/juno/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

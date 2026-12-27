@@ -1,0 +1,43 @@
+{
+  "id": "low-earth-orbit",
+  "kind": "term",
+  "name": "Low Earth orbit",
+  "matches": ["orbit:Low Earth Orbit"],
+  "summary": "Low Earth orbit is the region of space closest to Earth, below 2,000 kilometres.",
+  "explanation": [
+    "Low Earth orbit, or LEO, covers every [[orbit]] up to 2,000 kilometres high. The [[iss|International Space Station]] is here. So are [[starlink|Starlink]] and many satellites that photograph Earth.",
+    "“Low” is only low for space. Passenger planes fly at about 12 kilometres. Even the lowest satellites are more than ten times higher than that.",
+    "Being close has benefits. Cameras see more detail, signals arrive sooner and crews are easier to reach. The price is speed: satellites here must travel at about 7.8 kilometres per second to stay up, and they circle Earth in about 90 minutes. A single one is above you for only a short time."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "below 2,000 km",
+      "source": 1
+    },
+    {
+      "label": "Speed",
+      "value": "about 7.8 km per second",
+      "source": 1
+    },
+    {
+      "label": "Time for one lap",
+      "value": "about 90 minutes",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Starlink technology",
+      "publisher": "Starlink",
+      "url": "https://starlink.com/technology"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

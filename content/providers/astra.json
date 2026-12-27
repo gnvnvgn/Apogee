@@ -1,0 +1,38 @@
+{
+  "id": "astra",
+  "kind": "provider",
+  "name": "Astra",
+  "launchLibraryIds": [285],
+  "summary": "Astra is an American company that makes satellite engines and is developing a small rocket.",
+  "explanation": [
+    "Astra has two main products. The first is a small engine for satellites that are already in space. Satellites use such engines to stay in the right [[orbit]], much as a boat uses its motor to hold its place in a current. Astra says these engines have run for thousands of hours in orbit.",
+    "The second is [[astra-rocket-4|Rocket 4]], a small [[rocket]] that is still in development. The whole launch system is designed to fit in containers, so it can be moved to different places.",
+    "Astra is aiming for up to one launch a week. That is a target, and the company adds that it depends on when launch sites are free."
+  ],
+  "facts": [
+    {
+      "label": "Rocket",
+      "value": "Rocket 4, in development",
+      "source": 1
+    },
+    {
+      "label": "Also makes",
+      "value": "Engines for satellites",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Astra",
+      "publisher": "Astra",
+      "url": "https://astra.com/"
+    },
+    {
+      "title": "Launch services",
+      "publisher": "Astra",
+      "url": "https://astra.com/launch-services"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

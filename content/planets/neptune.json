@@ -1,0 +1,48 @@
+{
+  "id": "neptune",
+  "kind": "planet",
+  "name": "Neptune",
+  "summary": "Neptune is the planet farthest from the Sun, a dark, cold world with very fast winds.",
+  "explanation": [
+    "Neptune is about four times as wide as [[earth|Earth]] and 30 times as far from the Sun. Sunlight needs four hours to get there. One year lasts about 165 Earth years.",
+    "It is a giant of thick, hot fluid under deep, cold air. Its winds are the fastest we know of on any planet: more than 2,000 km/h.",
+    "Neptune was the first planet found by doing sums. In 1846 people worked out where it had to be, looked, and there it was.",
+    "It has 16 known moons and at least five rings. Voyager 2 is the only spacecraft that has been there, in 1989."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "49,528 km",
+      "source": 1
+    },
+    {
+      "label": "Winds",
+      "value": "more than 2,000 km/h",
+      "source": 2
+    },
+    {
+      "label": "Known moons",
+      "value": "16",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Neptune: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+      "title": "Voyager 2",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-2/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

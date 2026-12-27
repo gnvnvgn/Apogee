@@ -1,0 +1,53 @@
+{
+  "id": "pslv",
+  "kind": "rocket",
+  "name": "PSLV",
+  "launchLibraryIds": [38],
+  "summary": "PSLV is an Indian rocket that has flown since 1993 and once launched 104 satellites on a single flight.",
+  "explanation": [
+    "PSLV is short for Polar Satellite Launch Vehicle. India's space agency, [[isro|ISRO]], built it to place satellites in [[polar-orbit|orbits that pass over the poles]]. From there they can see the whole Earth as it turns below.",
+    "It is 44 metres tall and has four [[stage|stages]]. The larger XL version weighs 320 tonnes at lift-off. It can carry 1,750 kilograms to a [[sun-synchronous-orbit|Sun-synchronous orbit]], about the weight of a large car.",
+    "The first launch was on 20 September 1993. PSLV later sent two famous spacecraft on their way: Chandrayaan-1 to the Moon in 2008, and the Mars Orbiter in 2013. One flight, named C37, carried 104 satellites."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "44 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "320 tonnes (XL version)",
+      "source": 1
+    },
+    {
+      "label": "Stages",
+      "value": "4",
+      "source": 1
+    },
+    {
+      "label": "To Sun-synchronous orbit",
+      "value": "1,750 kg",
+      "source": 1
+    },
+    {
+      "label": "First launch",
+      "value": "20 September 1993",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "PSLV",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/PSLV_CON.html"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

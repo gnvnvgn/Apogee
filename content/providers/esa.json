@@ -1,0 +1,57 @@
+{
+  "id": "esa",
+  "kind": "provider",
+  "name": "ESA",
+  "summary": "ESA is the European Space Agency, in which European countries explore space together.",
+  "explanation": [
+    "ESA was created in 1975. Its member countries put their money and knowledge together, so they can do things that no single European country could manage alone. It is like neighbours who share the cost of a large machine that each needs only now and then.",
+    "ESA studies Earth, the solar system and the wider universe. It also develops satellites and rockets, including [[ariane-6|Ariane 6]] and [[vega-c|Vega-C]].",
+    "By its founding rules, its work must be for peaceful purposes only. ESA is a partner in the [[iss|International Space Station]] and in the [[webb|James Webb Space Telescope]]. Its New Norcia ground station helps bring in data from NASA's [[roman|Roman]] telescope."
+  ],
+  "facts": [
+    {
+      "label": "Created",
+      "value": "1975",
+      "source": 1
+    },
+    {
+      "label": "Rockets",
+      "value": "Ariane 6 and Vega-C",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "ESA facts",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/About_Us/Corporate_news/ESA_facts"
+    },
+    {
+      "title": "Ariane 6 overview",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+    },
+    {
+      "title": "Vega-C",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C"
+    },
+    {
+      "title": "Space station facts and figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "title": "About Webb",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/about-overview/"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

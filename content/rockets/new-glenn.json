@@ -1,0 +1,48 @@
+{
+  "id": "new-glenn",
+  "kind": "rocket",
+  "name": "New Glenn",
+  "launchLibraryIds": [138],
+  "summary": "New Glenn is a large rocket from Blue Origin with a reusable lower stage.",
+  "explanation": [
+    "New Glenn is Blue Origin's rocket for heavy loads. It is named after John Glenn, the first American to [[orbit]] Earth.",
+    "Its first [[stage]] has seven engines and is designed to fly at least 25 times. The engines burn liquefied natural gas, which is natural gas cooled until it turns liquid. The second stage has two engines that run on liquid hydrogen and can restart in space.",
+    "The nose cone, or [[fairing]], is seven metres wide. Blue Origin says it has twice the volume of the common five-metre size, so customers can pack bigger satellites. New Glenn can carry 45 tonnes to [[low-earth-orbit|low Earth orbit]]. That equals 30 cars weighing 1.5 tonnes each."
+  ],
+  "facts": [
+    {
+      "label": "Nose cone width",
+      "value": "7 m",
+      "source": 1
+    },
+    {
+      "label": "Engines at lift-off",
+      "value": "7",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "45 tonnes",
+      "source": 1
+    },
+    {
+      "label": "To geostationary transfer orbit",
+      "value": "more than 13 tonnes",
+      "source": 1
+    },
+    {
+      "label": "Planned reuse",
+      "value": "at least 25 flights per first stage",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Glenn",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/new-glenn"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

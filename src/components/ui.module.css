@@ -1,0 +1,154 @@
+/* Small things that the homepage and the newer pages share. */
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 3rem;
+  padding-inline: 1.35rem;
+  border: 1px solid rgb(255 255 255 / 0.55);
+  border-radius: 999px;
+  background: rgb(3 8 20 / 0.45);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  place-self: start;
+  transition:
+    background-color var(--quick) linear,
+    color var(--quick) linear;
+}
+
+.button:hover {
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+.button svg,
+.arrow {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  transition: transform var(--move) var(--ease);
+}
+
+.button:hover svg,
+a:hover > .arrow {
+  transform: translateX(0.3rem);
+}
+
+/* Notes and sources, one tap away. */
+.info button {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-block: -0.6rem;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.info button:hover {
+  color: #fff;
+}
+
+.info svg {
+  width: 1.2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.note {
+  max-width: min(26rem, 100vw - 2.5rem);
+  margin: auto;
+  padding: 1.5rem;
+  border: 1px solid rgb(255 255 255 / 0.3);
+  border-radius: 1.25rem;
+  background: #0a1626;
+  color: var(--ink);
+  font-size: 1rem;
+  font-stretch: 100%;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.note:popover-open {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.note::backdrop {
+  background: rgb(2 5 12 / 0.6);
+}
+
+.pause {
+  position: fixed;
+  z-index: 4;
+  right: 1rem;
+  bottom: var(--pause-bottom, 1rem);
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgb(255 255 255 / 0.45);
+  border-radius: 999px;
+  background: rgb(4 12 32 / 0.7);
+  color: #f1f6f7;
+  cursor: pointer;
+}
+
+.pause:hover {
+  background: #0c2650;
+}
+
+.pause svg {
+  width: 0.75rem;
+  fill: currentColor;
+}
+
+.info {
+  display: inline-block;
+}
+
+/* A scene that stands still while you scroll through it, see scroll-scene.tsx. */
+.scene,
+.pinned {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (height >= 32rem) {
+  .scene {
+    height: var(--length, 250svh);
+  }
+
+  .pinned {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+  }
+}
+
+.backdrop {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

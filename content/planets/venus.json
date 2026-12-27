@@ -1,0 +1,53 @@
+{
+  "id": "venus",
+  "kind": "planet",
+  "name": "Venus",
+  "summary": "Venus is the hottest planet, almost as big as Earth and always wrapped in thick clouds.",
+  "explanation": [
+    "Venus is almost the same size as [[earth|Earth]], but nobody could live there. Its surface is about 465 °C, hot enough to melt lead.",
+    "The reason is its air. It is thick and traps heat like the glass of a greenhouse. The air presses down about 93 times harder than ours. The clouds are made of sulfuric acid.",
+    "Venus also turns the other way, so the Sun rises in the west. It turns very slowly: once in 243 Earth days, longer than its year of 225 days.",
+    "Clouds hide the ground, so we made maps of it with radar. The Magellan spacecraft mapped 98% of the surface that way."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "12,104 km",
+      "source": 1
+    },
+    {
+      "label": "Average temperature",
+      "value": "464 °C",
+      "source": 1
+    },
+    {
+      "label": "Moons",
+      "value": "None",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Venus: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "title": "Venus: exploration",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/venus/exploration/"
+    },
+    {
+      "title": "Magellan",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/magellan/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

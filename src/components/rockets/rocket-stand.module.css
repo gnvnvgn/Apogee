@@ -1,0 +1,166 @@
+/* The flat drawing decides where the rocket stands. The 3D model takes exactly its place. */
+.room {
+  --metre: min(
+    calc(var(--stand-high, 60svh) / var(--tall)),
+    calc(var(--stand-wide, 60vw) / var(--across))
+  );
+
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.room:active {
+  cursor: grabbing;
+}
+
+.room > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  mask-image: linear-gradient(transparent, #000 12%, #000 84%, transparent);
+}
+
+.room[data-three] > canvas {
+  opacity: 1;
+}
+
+.place {
+  position: absolute;
+  bottom: var(--stand-floor, 16svh);
+  left: var(--stand-at, 50%);
+  transform: translateX(-50%);
+}
+
+.room[data-three] [data-drawn] {
+  opacity: 0;
+}
+
+/* While the 3D model loads, nothing shows. If that takes long, the drawing does. */
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .room > canvas {
+    transition: opacity 900ms linear;
+  }
+
+  .room:not([data-three]) [data-drawn] {
+    animation: wait 5s;
+  }
+
+  @keyframes wait {
+    from,
+    to {
+      opacity: 0;
+    }
+  }
+}
+
+.ruler {
+  position: absolute;
+  inset: 0 calc(100% + clamp(1rem, 2.5vw, 3rem)) 0 auto;
+  width: 0.75rem;
+  border: solid rgb(255 255 255 / 0.55);
+  border-width: 1px 0 1px;
+  background: linear-gradient(rgb(255 255 255 / 0.55), rgb(255 255 255 / 0.55)) center /
+    1px 100% no-repeat;
+  pointer-events: none;
+}
+
+.ruler span {
+  position: absolute;
+  top: 50%;
+  right: 1.25rem;
+  font-size: clamp(1.25rem, 2vw, 2.25rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+
+/* The room for the loose pieces beside each other. */
+.span {
+  position: absolute;
+  bottom: var(--stand-floor, 16svh);
+  left: var(--stand-at, 50%);
+  width: var(--stand-span, var(--stand-wide, 60vw));
+  height: var(--stand-high, 60svh);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.outline {
+  display: block;
+  overflow: visible;
+  fill: rgb(169 210 255 / 0.08);
+  stroke: #a9d2ff;
+}
+
+.outline path {
+  vector-effect: non-scaling-stroke;
+}
+
+.ruler {
+  transition: opacity var(--move) linear;
+}
+
+.room[data-apart] .ruler {
+  opacity: 0;
+}
+
+.signs {
+  position: absolute;
+  top: calc(100% - var(--stand-floor, 16svh) + 1.1rem);
+  left: var(--stand-at, 50%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.signs span {
+  position: absolute;
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  width: 7.5rem;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.signs b {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 1px solid var(--glow, #ffc79a);
+  border-radius: 50%;
+  background: rgb(4 10 24 / 0.8);
+  color: var(--glow, #ffc79a);
+}
+
+.controls {
+  position: absolute;
+  bottom: 1rem;
+  left: var(--stand-at, 50%);
+  transform: translateX(-50%);
+}
+
+/* On a small screen the numbers are enough: the list below has the names. */
+@media (width < 60rem) {
+  .signs span {
+    width: 1.9rem;
+    font-size: 0;
+  }
+
+  .signs b {
+    font-size: 0.9375rem;
+  }
+}

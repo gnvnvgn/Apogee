@@ -1,0 +1,63 @@
+{
+  "id": "jaxa",
+  "kind": "provider",
+  "name": "JAXA",
+  "launchLibraryIds": [37],
+  "summary": "JAXA is Japan's space agency, which works on rockets, satellites and aircraft research.",
+  "explanation": [
+    "JAXA stands for Japan Aerospace Exploration Agency. It was made by joining three older Japanese organisations, which worked on space science, aircraft and space development. It marked its tenth birthday in 2013.",
+    "Having everything in one place means JAXA can follow an idea from first research to daily use. It is like a school, a workshop and a testing ground under one roof.",
+    "JAXA developed the [[h3|H3]] and Epsilon rockets, which launch from Japan. It is also one of the five agencies behind the [[iss|International Space Station]]. Its Misasa ground station helps receive data from NASA's [[roman|Roman Space Telescope]]."
+  ],
+  "facts": [
+    {
+      "label": "Country",
+      "value": "Japan",
+      "source": 1
+    },
+    {
+      "label": "Formed from",
+      "value": "three earlier organisations",
+      "source": 1
+    },
+    {
+      "label": "Rockets",
+      "value": "H3 and Epsilon",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "About JAXA",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/about/jaxa/index.html"
+    },
+    {
+      "title": "H3 launch vehicle",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/projects/rockets/h3/"
+    },
+    {
+      "title": "Epsilon launch vehicle",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/projects/rockets/epsilon/"
+    },
+    {
+      "title": "Space station facts and figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    },
+    {
+      "title": "Launch schedule of the Epsilon-7, 1 December 2026",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/press/2026/12/20261201-1_e.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "coronagraph",
+  "kind": "instrument",
+  "name": "Coronagraph Instrument",
+  "summary": "The Coronagraph blocks the glare of a star so that faint planets beside it can be seen.",
+  "explanation": [
+    "A planet next to a star is like a firefly next to a searchlight. The planet is there, but the glare hides it. The Coronagraph on the [[roman|Roman Space Telescope]] solves this by blocking the star.",
+    "It uses masks and two bendable mirrors. Thousands of tiny pistons change the shape of the mirrors to cancel stray light. They can correct errors smaller than the width of a strand of DNA.",
+    "The instrument is a test for future telescopes. In December 2026, NASA reported that it had dimmed one star by more than 10 million times, which passed the goal set for it. The team hopes to photograph [[exoplanet|planets]] as large as Jupiter around stars like our Sun."
+  ],
+  "facts": [
+    {
+      "label": "Purpose",
+      "value": "Technology test",
+      "source": 1
+    },
+    {
+      "label": "Starlight blocked",
+      "value": "by more than 10 million times",
+      "source": 2
+    },
+    {
+      "label": "Bendable mirrors",
+      "value": "2",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coronagraph Instrument",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"
+    },
+    {
+      "title": "Roman Coronagraph achieves key goal, 22 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

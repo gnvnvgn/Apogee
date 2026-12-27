@@ -1,0 +1,524 @@
+.map {
+  --glow: #ffc79a;
+
+  display: grid;
+  gap: 2rem;
+}
+
+.intro,
+.side,
+.where {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.intro {
+  gap: 1.5rem;
+}
+
+.intro h1 {
+  font-size: clamp(2rem, 3.1vw, 3.5rem);
+  font-stretch: 108%;
+  line-height: 1;
+}
+
+.side h2 {
+  font-size: clamp(1.5rem, 2vw, 2rem);
+  font-stretch: 104%;
+  line-height: 1.1;
+}
+
+/* One block at a time, behind three tabs. */
+.tabbed {
+  min-width: 0;
+  border: 1px solid rgb(255 255 255 / 0.22);
+  border-radius: 1.5rem;
+  background: rgb(6 13 26 / 0.82);
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid rgb(255 255 255 / 0.22);
+}
+
+.tabs button {
+  position: relative;
+  min-height: 3.5rem;
+  padding: 0.5rem;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.15;
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  color: #fff;
+}
+
+.tabs button:focus-visible {
+  outline-offset: -5px;
+  border-radius: 1.25rem;
+}
+
+.tabs [aria-selected="true"] {
+  color: #fff;
+}
+
+.tabs [aria-selected="true"]::after {
+  position: absolute;
+  inset: auto 1.25rem -1px;
+  height: 3px;
+  background: var(--glow);
+  content: "";
+}
+
+.panel {
+  padding: clamp(1.25rem, 2vw, 1.75rem);
+}
+
+.panel > section {
+  display: grid;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.actions,
+.switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.switch button {
+  min-height: 2.75rem;
+  padding: 0.35rem 1.1rem;
+  border: 1px solid rgb(255 255 255 / 0.32);
+  border-radius: 1.4rem;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.switch button:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+
+.switch button[aria-pressed="true"] {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+.switch .change {
+  padding-inline: 0.5rem;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.above {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  border: 0;
+}
+
+.groups input {
+  position: absolute;
+  opacity: 0;
+}
+
+.groups span,
+.results button {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.35rem 1.1rem;
+  border: 1px solid rgb(255 255 255 / 0.32);
+  border-radius: 1.4rem;
+  background: rgb(3 8 20 / 0.45);
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition:
+    background-color var(--quick) linear,
+    color var(--quick) linear;
+}
+
+.groups span:hover,
+.results button:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+
+.groups input:checked + span,
+.results button[aria-pressed="true"] {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+.groups input:focus-visible + span {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1rem;
+  color: var(--soft);
+}
+
+.globe {
+  position: relative;
+  min-width: 0;
+}
+
+.canvas {
+  display: grid;
+  width: calc(100% + 2 * var(--side));
+  height: 100vw;
+  max-height: 78svh;
+  margin-inline: calc(-1 * var(--side));
+  place-items: center;
+  /* Sideways turns the globe. Up and down still scrolls the page on a phone. */
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.canvas:active {
+  cursor: grabbing;
+}
+
+.below {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.below > :last-child button {
+  margin-block: 0;
+}
+
+.controls {
+  display: flex;
+  border: 1px solid rgb(255 255 255 / 0.26);
+  border-radius: 999px;
+  background: rgb(3 8 20 / 0.6);
+}
+
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: rgb(255 255 255 / 0.16);
+}
+
+.controls svg {
+  width: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.75;
+}
+
+.small {
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+
+.live {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--live);
+}
+
+.live::before {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+/* Two large figures first, then the rest in rows. */
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.5rem;
+}
+
+.facts > div {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding-block: 0.55rem;
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+/* The first two, height and speed, stand side by side in large figures. */
+.facts > div:has(.number) {
+  display: grid;
+  grid-column: auto;
+  align-content: space-between;
+  padding-bottom: 1rem;
+}
+
+.facts dt {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.facts dd {
+  font-variant-numeric: tabular-nums;
+}
+
+.facts .number {
+  font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+  font-stretch: 78%;
+  font-weight: 650;
+  line-height: 1.15;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 0.5rem;
+  max-width: 30rem;
+}
+
+.field label {
+  grid-column: 1 / -1;
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.field input {
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0 1.25rem;
+  border: 1px solid rgb(255 255 255 / 0.5);
+  border-radius: 999px;
+  background: rgb(3 8 20 / 0.6);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.0625rem;
+}
+
+.field input::placeholder {
+  color: var(--soft);
+}
+
+.other {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+.other button,
+.name {
+  min-height: 2.75rem;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+}
+
+.name {
+  min-height: 1.75rem;
+  font-weight: 600;
+}
+
+.other button:hover,
+.name:hover {
+  text-decoration-thickness: 2px;
+}
+
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.results small {
+  opacity: 0.8;
+  font-size: 0.875rem;
+}
+
+.next {
+  display: grid;
+  line-height: 1.1;
+}
+
+.next span {
+  color: var(--soft);
+}
+
+.next strong {
+  color: var(--glow);
+  font-size: clamp(2.5rem, 4vw, 3.75rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+}
+
+.passes {
+  list-style: none;
+}
+
+.passes li {
+  display: grid;
+  grid-template-columns: 4.25rem 3.5rem minmax(0, 1fr);
+  gap: 0 1rem;
+  align-items: center;
+  padding-block: 0.85rem;
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+}
+
+.when {
+  display: grid;
+  line-height: 1.15;
+}
+
+.when span {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.when time {
+  font-size: 1.375rem;
+  font-stretch: 85%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.bow {
+  width: 100%;
+  fill: none;
+  stroke: rgb(255 255 255 / 0.3);
+  stroke-width: 1.5;
+}
+
+.bow path + path {
+  stroke: rgb(255 255 255 / 0.55);
+  stroke-width: 2.5;
+}
+
+.passes [data-visible] .bow path + path {
+  stroke: var(--glow);
+}
+
+@media (width >= 64rem) {
+  .map {
+    grid-template:
+      "intro globe" auto
+      "side globe" 1fr / minmax(24rem, 31rem) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4svh, 2.5rem) clamp(1.5rem, 3vw, 4rem);
+  }
+
+  .intro {
+    grid-area: intro;
+  }
+
+  .side {
+    grid-area: side;
+  }
+
+  .globe {
+    position: sticky;
+    top: 0;
+    grid-area: globe;
+    align-self: start;
+    height: 100svh;
+    /* The page starts below the header, the globe fills the whole height. */
+    margin-top: calc(-1 * var(--header-height) - 2rem);
+  }
+
+  .canvas {
+    /* The glow of the air runs on behind the words. */
+    width: calc(100% + var(--side) + 5rem);
+    height: 100%;
+    max-height: none;
+    margin-inline: -5rem calc(-1 * var(--side));
+  }
+
+  .intro,
+  .side {
+    position: relative;
+    z-index: 1;
+  }
+
+  .above {
+    position: absolute;
+    z-index: 1;
+    inset: calc(var(--header-height) + 2rem) 0 auto;
+    justify-items: center;
+  }
+
+  .groups,
+  .group {
+    justify-content: center;
+  }
+
+  .below {
+    position: absolute;
+    inset: auto 0 1.25rem;
+  }
+}
+
+@media (width < 30rem) {
+  .tabs button {
+    font-size: 0.9375rem;
+  }
+}
+
+@media (width < 26rem) {
+  .below {
+    gap: 0.25rem;
+  }
+
+  .controls button {
+    width: 2.35rem;
+  }
+}

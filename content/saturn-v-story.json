@@ -1,0 +1,272 @@
+{
+  "id": "saturn-v",
+  "title": "Saturn V, from the ground to the Moon",
+  "intro": "On 16 July 1969 this [[rocket]] left Florida with three people on board. Four days later, two of them landed on the Moon.",
+  "stagesTitle": "Three rockets in one",
+  "stagesIntro": "A rocket has to carry its own fuel, and empty tanks are dead weight. So the Saturn V was built in three [[stage|stages]], stacked like a tower. Each one did its part and was then dropped.",
+  "stages": [
+    {
+      "part": "third",
+      "name": "Third stage",
+      "text": "One engine. It gave the last push into [[orbit]]. Later it fired again to leave Earth.",
+      "sources": [2]
+    },
+    {
+      "part": "second",
+      "name": "Second stage",
+      "text": "Five engines that burned hydrogen, a very light gas cooled until it is liquid. It took the rocket almost into [[orbit]].",
+      "sources": [2, 3]
+    },
+    {
+      "part": "first",
+      "name": "First stage",
+      "text": "Five F-1 engines that burned a type of kerosene. Their only job was to lift the full rocket through the thickest air.",
+      "sources": [2, 3]
+    }
+  ],
+  "beats": [
+    {
+      "id": "lift-off",
+      "title": "Lift-off",
+      "status": "Lift-off",
+      "zone": "sky",
+      "state": "lift-off",
+      "time": "0 seconds",
+      "height": 0,
+      "speed": 0,
+      "text": [
+        "It is 9:32 in the morning in Florida. Five engines push Neil Armstrong, Buzz Aldrin and Michael Collins off the ground.",
+        "The full rocket weighs 2.8 million kilograms, as much as about 400 elephants. The engines burn so much [[propellant]] that it gets lighter every second."
+      ],
+      "sources": [1, 4]
+    },
+    {
+      "id": "sound",
+      "title": "Faster than sound",
+      "status": "Speed of sound",
+      "zone": "sky",
+      "state": "sound",
+      "time": "1 minute 6 seconds",
+      "height": 7.8,
+      "speed": 1157,
+      "text": [
+        "After just over a minute the rocket overtakes its own noise. It is already almost 8 kilometres up.",
+        "It no longer goes straight up. It leans over more and more, because staying in space needs speed sideways, not only height."
+      ],
+      "sources": [4]
+    },
+    {
+      "id": "pressure",
+      "title": "The air pushes back",
+      "status": "Max Q",
+      "zone": "stratosphere",
+      "state": "pressure",
+      "time": "1 minute 23 seconds",
+      "height": 13.6,
+      "speed": 1814,
+      "text": [
+        "Hold your hand out of a car window and you feel the air push. The faster you go, the harder it pushes.",
+        "This is the moment when the air pushes hardest on the Saturn V. It is already fast, and the air is still fairly thick. Higher up the air gets thinner, and the push fades."
+      ],
+      "sources": [4]
+    },
+    {
+      "id": "first-stage",
+      "title": "The first stage falls away",
+      "status": "Stage 1 off",
+      "zone": "edge",
+      "state": "first-stage",
+      "time": "2 minutes 42 seconds",
+      "height": 66.1,
+      "speed": 8616,
+      "text": [
+        "The first stage has stopped its engines after less than three minutes. It drops off and falls into the Atlantic Ocean, about 660 kilometres from the launch site.",
+        "The five engines of the second stage take over. About half a minute later the pointed tower on top goes too. It was there to pull the crew away in an emergency."
+      ],
+      "sources": [2, 4, 5]
+    },
+    {
+      "id": "second-stage",
+      "title": "Almost in orbit",
+      "status": "Stage 2 off",
+      "zone": "orbit",
+      "state": "second-stage",
+      "time": "9 minutes 8 seconds",
+      "height": 187.3,
+      "speed": 23447,
+      "text": [
+        "The second stage has done the longest part of the climb, more than six minutes. Now it falls into the ocean as well.",
+        "What is left is the third stage with the spacecraft on top. Its single engine starts for the first time."
+      ],
+      "sources": [4, 5]
+    },
+    {
+      "id": "orbit",
+      "title": "One and a half laps around Earth",
+      "status": "In orbit",
+      "zone": "orbit",
+      "state": "orbit",
+      "time": "11 minutes 49 seconds",
+      "height": 191.1,
+      "speed": 26602,
+      "text": [
+        "The engine stops and everything on board floats. The rocket is in [[orbit]]: it falls around Earth without ever hitting the ground.",
+        "One lap takes 88 minutes. Apollo 11 makes one and a half of them."
+      ],
+      "sources": [4]
+    },
+    {
+      "id": "to-the-moon",
+      "title": "The push to the Moon",
+      "status": "Moon push",
+      "zone": "orbit",
+      "state": "to-the-moon",
+      "time": "2 hours 50 minutes",
+      "height": 334.4,
+      "speed": 39003,
+      "text": [
+        "The third stage fires a second time, for almost six minutes. It makes the spacecraft fast enough to reach the Moon.",
+        "At this speed you would fly around the whole Earth in about an hour."
+      ],
+      "sources": [4]
+    },
+    {
+      "id": "lander",
+      "title": "The Saturn V says goodbye",
+      "status": "Farewell",
+      "zone": "orbit",
+      "state": "lander",
+      "time": "3 hours 24 minutes",
+      "height": 9848,
+      "text": [
+        "The lander has travelled inside the top of the rocket. The crew flies their spacecraft free, turns it around and docks with the lander. Then the two leave the third stage together.",
+        "The work of the Saturn V is finished. Its empty third stage flies past the Moon and ends up in an orbit around the Sun."
+      ],
+      "sources": [4]
+    },
+    {
+      "id": "moon",
+      "title": "The Eagle lands",
+      "status": "Moon landing",
+      "zone": "deep",
+      "state": "moon",
+      "time": "4 days 6 hours 46 minutes",
+      "height": 384400,
+      "text": [
+        "On 20 July 1969 the lander, called Eagle, comes down on its own engine. Neil Armstrong and Buzz Aldrin stand inside. The spacecraft that will take them home stays in orbit around the Moon.",
+        "Close to the ground the flame blows dust away in all directions. Then the engine stops, and it is quiet."
+      ],
+      "sources": [4, 5, 6, 7],
+      "basis": "average"
+    },
+    {
+      "id": "first-step",
+      "title": "One small step",
+      "status": "First step",
+      "zone": "deep",
+      "state": "step",
+      "time": "4 days 13 hours 24 minutes",
+      "height": 384400,
+      "text": [
+        "Neil Armstrong climbs down the ladder and puts his foot on the Moon. He says: \"That's one small step for a man, one giant leap for mankind.\" Buzz Aldrin follows a little later.",
+        "Of the 111 metres that stood on the launch pad, only a small cabin comes home. It lands in the ocean on 24 July."
+      ],
+      "sources": [4, 5, 6, 7],
+      "basis": "average"
+    }
+  ],
+  "introSources": [6],
+  "light": "day",
+  "stagesSources": [1],
+  "facts": [
+    {
+      "value": "39,003",
+      "unit": "km an hour",
+      "label": "Speed after the push to the Moon",
+      "sources": [4]
+    },
+    {
+      "value": "2.8",
+      "unit": "million kg",
+      "label": "Weight at lift-off, as much as about 400 elephants",
+      "sources": [1]
+    },
+    {
+      "value": "3",
+      "unit": "people",
+      "label": "On board. Two of them walked on the Moon",
+      "sources": [6]
+    },
+    {
+      "value": "3",
+      "unit": "stages",
+      "label": "Each one did its part and was then dropped",
+      "sources": [1]
+    },
+    {
+      "value": "4",
+      "unit": "days",
+      "label": "And almost 7 hours, from lift-off to the landing on the Moon",
+      "sources": [4, 5]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Height and speed",
+      "text": "We converted NASA's figures from nautical miles and feet per second. Speeds are measured against the turning Earth. Only the push to the Moon is measured against the centre of Earth."
+    },
+    {
+      "title": "The drawings",
+      "text": "They are our own and simplified. They are not at one scale, and the angles are not measured. Names and flags are drawn because they were on the real rocket. Apogee has no link with NASA."
+    }
+  ],
+  "noteSources": [4],
+  "next": [
+    {
+      "title": "Back to the Moon",
+      "text": "Saturn V rockets also took astronauts to the Moon on Apollo 12, 14, 15, 16 and 17."
+    },
+    {
+      "title": "The last flight",
+      "text": "The last one flew in 1973 and carried the Skylab space station. Read more about the [[saturn-v|Saturn V]]."
+    }
+  ],
+  "nextSources": [1],
+  "sources": [
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    },
+    {
+      "title": "Looking closer at the Saturn V",
+      "publisher": "National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/looking-closer-saturn-v"
+    },
+    {
+      "title": "Apollo Expeditions to the Moon, chapter 3",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-3-2.html"
+    },
+    {
+      "title": "Apollo by the Numbers, Apollo 11 tables",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf"
+    },
+    {
+      "title": "Apollo 11 timeline",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11i_Timeline.htm"
+    },
+    {
+      "title": "Apollo 11",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "title": "Moon facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/moon/facts/"
+    }
+  ]
+}

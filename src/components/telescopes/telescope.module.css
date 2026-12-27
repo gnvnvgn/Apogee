@@ -1,0 +1,857 @@
+/* The pages about one telescope. Everything is in its final state without scripts or with less motion. */
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+  --glow: #ffc79a;
+
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.main h2 {
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+.lead {
+  max-width: 36ch;
+  color: var(--soft);
+  font-size: clamp(1.125rem, 1.5vw, 1.5rem);
+}
+
+/* A sources button on a line of its own lines up with the text. */
+:is(.steps, .arrived, .goals) > div:last-child:not([class*="line"]) {
+  margin-left: -0.75rem;
+}
+
+.since {
+  display: flex;
+  align-items: center;
+  color: var(--soft);
+}
+
+/* The telescope in 3D takes the place of the flat drawings, see flight.ts. */
+.stage {
+  opacity: 0;
+  transition: opacity 900ms linear;
+}
+
+.main[data-three="flight"] .stage {
+  opacity: 1;
+}
+
+.main[data-three] :is(.telescope, .folded, .craft) > svg,
+.main[data-three="flight"] .earth::before {
+  visibility: hidden;
+}
+
+/*
+ * While the model loads nothing shows, so nobody first sees the flat drawing. If that takes
+ * too long, or without 3D, the drawings do show.
+ */
+@media (scripting: enabled) {
+  .main:not([data-three], [data-flat]) :is(.telescope, .folded, .craft) > svg,
+  .main:not([data-three], [data-flat]) .earth::before {
+    animation: wait 6s;
+  }
+}
+
+@keyframes wait {
+  from,
+  to {
+    opacity: 0;
+  }
+}
+
+.main[data-three="stills"] .craft > svg {
+  visibility: visible;
+}
+
+.main[data-three] :is(.telescope, .folded) {
+  position: relative;
+  cursor: pointer;
+}
+
+.main[data-three] .folded {
+  cursor: auto;
+}
+
+.main :global(canvas.still) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* 1. The telescope, to take apart */
+.opening {
+  position: relative;
+  display: grid;
+  grid-template:
+    "title" auto
+    "rocket" minmax(20rem, 58svh)
+    "choices" auto
+    "texts" auto / minmax(0, 1fr);
+  gap: 1.5rem 3rem;
+  padding: calc(var(--header-height) + clamp(1rem, 5svh, 4rem)) var(--side) 4rem;
+}
+
+/* Keeps the menu and the words readable when a part comes close. */
+.main[data-three="flight"] .opening::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(#03060d, transparent 9rem);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--reveal) linear;
+}
+
+.main[data-three="flight"] .opening:has(input:checked:not([value=""]))::before {
+  opacity: 0.92;
+}
+
+.title {
+  grid-area: title;
+  display: grid;
+  align-content: start;
+  gap: 1.25rem;
+}
+
+.telescope {
+  height: 100%;
+  padding-block: 1.5rem;
+}
+
+.main .opening fieldset span {
+  border-radius: 999px;
+}
+
+/* 2. Unfolding */
+.unfolding {
+  --length: 340svh;
+}
+
+.unfolding > div {
+  display: grid;
+  gap: 2rem;
+  padding: calc(var(--header-height) + 1rem) var(--side) 2rem;
+}
+
+.folded {
+  height: 50svh;
+  min-height: 16rem;
+}
+
+.unfolding .steps {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1.5rem;
+}
+
+.steps ol {
+  display: grid;
+  gap: 2rem;
+  list-style: none;
+}
+
+.steps li {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 38ch;
+}
+
+.steps h3,
+.arrived h3 {
+  font-size: var(--size-title);
+  line-height: 1.1;
+}
+
+.date {
+  color: var(--glow);
+  font-weight: 600;
+}
+
+.steps li > p:last-child,
+.arrived p {
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+/* 3. The trip */
+.trip {
+  --length: 260svh;
+}
+
+.trip > div {
+  display: grid;
+  align-content: center;
+  gap: clamp(2rem, 9svh, 6rem);
+  padding: calc(var(--header-height) + 1rem) var(--side) 2rem;
+}
+
+.far {
+  display: grid;
+  gap: 1rem;
+}
+
+.distance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1rem;
+  font-size: var(--size-title);
+  font-weight: 600;
+}
+
+.distance span:nth-child(2) {
+  white-space: nowrap;
+  font-size: clamp(3.5rem, 13vw, 13rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  line-height: 0.95;
+}
+
+/* On its own line on phones, so nothing moves when the number grows. */
+@media (width < 60rem) {
+  .distance span:last-child {
+    flex-basis: 100%;
+  }
+}
+
+.line {
+  --at: clamp(0, var(--p, 1) / 0.85, 1);
+
+  position: relative;
+  height: 1px;
+  margin: 3rem 1.5rem 2.5rem;
+  background: rgb(255 255 255 / 0.3);
+  font-weight: 600;
+}
+
+.line::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--glow));
+  transform: scaleX(var(--at));
+  transform-origin: left;
+}
+
+.line > span:not(.craft) {
+  position: absolute;
+  top: 1.75rem;
+  transform: translateX(-50%);
+}
+
+.line > span:not(.craft)::before {
+  content: "";
+  position: absolute;
+  top: -1.75rem;
+  left: 50%;
+  width: var(--size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--look);
+  translate: -50% -50%;
+}
+
+.earth {
+  --size: 2.25rem;
+  --look: radial-gradient(circle at 70% 30%, #9ad4ff, #1c5fa8 45%, #061a35);
+
+  left: 0;
+}
+
+.moon {
+  --size: 0.75rem;
+  --look: #c9d2da;
+
+  left: calc(var(--moon) * 100%);
+}
+
+.place {
+  --size: 0.6rem;
+  --look: var(--glow);
+
+  left: 100%;
+}
+
+.craft {
+  position: absolute;
+  bottom: -2.4rem;
+  left: calc(var(--at) * 100%);
+  width: 2.4rem;
+  height: 4.8rem;
+  transform: translateX(-50%) rotate(90deg);
+}
+
+.arrived {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  max-width: 44ch;
+}
+
+/* Webb: hot below, cold above. Hubble: once around Earth. */
+.cold {
+  --length: 280svh;
+}
+
+.around {
+  --length: 340svh;
+}
+
+.around > div {
+  min-height: 60svh;
+}
+
+.around.around > div {
+  align-content: start;
+}
+
+:is(.cold, .around) > div {
+  display: grid;
+  align-content: end;
+  gap: 2rem;
+  padding: calc(var(--header-height) + 1rem) var(--side) 2.5rem;
+}
+
+:is(.cold, .around) .steps {
+  display: grid;
+  gap: 1rem;
+  text-shadow: 0 0 18px #03060d;
+}
+
+/* On narrow screens the picture stands above the words. */
+.cold .folded {
+  order: -1;
+}
+
+/* Keeps the words readable in front of the layers. */
+.main[data-three="flight"] .cold > div::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(transparent 35%, #03060d 62%);
+}
+
+.degrees {
+  display: grid;
+  gap: 1rem;
+  max-width: 34rem;
+}
+
+.scale {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1.25rem;
+  color: var(--soft);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.scale::before,
+.scale::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff6a2a, #e8a35a 30%, #8f9fae 55%, #2f6fd0);
+}
+
+.scale::after {
+  top: -0.3rem;
+  left: calc(var(--down, 1) * (100% - 1rem));
+  width: 1rem;
+  height: 1rem;
+  background: #fff;
+}
+
+/* Two pictures with a slider */
+.reveal {
+  --shown: 50;
+
+  position: relative;
+  display: grid;
+  align-content: space-between;
+  min-height: 100svh;
+  overflow: clip;
+}
+
+.pictures {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  opacity: 0;
+  mask-image: linear-gradient(transparent, #000 16% 84%, transparent);
+  transition: opacity 1200ms linear;
+}
+
+.reveal[data-ready] .pictures {
+  opacity: 1;
+}
+
+.pictures canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pictures .after {
+  clip-path: inset(0 0 0 calc(var(--shown) * 1%));
+}
+
+.divider {
+  position: absolute;
+  inset-block: 0;
+  left: calc(var(--shown) * 1%);
+  width: 1px;
+  background: rgb(255 255 255 / 0.75);
+}
+
+.reveal .words {
+  background: radial-gradient(farthest-side at 30% 55%, rgb(3 6 13 / 0.72), transparent);
+  text-shadow: 0 0 18px #03060d;
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem 1rem;
+  padding: 1rem var(--side) 13svh;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-shadow: 0 0 10px #03060d;
+}
+
+.slider input {
+  grid-row: 1;
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 2.75rem;
+  accent-color: #f4f8fa;
+  cursor: ew-resize;
+}
+
+.slider span:last-child {
+  text-align: end;
+}
+
+/* The way to the other telescopes */
+.more {
+  display: grid;
+  background: rgb(3 6 13 / 0.8);
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+.more a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.35rem 1rem;
+  padding: clamp(1.75rem, 5svh, 3.5rem) var(--side);
+  text-decoration: none;
+  transition: background-color var(--move) linear;
+}
+
+.more a + a {
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+.more a:hover {
+  background: rgb(68 104 146 / 0.28);
+}
+
+.more strong {
+  font-size: var(--size-title);
+  font-stretch: 108%;
+  line-height: 1.1;
+}
+
+.more span {
+  grid-row: 2;
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+.more svg {
+  grid-row: 1 / 3;
+  grid-column: 2;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* 4. How much it sees */
+.view {
+  --length: 300svh;
+}
+
+.view > div {
+  min-height: 100svh;
+}
+
+.field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mask-image: linear-gradient(transparent, #000 12% 88%, transparent);
+}
+
+.words {
+  position: relative;
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  max-width: 44rem;
+  padding: calc(var(--header-height) + 1rem) var(--side) 2rem;
+}
+
+.view .words {
+  text-shadow: 0 0 18px #03060d;
+}
+
+.times {
+  font-size: clamp(3.5rem, 10vw, 11rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 0.9;
+}
+
+/* 5. Blocking a star */
+.block {
+  position: relative;
+  display: grid;
+  align-content: space-between;
+  gap: 2rem;
+  min-height: 100svh;
+}
+
+.star {
+  position: absolute;
+  z-index: -1;
+  inset: -12svh 0;
+  overflow: clip;
+  mask-image: linear-gradient(transparent, #000 22% 78%, transparent);
+}
+
+.star svg {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  width: min(46rem, 150vw);
+  translate: -50% -50%;
+  overflow: visible;
+}
+
+.glare {
+  transform-origin: 0 0;
+  transition:
+    opacity 1600ms var(--ease) 350ms,
+    transform 1600ms var(--ease) 350ms;
+}
+
+.mask {
+  fill: #03060d;
+  stroke: var(--glow);
+  stroke-width: 2;
+  transform: scale(0);
+  transition: transform var(--reveal) var(--ease);
+}
+
+.planet,
+.orbit {
+  opacity: 0;
+  transition: opacity 1400ms linear;
+}
+
+.orbit {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.3);
+  stroke-dasharray: 3 9;
+}
+
+.planet {
+  rotate: 28deg;
+}
+
+.star[data-blocked] .mask {
+  transform: none;
+}
+
+.star[data-blocked] .glare {
+  opacity: 0.1;
+  transform: scale(0.42);
+}
+
+.star[data-blocked] :is(.planet, .orbit) {
+  opacity: 1;
+  transition-delay: 1500ms;
+}
+
+.try {
+  display: grid;
+  justify-items: start;
+  gap: 1.5rem;
+  min-height: 17rem;
+  padding: 0 var(--side) 3rem;
+}
+
+.found {
+  display: grid;
+  gap: 1rem;
+}
+
+.found p:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.75rem;
+  font-size: var(--size-title);
+  font-weight: 600;
+}
+
+.found p:last-child {
+  max-width: 40ch;
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+.dimmer {
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  line-height: 0.9;
+}
+
+/* 6. What it looks for */
+.goals,
+.end {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: clamp(1.5rem, 5svh, 3rem);
+  min-height: 100svh;
+  padding: 15svh var(--side);
+}
+
+.goals ul {
+  width: 100%;
+  border-bottom: 1px solid rgb(255 255 255 / 0.22);
+  list-style: none;
+}
+
+.goals li {
+  display: grid;
+  align-items: baseline;
+  gap: 0.35rem 3rem;
+  padding-block: clamp(1.1rem, 3svh, 2rem);
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+.goals strong {
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-stretch: 75%;
+  font-weight: 600;
+  line-height: 0.95;
+}
+
+.goals li > span {
+  max-width: 34ch;
+  color: var(--soft);
+  font-size: clamp(1.125rem, 1.5vw, 1.5rem);
+}
+
+/* 7. The end */
+.end {
+  align-content: end;
+  gap: 1.75rem;
+  min-height: 100svh;
+  padding-top: 42svh;
+}
+
+@media (width >= 60rem) {
+  .opening {
+    grid-template:
+      "title rocket" auto
+      "choices rocket" auto
+      "texts rocket" 1fr / minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 100svh;
+  }
+
+  .main[data-three="flight"] .opening::before {
+    background:
+      linear-gradient(#03060d, transparent 9rem),
+      linear-gradient(90deg, #03060d 36%, transparent 52%);
+  }
+
+  .telescope {
+    position: relative;
+    height: calc(100svh - var(--header-height) - 3rem);
+  }
+
+  .opening > div > div:last-child {
+    align-self: start;
+  }
+
+  .unfolding > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .folded {
+    height: 78svh;
+  }
+
+  .cold .folded {
+    order: 0;
+  }
+
+  .end {
+    align-content: center;
+    min-height: 85svh;
+    padding-top: 15svh;
+  }
+
+  .cold > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-content: center;
+    align-items: center;
+  }
+
+  .main[data-three="flight"] .cold > div::before {
+    background: linear-gradient(90deg, #03060d 34%, transparent 58%);
+  }
+
+  .around > div {
+    align-content: start;
+    padding-top: 17svh;
+  }
+
+  .around .steps {
+    max-width: 46rem;
+  }
+
+  .slider {
+    padding-bottom: 14svh;
+  }
+
+  .more {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .more a + a {
+    border-top: 0;
+    border-left: 1px solid rgb(255 255 255 / 0.22);
+  }
+
+  .goals li {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+
+  .view .words {
+    max-width: min(30rem, 34vw);
+    padding-top: 24svh;
+  }
+
+  .view h2 {
+    font-size: clamp(2rem, 3.4vw, 3.75rem);
+  }
+
+  .block {
+    align-content: center;
+  }
+
+  .star svg {
+    top: 50%;
+    left: 73%;
+    width: min(68rem, 74vw);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (height >= 32rem) {
+  /* Each part has a third of the way: it moves in the middle of its own step. */
+  .unfolding svg {
+    --panels: clamp(0, (var(--p, 1) - 0.05) / 0.2, 1);
+    --antenna: clamp(0, (var(--p, 1) - 0.38) / 0.2, 1);
+    --visor: clamp(0, (var(--p, 1) - 0.71) / 0.2, 1);
+
+    transform: scale(calc(0.86 + 0.14 * var(--p, 1)))
+      rotate(calc((1 - var(--p, 1)) * -9deg));
+  }
+
+  .steps ol {
+    gap: 0;
+  }
+
+  .steps li {
+    grid-area: 1 / 1;
+    opacity: 0;
+    transform: translateY(2rem);
+    visibility: hidden;
+    transition:
+      opacity var(--move) linear,
+      transform var(--reveal) var(--ease),
+      visibility var(--move);
+  }
+
+  .unfolding[data-step="0"] li:nth-child(1),
+  .unfolding[data-step="1"] li:nth-child(2),
+  .unfolding[data-step="2"] li:nth-child(3),
+  .unfolding[data-step="3"] li:nth-child(4),
+  .unfolding[data-step="4"] li:nth-child(5) {
+    opacity: 1;
+    transform: none;
+    visibility: visible;
+  }
+
+  .unfolding[data-step="1"] li:nth-child(1),
+  .unfolding[data-step="2"] li:nth-child(-n + 2),
+  .unfolding[data-step="3"] li:nth-child(-n + 3),
+  .unfolding[data-step="4"] li:nth-child(-n + 4) {
+    transform: translateY(-2rem);
+  }
+
+  .arrived {
+    opacity: clamp(0, (var(--p, 1) - 0.72) / 0.14, 1);
+  }
+
+  .title > *,
+  .telescope {
+    animation: rise 900ms var(--ease) backwards;
+  }
+
+  .telescope {
+    animation-delay: 160ms;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .goals > h2,
+    .goals li,
+    .end > *,
+    .block .words > * {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 80%;
+    }
+  }
+}

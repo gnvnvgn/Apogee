@@ -1,0 +1,186 @@
+{
+  "launched": "2026-08-30T11:26:00Z",
+  "title": "Roman sees the big picture",
+  "intro": "NASA's newest [[space-telescope|space telescope]] sees as sharply as [[hubble|Hubble]], but it takes in at least 100 times more sky in one picture.",
+  "introSources": [2, 1],
+  "whole": "It is 12.7 metres long, about as long as a city bus.",
+  "wholeSources": [1],
+  "newest": {
+    "label": "See the latest pictures at NASA",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/images/"
+  },
+  "parts": [
+    {
+      "part": "mirror",
+      "name": "Mirror",
+      "text": "The main mirror catches the light. It is 2.4 metres wide, the same as [[hubble|Hubble]]'s, but it weighs less than a quarter as much: 186 kilograms.",
+      "sources": [1]
+    },
+    {
+      "part": "barrel",
+      "name": "Barrel",
+      "text": "This tube keeps out stray light from the Sun, Earth and Moon. It works like the hand you hold above your eyes on a bright day.",
+      "sources": [1]
+    },
+    {
+      "part": "visor",
+      "name": "Visor",
+      "text": "A cover that folded out in space. It shades the opening, like the peak of a cap.",
+      "sources": [1, 4]
+    },
+    {
+      "part": "panels",
+      "name": "Solar panels",
+      "text": "Six panels turn sunlight into electricity. They also keep the telescope behind them in the shade.",
+      "sources": [3, 1]
+    },
+    {
+      "part": "camera",
+      "name": "Camera",
+      "text": "The [[wide-field-instrument|Wide Field Instrument]] takes pictures of about 300 megapixels in [[infrared]] light.",
+      "sources": [5]
+    },
+    {
+      "part": "coronagraph",
+      "name": "Star blocker",
+      "text": "The [[coronagraph|Coronagraph]] covers a bright star, so that the faint planets next to it can be seen.",
+      "sources": [6]
+    },
+    {
+      "part": "antenna",
+      "name": "Antenna",
+      "text": "A dish of 1.7 metres wide. It sends the pictures to stations in New Mexico, Australia and Japan.",
+      "sources": [4]
+    }
+  ],
+  "unfoldingTitle": "Unfolding in space",
+  "unfolding": [
+    {
+      "id": "panels",
+      "date": "30 August 2026",
+      "title": "Out come the solar panels",
+      "text": "Roman flew on its own 31 minutes after lift-off. In the half hour after that, its solar panels swung open.",
+      "sources": [3]
+    },
+    {
+      "id": "antenna",
+      "date": "31 August 2026",
+      "title": "The antenna folds out",
+      "text": "It took about four minutes. From now on Roman could send large amounts of data home.",
+      "sources": [4]
+    },
+    {
+      "id": "visor",
+      "date": "1 September 2026",
+      "title": "The visor goes up",
+      "text": "Three arms lifted the cover in about eight minutes. The telescope had its final shape.",
+      "sources": [4]
+    }
+  ],
+  "trip": {
+    "title": "The long way out",
+    "km": 1500000,
+    "moonKm": 384400,
+    "arrived": "Arrived on 8 December 2026",
+    "text": "Roman circles around [[lagrange-point|L2]], a quiet place almost four times as far away as the Moon. The Sun, Earth and Moon all stay on one side there.",
+    "sources": [7, 1, 8]
+  },
+  "view": {
+    "title": "One picture, 100 times more sky",
+    "small": "One Hubble picture",
+    "large": "One Roman picture",
+    "text": "Hubble looks through a straw. Roman looks through a window: each picture covers more sky than the full Moon does.",
+    "note": "This is our own drawing, not a photo. The sizes of the frames are right: Roman's camera covers at least 100 times the area of Hubble's camera images. The Moon is about half a degree wide in our sky.",
+    "sources": [2, 5]
+  },
+  "star": {
+    "title": "Hide the star, find the planet",
+    "text": "A planet next to a star is like a firefly next to a searchlight. Roman can cover the star.",
+    "result": "times dimmer",
+    "times": 10000000,
+    "done": "Roman did this in December 2026 with a real star, 11 Ursae Minoris. It passed the goal NASA had set.",
+    "note": "This is our own drawing. The planet in it is made up: Roman has not photographed one like it yet. The figure is real.",
+    "sources": [9, 6]
+  },
+  "goals": [
+    {
+      "value": "1 billion",
+      "label": "galaxies on its map, to learn more about [[dark-energy|dark energy]]",
+      "sources": [2]
+    },
+    {
+      "value": "100,000",
+      "label": "[[exoplanet|planets around other stars]], seen as they pass in front of them",
+      "sources": [2]
+    },
+    {
+      "value": "5 years",
+      "label": "for the main mission, and there is fuel for longer",
+      "sources": [2, 7]
+    }
+  ],
+  "goalsTitle": "What it is looking for",
+  "goalsNote": "NASA expects more than a billion galaxies and more than 100,000 planets.",
+  "end": {
+    "title": "The first pictures are in",
+    "text": "NASA showed them on 7 December 2026. One holds 300 million stars from the middle of our galaxy. Full science work should start by 1 January 2027.",
+    "link": {
+      "label": "See the pictures at NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+    },
+    "name": "The telescope is named after Nancy Grace Roman, the “mother of Hubble”.",
+    "sources": [10, 2]
+  },
+  "sources": [
+    {
+      "title": "Roman observatory",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-observatory/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    },
+    {
+      "title": "Roman's antenna and visor deployed, 1 September 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/09/01/nasa-roman-space-telescopes-antenna-visor-deployed/"
+    },
+    {
+      "title": "Wide Field Instrument",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+    },
+    {
+      "title": "Coronagraph Instrument",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"
+    },
+    {
+      "title": "Roman arrives at L2, 11 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    },
+    {
+      "title": "Moon facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "title": "Roman Coronagraph achieves key goal, 22 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+    },
+    {
+      "title": "First images from Roman",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    }
+  ]
+}

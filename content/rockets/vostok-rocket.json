@@ -1,0 +1,52 @@
+{
+  "id": "vostok-rocket",
+  "kind": "rocket",
+  "name": "Vostok rocket",
+  "summary": "The Vostok rocket carried Yuri Gagarin, the first person in space.",
+  "explanation": [
+    "The Vostok rocket grew out of the same Soviet missile family as the [[sputnik-rocket|Sputnik rocket]]. A third [[stage]] on top gave it the extra push to carry a person. With the spacecraft it was about 38 metres long.",
+    "Its first launch in this form was on 22 December 1960. On 12 April 1961 it carried Yuri Gagarin into [[orbit]]. The four side [[booster|boosters]] dropped away after two minutes. The core followed after five. The last stage then finished the job.",
+    "The cover around the spacecraft had a large round opening. In an emergency on the launch pad or early in the flight, the pilot could be shot out through it in an ejection seat."
+  ],
+  "facts": [
+    {
+      "label": "Length",
+      "value": "38.4 m",
+      "source": 1
+    },
+    {
+      "label": "Width at the base",
+      "value": "10.3 m",
+      "source": 1
+    },
+    {
+      "label": "Stages",
+      "value": "3",
+      "source": 1
+    },
+    {
+      "label": "First launch",
+      "value": "22 December 1960",
+      "source": 1
+    },
+    {
+      "label": "Gagarin's flight",
+      "value": "12 April 1961",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vostok launch vehicle",
+      "publisher": "RussianSpaceWeb",
+      "url": "https://russianspaceweb.com/vostok_lv.html"
+    },
+    {
+      "title": "The flight of Vostok 1",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

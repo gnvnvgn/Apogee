@@ -1,0 +1,37 @@
+{
+  "id": "stage",
+  "kind": "term",
+  "name": "Rocket stage",
+  "summary": "A stage is a section of a rocket with its own engines, which drops off when it is empty.",
+  "explanation": [
+    "A [[rocket]] needs a great deal of fuel, and fuel is heavy. Once a tank is empty, it is only dead weight. So rockets are built in sections, called stages. When one is empty, it falls away, and the next one starts its engines.",
+    "Picture a hiker who throws away each empty water bottle. The bag gets lighter with every stop, and walking gets easier.",
+    "The first stage has the hardest job, because it must lift everything off the ground. The [[saturn-v|Saturn V]] had three stages for its Moon flights. [[falcon-9|Falcon 9]] has two, and its first stage can land and [[reusable-rocket|fly again]]."
+  ],
+  "facts": [
+    {
+      "label": "Saturn V Moon flights",
+      "value": "3 stages",
+      "source": 1
+    },
+    {
+      "label": "Falcon 9",
+      "value": "2 stages",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    },
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

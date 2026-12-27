@@ -1,0 +1,260 @@
+{
+  "id": "electron",
+  "title": "Electron, caught in mid-air",
+  "intro": "On 3 May 2022 an [[electron|Electron]] rocket took 34 small satellites to [[orbit]] from New Zealand. Its lower part fell back on a parachute, and a helicopter caught it in the air. It was the first try, and it worked for a few moments.",
+  "introSources": [1, 2],
+  "light": "day",
+  "stagesTitle": "Small, black and silver",
+  "stagesIntro": "Electron stands 18 metres tall, about as high as a six-storey building. It has two [[stage|stages]]. This story follows the lower one.",
+  "stagesSources": [1, 7],
+  "stages": [
+    {
+      "part": "first",
+      "name": "First stage",
+      "text": "The lower part, about 12 metres long, with nine engines. Empty, it weighs about a tonne, like a small car. This is the part that falls back.",
+      "sources": [1, 2]
+    },
+    {
+      "part": "second",
+      "name": "Second stage",
+      "text": "The upper part, with one engine. It carries the satellites on to orbit.",
+      "sources": [2]
+    },
+    {
+      "part": "nose",
+      "name": "Nose cone",
+      "text": "The [[fairing]] is a shell around the satellites. It was due to come off about three minutes after lift-off, once the air was thin enough.",
+      "sources": [2]
+    }
+  ],
+  "beats": [
+    {
+      "id": "lift-off",
+      "title": "Lift-off",
+      "status": "Lift-off",
+      "zone": "sky",
+      "state": "lift-off",
+      "time": "0 seconds",
+      "height": 0,
+      "speed": 0,
+      "text": [
+        "It is 10:49 in the morning on the coast of New Zealand. Nine engines push Electron off the ground.",
+        "A helicopter is already in the air, far out over the ocean. It is waiting for the rocket to come back."
+      ],
+      "sources": [1, 2]
+    },
+    {
+      "id": "separation",
+      "title": "The two parts split",
+      "status": "Split",
+      "zone": "edge",
+      "state": "separation",
+      "time": "2 minutes 32 seconds",
+      "timePlanned": true,
+      "text": [
+        "The nine engines stop, and the first stage lets go. Four seconds later the second stage lights its engine. It takes the satellites on to orbit.",
+        "The first stage has done its work. For a while it keeps climbing, and then its own trip back begins."
+      ],
+      "sources": [1, 2]
+    },
+    {
+      "id": "top",
+      "title": "Over the top",
+      "status": "Highest point",
+      "zone": "edge",
+      "state": "top",
+      "time": "4 minutes 36 seconds",
+      "timePlanned": true,
+      "text": [
+        "The stage keeps climbing without engines, like a ball you throw up. Then it starts to fall.",
+        "Small jets of gas turn it round, so that it falls with its engines first. A shield protects it from the heat to come."
+      ],
+      "sources": [1, 2]
+    },
+    {
+      "id": "fall",
+      "title": "Falling without brakes",
+      "status": "Falling",
+      "zone": "edge",
+      "state": "fall",
+      "time": "Between 4 and 7 minutes",
+      "timePlanned": true,
+      "hot": true,
+      "speed": 8300,
+      "basis": "planned",
+      "text": [
+        "A [[falcon-9|Falcon 9]] fires its engines to slow down. Electron does not do that. Only the air slows it.",
+        "The air in front of it is squeezed together and can reach 2,400 degrees Celsius. That is hot enough to melt steel."
+      ],
+      "sources": [1, 2, 3]
+    },
+    {
+      "id": "drogue",
+      "title": "The first parachute",
+      "status": "Small chute",
+      "zone": "stratosphere",
+      "state": "drogue",
+      "time": "7 minutes 29 seconds",
+      "timePlanned": true,
+      "height": 13,
+      "basis": "planned",
+      "text": [
+        "A small parachute opens, higher than most airliners fly. It is called a drogue. It takes off some speed.",
+        "The small one goes first. The big one waits until the stage has slowed down."
+      ],
+      "sources": [2, 3]
+    },
+    {
+      "id": "parachute",
+      "title": "The big parachute",
+      "status": "Big chute",
+      "zone": "sky",
+      "state": "parachute",
+      "time": "8 minutes 12 seconds",
+      "timePlanned": true,
+      "height": 6,
+      "basis": "planned",
+      "text": [
+        "Less than a minute later the main parachute opens. It is orange and white.",
+        "The stage slows down to about 36 kilometres an hour. That is as fast as a sprinter runs."
+      ],
+      "sources": [1, 2, 3]
+    },
+    {
+      "id": "catch",
+      "title": "Caught",
+      "status": "Caught",
+      "zone": "sky",
+      "state": "catch",
+      "time": "About 15 minutes",
+      "height": 2,
+      "speed": 36,
+      "text": [
+        "The helicopter flies over the parachute with a hook on a long line. The hook grabs the parachute, and a tonne of rocket hangs below the helicopter.",
+        "This happens over the ocean, about 280 kilometres from New Zealand. The crew had practised, but never with a stage that had just been to the edge of space."
+      ],
+      "sources": [1, 2]
+    },
+    {
+      "id": "sea",
+      "title": "Let go again",
+      "status": "Splashdown",
+      "zone": "sky",
+      "state": "sea",
+      "time": "Soon after the catch",
+      "height": 0,
+      "text": [
+        "The stage pulls on the helicopter in another way than in the tests. So the pilot lets go. The stage comes down in the sea, still on its parachute.",
+        "A ship lifts it out of the water. Rocket Lab says it is in good shape."
+      ],
+      "sources": [1, 2]
+    }
+  ],
+  "facts": [
+    {
+      "value": "2",
+      "unit": "km",
+      "label": "How high the helicopter caught the stage, about",
+      "sources": [1]
+    },
+    {
+      "value": "8,300",
+      "unit": "km an hour",
+      "label": "Top speed on the way down, as expected before the flight",
+      "sources": [1, 3]
+    },
+    {
+      "value": "36",
+      "unit": "km an hour",
+      "label": "Speed under the big parachute, about",
+      "sources": [1, 3]
+    },
+    {
+      "value": "34",
+      "unit": "satellites",
+      "label": "Taken to orbit on this flight",
+      "sources": [2]
+    },
+    {
+      "value": "9",
+      "unit": "engines",
+      "label": "On the first stage. One of them flew again later",
+      "sources": [1, 5]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Planned times",
+      "text": "Times marked \"planned\" come from the timeline made before the launch. In that plan the catch came after 18 minutes. Rocket Lab reported it about 15 minutes after lift-off."
+    },
+    {
+      "title": "Height and speed",
+      "text": "The heights of the parachutes and the top speed are what Rocket Lab expected, not what was measured. The height of the catch comes from reports after the flight and is rounded."
+    },
+    {
+      "title": "What we do not know",
+      "text": "We found no height we could trust for the split, the highest point and the start of the fall. So we give none, and the background colour there is our estimate."
+    },
+    {
+      "title": "The date",
+      "text": "It was 3 May in New Zealand, and still 2 May in Europe and America. Many sources give the earlier date."
+    },
+    {
+      "title": "The drawings",
+      "text": "They are our own and simplified. They are not at one scale: the helicopter and the parachutes are drawn smaller than they were. Names are drawn because they are on the real rocket. Apogee has no link with Rocket Lab."
+    }
+  ],
+  "noteSources": [1, 2, 3],
+  "next": [
+    {
+      "title": "One more try",
+      "text": "In November 2022 the helicopter was ready again. For a short time no signals came from the falling stage, so the crew did not try to catch it."
+    },
+    {
+      "title": "Out of the sea",
+      "text": "In April 2023 Rocket Lab chose to pick its stages out of the sea instead. That costs less, and the weather is a problem less often."
+    },
+    {
+      "title": "An engine flies again",
+      "text": "On 24 August 2023 one engine from the stage in this story flew a second time. Read more about [[electron|Electron]] and about [[reusable-rocket|rockets that fly again]]."
+    }
+  ],
+  "nextSources": [4, 5, 6],
+  "sources": [
+    {
+      "title": "Rocket Lab briefly catches booster in mid-air after successful launch",
+      "publisher": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2022/05/03/rocket-lab-briefly-catches-booster-in-mid-air-after-successful-launch/"
+    },
+    {
+      "title": "There and Back Again",
+      "publisher": "Everyday Astronaut",
+      "url": "https://everydayastronaut.com/there-and-back-again-electron-2/"
+    },
+    {
+      "title": "Rocket Lab's plan to catch a booster with a helicopter",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/rocket-booster-rocket-lab"
+    },
+    {
+      "title": "Rocket Lab to launch a pre-flown engine",
+      "publisher": "SatNews",
+      "url": "https://satnews.com/2023/04/20/rocket-labs-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/"
+    },
+    {
+      "title": "Rocket Lab's 40th Electron flies a reused engine",
+      "publisher": "SatNews",
+      "url": "https://satnews.com/2023/08/23/rocket-lab-launches-their-40th-electron-mission-successfully-flies-a-reused-rutherford-engine/"
+    },
+    {
+      "title": "The helicopter catch that was called off",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2022/11/07/rocketlab_helicopter_catch_aborted/"
+    },
+    {
+      "title": "Electron",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/launch/electron/"
+    }
+  ]
+}

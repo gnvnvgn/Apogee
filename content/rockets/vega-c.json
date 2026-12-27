@@ -1,0 +1,53 @@
+{
+  "id": "vega-c",
+  "kind": "rocket",
+  "name": "Vega-C",
+  "launchLibraryIds": [127],
+  "summary": "Vega-C is Europe's smaller rocket, well suited to satellites that study Earth.",
+  "explanation": [
+    "Vega-C is the little sister of [[ariane-6|Ariane 6]]. It is nearly 35 metres tall and weighs 210 tonnes on the launch pad. It takes off from the same place, Europe's Spaceport in French Guiana.",
+    "Its first three [[stage|stages]] burn solid [[propellant|fuel]], a bit like a giant firework. A small fourth stage uses liquid fuel. Its engine can stop and restart, so it can place several satellites with care.",
+    "The two rockets share a part: the motor in Vega-C's first stage is also used as a side [[booster]] on Ariane 6. Vega-C can carry 2.3 tonnes to a [[sun-synchronous-orbit|Sun-synchronous orbit]], a favourite path for satellites that photograph Earth. It first flew on 13 July 2022."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "nearly 35 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "210 tonnes",
+      "source": 1
+    },
+    {
+      "label": "To Sun-synchronous orbit",
+      "value": "2.3 tonnes",
+      "source": 1
+    },
+    {
+      "label": "First flight",
+      "value": "13 July 2022",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vega-C",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C"
+    },
+    {
+      "title": "Vega C",
+      "publisher": "Avio",
+      "url": "https://www.avio.com/vega-c"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

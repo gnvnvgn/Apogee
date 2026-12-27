@@ -1,0 +1,47 @@
+{
+  "id": "iss",
+  "kind": "mission",
+  "name": "International Space Station",
+  "summary": "The International Space Station is a laboratory in orbit where people have lived since November 2000.",
+  "explanation": [
+    "The International Space Station, or ISS, is a science laboratory that circles Earth. A crew of seven usually lives there. Inside, it is larger than a six-bedroom house. With its solar panels it is 109 metres from end to end, almost as long as an American football field.",
+    "It moves at about eight kilometres every second and goes around Earth in 90 minutes. The crew sees 16 sunrises and 16 sunsets a day.",
+    "Five space agencies built it together: those of the United States, Russia, Europe, Japan and Canada. People float inside, so their muscles and bones get weaker. To fight that, they exercise at least two hours a day."
+  ],
+  "facts": [
+    {
+      "label": "Length",
+      "value": "109 m",
+      "source": 1
+    },
+    {
+      "label": "Usual crew",
+      "value": "7",
+      "source": 1
+    },
+    {
+      "label": "Time for one lap",
+      "value": "about 90 minutes",
+      "source": 1
+    },
+    {
+      "label": "Lived in since",
+      "value": "November 2000",
+      "source": 1
+    },
+    {
+      "label": "Speed",
+      "value": "5 miles (8 km) per second",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Space station facts and figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

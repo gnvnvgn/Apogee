@@ -1,0 +1,48 @@
+{
+  "id": "weather-satellites",
+  "kind": "satellite",
+  "name": "Weather satellites",
+  "satelliteCategory": "weather",
+  "summary": "Weather satellites watch clouds, storms and temperatures from space to improve forecasts.",
+  "explanation": [
+    "Weather satellites are one reason you get a storm warning in time. There are two main kinds, and they work as a team.",
+    "The first kind stays above one place, in [[geostationary-orbit|geostationary orbit]], about 36,000 kilometres up. It is like a security camera that always watches the same street, so it can follow a storm as it grows. The American GOES and European Meteosat satellites do this.",
+    "The second kind flies much lower, from pole to pole, in a [[polar-orbit|polar orbit]]. It sees the whole Earth in strips, like a scanner. America's JPSS satellites go around 14 times a day and cover the whole planet twice."
+  ],
+  "facts": [
+    {
+      "label": "Height of GOES",
+      "value": "22,236 miles (35,785 km)",
+      "source": 1
+    },
+    {
+      "label": "JPSS laps of Earth",
+      "value": "14 a day",
+      "source": 2
+    },
+    {
+      "label": "Meteosat data since",
+      "value": "1977",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "Geostationary satellites",
+      "publisher": "NOAA",
+      "url": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/geostationary-satellites"
+    },
+    {
+      "title": "Joint Polar Satellite System",
+      "publisher": "NOAA",
+      "url": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system"
+    },
+    {
+      "title": "Meteosat series",
+      "publisher": "EUMETSAT",
+      "url": "https://www.eumetsat.int/our-satellites/meteosat-series"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

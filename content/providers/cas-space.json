@@ -1,0 +1,38 @@
+{
+  "id": "cas-space",
+  "kind": "provider",
+  "name": "CAS Space",
+  "launchLibraryIds": [1040],
+  "summary": "CAS Space is a Chinese company that builds the Kinetica rockets.",
+  "explanation": [
+    "CAS Space was founded in December 2018. It sells launches, just like the much older state company [[casc|CASC]].",
+    "Its rockets are called [[kinetica|Kinetica]]. Many flights are shared by several satellites, which keeps the price down for each customer, like sharing a taxi. On one flight reported in December 2025, Kinetica-1 carried nine satellites, three of them from other countries.",
+    "The company also builds a spacecraft called Li Hong. It makes short trips up and down without going into [[orbit]], and can carry experiments. CAS Space says it would like to offer space tourism as well."
+  ],
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "December 2018",
+      "source": 1
+    },
+    {
+      "label": "Rockets",
+      "value": "Kinetica family",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "CAS Space",
+      "publisher": "CAS Space",
+      "url": "https://en.cas-space.com/"
+    },
+    {
+      "title": "Launch Library: CASC",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

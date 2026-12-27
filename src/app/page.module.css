@@ -1,0 +1,27 @@
+.main {
+  max-width: 64rem;
+  padding: calc(var(--header-height) + 2rem) clamp(1.25rem, 4vw, 4rem) 4rem;
+}
+
+.main > * + * {
+  margin-top: 1.25rem;
+}
+
+.main > section {
+  margin-top: 3rem;
+}
+
+.main > section > * + * {
+  margin-top: 0.75rem;
+}
+
+.main p {
+  max-width: 62ch;
+}
+
+.names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+}

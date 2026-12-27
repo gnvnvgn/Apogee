@@ -1,0 +1,37 @@
+{
+  "id": "rocket",
+  "kind": "term",
+  "name": "Rocket",
+  "summary": "A rocket is a vehicle that moves by pushing hot gas out of its engines, even where there is no air.",
+  "explanation": [
+    "A rocket burns [[propellant|fuel]] and throws the hot gas out of the back. As the gas goes one way, the rocket is pushed the other way. You can feel the same effect on a skateboard: throw a heavy ball forwards and you roll backwards.",
+    "A jet engine needs oxygen from the air. A rocket carries its own, so it also works in space. That makes it heavy, which is why most rockets are built in [[stage|stages]] that drop off when they are empty.",
+    "The job of a rocket is to carry something, called the [[payload]]. To put it into [[orbit]], going up is not enough. It must also move sideways, very fast."
+  ],
+  "facts": [
+    {
+      "label": "First known rockets",
+      "value": "China, in the 1200s",
+      "source": 1
+    },
+    {
+      "label": "First liquid-fuel rocket",
+      "value": "1926, Robert Goddard",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a rocket?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket-grades-5-8/"
+    },
+    {
+      "title": "What is an orbit?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-5-8/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

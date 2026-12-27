@@ -1,0 +1,37 @@
+{
+  "id": "exoplanet",
+  "kind": "term",
+  "name": "Exoplanet",
+  "summary": "An exoplanet is a planet that goes around a star other than our Sun.",
+  "explanation": [
+    "Earth goes around the Sun. Many other stars have planets too, and we call those exoplanets. Some are larger than Jupiter. Others are small and rocky. A few drift through the dark without any star.",
+    "They are very hard to see, because their stars are so bright. Astronomers often look for clues instead. When a planet passes in front of its star, the star gets a tiny bit dimmer, as when a moth crosses a street lamp.",
+    "The [[roman|Roman]] telescope is expected to find more than 100,000 planets this way. Its [[coronagraph|Coronagraph]] will also try to photograph some directly, by blocking the light of the star."
+  ],
+  "facts": [
+    {
+      "label": "Roman's expected finds",
+      "value": "more than 100,000 with this method",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is an exoplanet?",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    },
+    {
+      "title": "Coronagraph Instrument",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

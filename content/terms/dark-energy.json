@@ -1,0 +1,37 @@
+{
+  "id": "dark-energy",
+  "kind": "term",
+  "name": "Dark energy",
+  "summary": "Dark energy is the name for whatever is making the universe grow faster and faster.",
+  "explanation": [
+    "The universe has been growing since the big bang, about 13.8 billion years ago. Scientists expected gravity to slow this down. Instead, the growth has been speeding up. It is as if you threw a ball in the air and it flew away faster and faster.",
+    "Nobody knows why. The cause was given a name, dark energy, but a name is not an answer. NASA estimates that it makes up about 68 to 70 percent of the universe.",
+    "The [[roman|Roman Space Telescope]] was built to help. It will map more than a billion galaxies, to show how the growth has changed over time. Do not confuse it with [[dark-matter|dark matter]], which is a different puzzle."
+  ],
+  "facts": [
+    {
+      "label": "Share of the universe",
+      "value": "about 68 to 70%",
+      "source": 1
+    },
+    {
+      "label": "Discovered",
+      "value": "late 1990s",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is dark energy?",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/dark-energy/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

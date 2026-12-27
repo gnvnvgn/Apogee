@@ -1,0 +1,38 @@
+{
+  "id": "rocket-lab",
+  "kind": "provider",
+  "name": "Rocket Lab",
+  "launchLibraryIds": [147],
+  "summary": "Rocket Lab launches small satellites and also builds satellites and their parts.",
+  "explanation": [
+    "Rocket Lab is best known for [[electron|Electron]], a small [[rocket]] for small satellites. The company says it is now the second most often launched rocket in the United States.",
+    "It also builds satellites and the parts inside them, such as solar panels, radios and sensors that find direction by looking at the stars. It is like a delivery firm that will also make the parcel for you. The company says its parts have been used in more than 1,700 missions, including the [[webb|James Webb Space Telescope]].",
+    "Rocket Lab's head office is in Long Beach, California. It is developing a larger rocket called Neutron, for bigger spacecraft and for groups of satellites that work together."
+  ],
+  "facts": [
+    {
+      "label": "Main rocket",
+      "value": "Electron",
+      "source": 1
+    },
+    {
+      "label": "In development",
+      "value": "Neutron",
+      "source": 1
+    },
+    {
+      "label": "Head office",
+      "value": "Long Beach, California",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/about-us/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

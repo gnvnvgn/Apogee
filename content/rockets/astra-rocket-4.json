@@ -1,0 +1,38 @@
+{
+  "id": "astra-rocket-4",
+  "kind": "rocket",
+  "name": "Astra Rocket 4",
+  "launchLibraryIds": [526],
+  "summary": "Rocket 4 is a small American rocket planned to launch from almost anywhere.",
+  "explanation": [
+    "Rocket 4 is being developed by [[astra|Astra]], a company that makes small rockets and satellite engines.",
+    "Its launch equipment is packed in containers, like the ones you see on cargo ships. That means it can be moved to a new place and set up there, instead of relying on one large launch site. Astra compares this to bringing the launch to the mission, and not the other way around.",
+    "The company aims to carry about one tonne to [[low-earth-orbit|low Earth orbit]] over the life of the product, and to launch as often as once a week. These are targets set by Astra, not results it has already reached."
+  ],
+  "facts": [
+    {
+      "label": "Target load to low Earth orbit",
+      "value": "1 tonne",
+      "source": 1
+    },
+    {
+      "label": "Target launch rate",
+      "value": "weekly",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Launch services",
+      "publisher": "Astra",
+      "url": "https://astra.com/launch-services"
+    },
+    {
+      "title": "Astra",
+      "publisher": "Astra",
+      "url": "https://astra.com/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

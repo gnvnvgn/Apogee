@@ -1,0 +1,42 @@
+{
+  "id": "booster",
+  "kind": "term",
+  "name": "Booster",
+  "summary": "A booster is a rocket that gives extra push at the start of a launch.",
+  "explanation": [
+    "The first minutes of a launch are the hardest. The rocket is full of [[propellant|fuel]] and at its heaviest. Boosters help it off the ground. They are often strapped to the sides, and fall away after a short time.",
+    "It is like a friend who pushes your bicycle up the first steep hill, then lets go. The [[space-shuttle|Space Shuttle]] used two boosters for about two minutes. [[ariane-6|Ariane 6]] can have two or four, depending on the load.",
+    "The word has a second meaning. Many people also call the whole first [[stage]] a booster, above all when it can land and be used again."
+  ],
+  "facts": [
+    {
+      "label": "Space Shuttle",
+      "value": "2 boosters, about 2 minutes",
+      "source": 1
+    },
+    {
+      "label": "Ariane 6",
+      "value": "2 or 4 boosters",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/"
+    },
+    {
+      "title": "Ariane 6 overview",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+    },
+    {
+      "title": "Starship",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/starship/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

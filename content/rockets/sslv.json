@@ -1,0 +1,43 @@
+{
+  "id": "sslv",
+  "kind": "rocket",
+  "name": "SSLV",
+  "launchLibraryIds": [150],
+  "summary": "SSLV is a small Indian rocket made for quick, low-cost launches of small satellites.",
+  "explanation": [
+    "SSLV stands for Small Satellite Launch Vehicle. India's space agency, [[isro|ISRO]], designed it to be cheap, quick to prepare and easy to launch when a customer asks.",
+    "It is 34 metres tall but only 2 metres wide, so it looks like a pencil. Three [[stage|stages]] burn solid [[propellant|fuel]]. A small liquid-fuelled unit on top then makes fine corrections, like a driver easing into a parking space.",
+    "SSLV can take one satellite of about 500 kilograms to an [[orbit]] 500 kilometres up. It can also carry several smaller ones, from 10 to 300 kilograms each. It weighs about 120 tonnes at lift-off."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "34 m",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "2 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "about 120 tonnes",
+      "source": 1
+    },
+    {
+      "label": "To a 500 km orbit",
+      "value": "about 500 kg",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Small Satellite Launch Vehicle",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/sslv_CON.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

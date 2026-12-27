@@ -1,0 +1,47 @@
+{
+  "id": "sputnik-rocket",
+  "kind": "rocket",
+  "name": "Sputnik rocket",
+  "summary": "The Sputnik rocket carried the first satellite into orbit in 1957.",
+  "explanation": [
+    "The Sputnik rocket was a Soviet missile turned into a space launcher. Engineers took the R-7, which was built to carry a weapon. They removed the warhead and other parts to make it lighter. The result was about 29 metres long.",
+    "Four [[booster|boosters]] stood around a central core, which made the base look like a skirt. At lift-off it weighed about 267 tonnes, as much as 178 cars.",
+    "On 4 October 1957 it launched Sputnik 1, the first [[satellite]] made by people. That satellite was about the size of a beach ball. One lap of Earth took it about 98 minutes. NASA calls it the start of the space age."
+  ],
+  "facts": [
+    {
+      "label": "Length",
+      "value": "29.2 m",
+      "source": 1
+    },
+    {
+      "label": "Width at the base",
+      "value": "10.3 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "about 267 tonnes",
+      "source": 1
+    },
+    {
+      "label": "First satellite launch",
+      "value": "4 October 1957",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sputnik launch vehicle",
+      "publisher": "RussianSpaceWeb",
+      "url": "https://russianspaceweb.com/sputnik_lv.html"
+    },
+    {
+      "title": "Dawn of the Space Age",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

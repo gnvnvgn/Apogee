@@ -1,0 +1,32 @@
+{
+  "id": "satellite",
+  "kind": "term",
+  "name": "Satellite",
+  "summary": "A satellite is anything that travels around a planet or star, usually a machine we sent up.",
+  "explanation": [
+    "The Moon is a satellite, because it goes around Earth. Most of the time, though, the word means a machine launched into space.",
+    "Satellites do quiet work that many of us use every day. Some send TV and phone signals. Some take pictures of clouds for the weather forecast. The [[gps|GPS]] satellites help your phone find its place on a map. Others look away from Earth, at the stars.",
+    "Most have two things in common: an antenna to send and receive signals, and a source of power, often solar panels. Being high up helps them see large areas at once, just as you see more from a tower than from the street."
+  ],
+  "facts": [
+    {
+      "label": "Natural example",
+      "value": "The Moon",
+      "source": 1
+    },
+    {
+      "label": "Common parts",
+      "value": "Antenna and power source",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a satellite?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

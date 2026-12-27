@@ -1,0 +1,38 @@
+{
+  "id": "atlas-v",
+  "kind": "rocket",
+  "name": "Atlas V",
+  "launchLibraryIds": [166],
+  "summary": "Atlas V is an American rocket that can be fitted with extra boosters for heavier loads.",
+  "explanation": [
+    "Atlas V is built by [[ula|United Launch Alliance]]. It works a little like a building kit. Every one uses the same main [[booster]] and an upper [[stage]] called Centaur. The builder then adds up to five solid boosters and picks a nose cone to fit the load.",
+    "A light satellite may need few extras. A heavy one gets more boosters, just as you would add a trailer only when you have a lot to move.",
+    "Atlas V also launches people. It carries Boeing's Starliner, a capsule that takes astronauts to the [[iss|International Space Station]]. The name has a long history: the company counts more than 600 launches in the wider Atlas programme."
+  ],
+  "facts": [
+    {
+      "label": "Solid boosters",
+      "value": "0 to 5",
+      "source": 1
+    },
+    {
+      "label": "Upper stage",
+      "value": "Centaur, with one or two engines",
+      "source": 1
+    },
+    {
+      "label": "Carries people",
+      "value": "Yes, in Boeing's Starliner",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Atlas V",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/rockets/atlas-v"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

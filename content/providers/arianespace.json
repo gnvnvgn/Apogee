@@ -1,0 +1,43 @@
+{
+  "id": "arianespace",
+  "kind": "provider",
+  "name": "Arianespace",
+  "launchLibraryIds": [115],
+  "summary": "Arianespace sells and runs launches of Europe's Ariane 6 rocket.",
+  "explanation": [
+    "Arianespace is the company customers call when they want to fly on [[ariane-6|Ariane 6]]. It has worked with companies, governments and scientists for more than 40 years.",
+    "It does not build the rocket. The main builder is a company called ArianeGroup, which developed it together with the European Space Agency, [[esa|ESA]]. You could compare it to flying: one company makes the aeroplane, another sells the ticket and runs the flight.",
+    "Its customers send up satellites for phone and TV links, navigation, watching Earth and research. Arianespace also handles the work before launch, from transport to preparing each satellite. Its rockets lift off from Europe's Spaceport in French Guiana, in South America."
+  ],
+  "facts": [
+    {
+      "label": "Main rocket",
+      "value": "Ariane 6",
+      "source": 1
+    },
+    {
+      "label": "Launch site",
+      "value": "Europe's Spaceport, French Guiana",
+      "source": 2
+    },
+    {
+      "label": "Experience",
+      "value": "over 40 years",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arianespace",
+      "publisher": "Arianespace",
+      "url": "https://www.arianespace.com/"
+    },
+    {
+      "title": "Ariane 6 overview",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

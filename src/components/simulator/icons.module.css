@@ -1,0 +1,39 @@
+.icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+}
+
+.icon .full {
+  fill: currentColor;
+  stroke: none;
+}
+
+.tickmark {
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: rgb(255 255 255 / 0.5);
+  stroke-width: 1.4;
+}
+
+.tickmark path {
+  visibility: hidden;
+}
+
+[data-done] > .tickmark {
+  stroke: #1d1206;
+}
+
+[data-done] > .tickmark circle {
+  fill: var(--glow);
+  stroke: var(--glow);
+}
+
+[data-done] > .tickmark path {
+  stroke-width: 2;
+  visibility: visible;
+}

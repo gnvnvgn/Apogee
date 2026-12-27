@@ -1,0 +1,157 @@
+/* Tokens from docs/art-direction.md. Colour stands for height above Earth. */
+:root,
+[data-zone="pad"],
+[data-zone="sky"] {
+  --ink: #0c1c27;
+  --soft: #334854;
+  --flare: #9e2a08;
+  --live: #0a5540;
+  --line: #4a6270;
+  color-scheme: light;
+}
+
+/* A page whose main part is in orbit is dark from edge to edge, header included. */
+:root:has(#content > [data-zone="orbit"]),
+:root:has(#content > [data-zone="deep"]),
+[data-zone="stratosphere"],
+[data-zone="edge"],
+[data-zone="orbit"],
+[data-zone="deep"] {
+  --ink: #f1f6f7;
+  --soft: #c3d3dc;
+  --flare: #ffb08f;
+  --live: #8fe8c4;
+  --line: #8fa9b8;
+  color-scheme: dark;
+}
+
+:root,
+[data-zone="pad"] {
+  --ground: #e4ebed;
+}
+
+[data-zone="sky"] {
+  --ground: #b5d3e1;
+}
+
+[data-zone="stratosphere"] {
+  --ground: #1f5078;
+}
+
+[data-zone="edge"] {
+  --ground: #12304f;
+}
+
+:root:has(#content > [data-zone="orbit"]),
+[data-zone="orbit"] {
+  --ground: #091624;
+}
+
+:root:has(#content > [data-zone="deep"]),
+[data-zone="deep"] {
+  --ground: #04080d;
+}
+
+/* Rocket stories have a dark, colourful sky from the ground up. */
+:root:has(#content > [data-flight]) header:not([data-zone]),
+:root:has(#content > [data-flight]) [data-zone]:not([data-zone="pad"]) {
+  --ink: #f4f8fa;
+  --soft: #e2ebf0;
+  --flare: #ffc79a;
+  --line: #a9c0ce;
+  color-scheme: dark;
+}
+
+:root:has(#content > [data-flight]) [data-zone="sky"] {
+  --ground: #0d3a70;
+}
+
+:root {
+  --header-height: 4.5rem;
+  --font-interface: var(--font-archivo), system-ui, sans-serif;
+  --font-reading: var(--font-literata), Georgia, serif;
+  --size-figure: clamp(3.5rem, 11vw, 11rem);
+  --size-display: clamp(2.25rem, 5.5vw, 5.5rem);
+  --size-title: clamp(1.5rem, 2.4vw, 2.25rem);
+  --size-explanation: clamp(1.125rem, 1.3vw, 1.3rem);
+  --quick: 160ms;
+  --move: 380ms;
+  --reveal: 700ms;
+  --ease: cubic-bezier(0.2, 0.85, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Keeps the page in place when a dialog hides the scrollbar. */
+  scrollbar-gutter: stable;
+  /* The header floats over the page, so targets stop below it. */
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+}
+
+#content {
+  outline: none;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body,
+[data-zone] {
+  background: var(--ground);
+  color: var(--ink);
+}
+
+/* Before the script has matched the header to the page. */
+:root:has(#content > [data-flight]) header {
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-interface);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+h2 {
+  font-size: var(--size-title);
+  line-height: 1.15;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "suborbital-flight",
+  "kind": "term",
+  "name": "Suborbital flight",
+  "matches": ["orbit:Suborbital"],
+  "summary": "A suborbital flight goes up and comes back down without going around Earth.",
+  "explanation": [
+    "Throw a ball straight up and it comes back. A suborbital flight works the same way, only much higher. The vehicle may even reach space, but it does not move sideways fast enough to stay there. So it falls back after a short trip.",
+    "To stay in [[orbit]], a [[satellite]] must travel at about 7.8 kilometres per second. If it is slower, gravity pulls it down before it can go around.",
+    "Short flights are still useful. Scientists send up experiments on small rockets, called sounding rockets, which can reach the part of the air above 50 kilometres. Companies use such flights to test new vehicles before trying for orbit."
+  ],
+  "facts": [
+    {
+      "label": "Goes around Earth",
+      "value": "No",
+      "source": 1
+    },
+    {
+      "label": "Speed needed to stay in low orbit",
+      "value": "about 7.8 km per second",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is an orbit?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-5-8/"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Earth's atmosphere: a multi-layered cake",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    },
+    {
+      "title": "About Gilmour Space",
+      "publisher": "Gilmour Space",
+      "url": "https://www.gspace.com/about"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

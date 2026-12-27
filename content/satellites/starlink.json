@@ -1,0 +1,43 @@
+{
+  "id": "starlink",
+  "kind": "satellite",
+  "name": "Starlink",
+  "satelliteCategory": "starlink",
+  "summary": "Starlink is a large group of SpaceX satellites that provide internet access.",
+  "explanation": [
+    "Starlink is run by [[spacex|SpaceX]]. Its satellites pass internet traffic between dishes on the ground and the rest of the network. They fly in [[low-earth-orbit|low Earth orbit]].",
+    "Why so many? A satellite this low sees only part of Earth and soon moves out of view. The next one has to take over, like runners in a relay race. Being close has a benefit: signals make a shorter trip, so there is less delay in a video call.",
+    "The satellites also talk to each other with laser beams. Small argon engines let them climb, steer away from objects and come down at the end of their life. Starlink launches on SpaceX's own [[falcon-9|Falcon 9]] rockets."
+  ],
+  "facts": [
+    {
+      "label": "Operator",
+      "value": "SpaceX",
+      "source": 1
+    },
+    {
+      "label": "Orbit",
+      "value": "Low Earth orbit",
+      "source": 1
+    },
+    {
+      "label": "Lasers on each satellite",
+      "value": "3",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Starlink technology",
+      "publisher": "Starlink",
+      "url": "https://starlink.com/technology"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

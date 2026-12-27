@@ -1,0 +1,57 @@
+{
+  "id": "ariane-1",
+  "kind": "rocket",
+  "name": "Ariane 1",
+  "summary": "Ariane 1 is the first rocket of Europe's Ariane family.",
+  "explanation": [
+    "With Ariane 1, Europe got a [[rocket]] of its own for launching [[satellite|satellites]]. It stood 47.4 metres tall and weighed 210 tonnes, about as much as 140 cars.",
+    "It first flew on 24 December 1979 from Kourou in French Guiana, in South America. ESA, the European Space Agency, called it an early Christmas present for the thousands of people who had worked on it.",
+    "Ariane 1 was mainly designed to launch two communication satellites at a time, which made each launch cheaper. Satellites kept growing, so stronger versions followed: Ariane 2 and Ariane 3. The family still exists. Its newest member is [[ariane-6|Ariane 6]]."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "47.4 m",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "3.8 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "210 tonnes",
+      "source": 1
+    },
+    {
+      "label": "Heaviest load",
+      "value": "1.83 tonnes",
+      "source": 1
+    },
+    {
+      "label": "First launch",
+      "value": "24 December 1979",
+      "source": 1
+    },
+    {
+      "label": "In service",
+      "value": "1979 to 1986",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ariane 1, 2, 3",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane_1_2_32"
+    },
+    {
+      "title": "Ariane 5 media kit",
+      "publisher": "ESA",
+      "url": "https://esamultimedia.esa.int/docs/space_transportation/ariane-5_media-kit.pdf"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

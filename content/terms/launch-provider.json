@@ -1,0 +1,47 @@
+{
+  "id": "launch-provider",
+  "kind": "term",
+  "name": "Launch provider",
+  "summary": "A launch provider is the organisation that runs a rocket launch.",
+  "explanation": [
+    "Someone who wants a [[satellite]] in space rarely owns a [[rocket]]. They hire one. The organisation that prepares the rocket and launches it is the launch provider.",
+    "It works like posting a parcel. You pack the box, and a delivery company brings it to the address. In spaceflight the box is the [[payload]] and the address is an [[orbit]].",
+    "Some providers are companies, such as [[spacex|SpaceX]], [[rocket-lab|Rocket Lab]] and [[arianespace|Arianespace]]. Others are government organisations, such as India's [[isro|ISRO]]. The provider is not always the builder. Arianespace, for example, launches [[ariane-6|Ariane 6]], but the main builder is ArianeGroup."
+  ],
+  "facts": [
+    {
+      "label": "Company examples",
+      "value": "SpaceX, Rocket Lab, Arianespace",
+      "source": 1
+    },
+    {
+      "label": "Government example",
+      "value": "ISRO",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Launch Library 2",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/docs/"
+    },
+    {
+      "title": "About ISRO",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/profile.html"
+    },
+    {
+      "title": "Ariane 6 overview",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+    },
+    {
+      "title": "Arianespace",
+      "publisher": "Arianespace",
+      "url": "https://www.arianespace.com/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "dark-matter",
+  "kind": "term",
+  "name": "Dark matter",
+  "summary": "Dark matter is invisible material that we know only from the pull of its gravity.",
+  "explanation": [
+    "Everything you can see or touch is made of ordinary matter. Yet that is only about 5 percent of the universe. About 27 percent is something else, called dark matter. It does not give off, reflect or block light, so no telescope can photograph it.",
+    "How do we know it is there? By its gravity. You cannot see the wind either, but you can see the trees move. In the same way, scientists see galaxies being pulled by something invisible.",
+    "What it is made of is still unknown. The [[roman|Roman Space Telescope]] will study how it affects the shapes of galaxies. The rest of the universe is thought to be [[dark-energy|dark energy]]."
+  ],
+  "facts": [
+    {
+      "label": "Share of the universe",
+      "value": "about 27%",
+      "source": 1
+    },
+    {
+      "label": "Ordinary matter",
+      "value": "about 5%",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dark matter",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/dark-matter/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

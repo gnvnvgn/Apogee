@@ -1,0 +1,53 @@
+{
+  "id": "ariane-6",
+  "kind": "rocket",
+  "name": "Ariane 6",
+  "launchLibraryIds": [121, 553, 512],
+  "summary": "Ariane 6 is Europe's large rocket, launched from French Guiana in South America.",
+  "explanation": [
+    "Ariane 6 is Europe's rocket for heavy loads. It is more than 60 metres tall. Fully loaded it weighs almost 900 tonnes, about as much as one and a half Airbus A380 airliners.",
+    "It comes in two versions. Ariane 62 has two [[booster|boosters]] strapped to its sides. Ariane 64 has four, so it can lift about twice as much to [[low-earth-orbit|low Earth orbit]]. The choice depends on how much power a mission needs.",
+    "The upper [[stage]] can switch its engine on and off several times. That lets it drop satellites in different [[orbit|orbits]] on one trip. A last burn then steers it back down, so it does not become [[space-debris|space debris]]. The first flight was on 9 July 2024."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "over 60 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "almost 900 tonnes",
+      "source": 1
+    },
+    {
+      "label": "Ariane 62 to low Earth orbit",
+      "value": "about 10.3 tonnes",
+      "source": 1
+    },
+    {
+      "label": "Ariane 64 to low Earth orbit",
+      "value": "about 21.6 tonnes",
+      "source": 1
+    },
+    {
+      "label": "First flight",
+      "value": "9 July 2024",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ariane 6 overview",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+    },
+    {
+      "title": "Ariane 6 powers into space",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

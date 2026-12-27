@@ -1,0 +1,48 @@
+{
+  "id": "saturn",
+  "kind": "planet",
+  "name": "Saturn",
+  "summary": "Saturn is a giant ball of gas and liquid with the brightest rings of all the planets.",
+  "explanation": [
+    "Saturn is nine times as wide as [[earth|Earth]] and made mostly of hydrogen and helium. On average it is lighter than water. In a big enough bath, it would float.",
+    "Its rings are billions of pieces of ice and rock. Most are between a grain of dust and a house in size. The main rings are very wide but only about 10 metres high.",
+    "Saturn has 274 known moons, more than any other planet. Two of them, Titan and Enceladus, have an ocean inside.",
+    "The Cassini spacecraft flew around Saturn from 2004 to 2017. Its probe Huygens landed on Titan."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "120,536 km",
+      "source": 1
+    },
+    {
+      "label": "Known moons",
+      "value": "274",
+      "source": 2
+    },
+    {
+      "label": "Height of the main rings",
+      "value": "about 10 m",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Saturn: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "title": "Saturn: exploration",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/saturn/exploration/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

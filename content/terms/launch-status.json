@@ -1,0 +1,39 @@
+{
+  "id": "launch-status",
+  "kind": "term",
+  "name": "Launch status",
+  "matches": [
+    "status:Go for Launch",
+    "status:To Be Confirmed",
+    "status:To Be Determined",
+    "status:Launch Successful",
+    "status:Launch Failure"
+  ],
+  "summary": "The launch status tells you how certain a launch date is, or how the flight ended.",
+  "explanation": [
+    "Launch dates are more like a weather forecast than a train timetable. They often change. Our list therefore shows a status next to every launch.",
+    "“Go for Launch” means that a reliable source has confirmed the time. “To Be Confirmed” means the date is likely but not final. “To Be Determined” means it is only a rough estimate. After the flight, you will see “Launch Successful” or “Launch Failure”.",
+    "The labels come from Launch Library, the free database behind our launch list. If a date is only known to the month, we say so and show no exact [[countdown]]."
+  ],
+  "facts": [
+    {
+      "label": "Source of the labels",
+      "value": "Launch Library",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Launch Library 2",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/docs/"
+    },
+    {
+      "title": "Launch Library: launch statuses",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/2.3.0/config/launch_statuses/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

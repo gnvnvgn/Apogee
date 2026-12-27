@@ -1,0 +1,64 @@
+[
+  {
+    "id": "pad",
+    "name": "Launch pad",
+    "fromKm": 0,
+    "description": "On the ground, where every flight begins.",
+    "source": null
+  },
+  {
+    "id": "sky",
+    "name": "Sky",
+    "fromKm": 0,
+    "description": "The lowest layer of air. Weather and most aeroplanes are here.",
+    "source": {
+      "title": "Earth's atmosphere: a multi-layered cake",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    }
+  },
+  {
+    "id": "stratosphere",
+    "name": "Stratosphere",
+    "fromKm": 12,
+    "description": "Thin air with almost no clouds. The ozone layer is here.",
+    "source": {
+      "title": "Earth's atmosphere: a multi-layered cake",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    }
+  },
+  {
+    "id": "edge",
+    "name": "Edge of space",
+    "fromKm": 50,
+    "description": "Almost no air is left. Most shooting stars burn up here.",
+    "source": {
+      "title": "Earth's atmosphere: a multi-layered cake",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    }
+  },
+  {
+    "id": "orbit",
+    "name": "Orbit",
+    "fromKm": 100,
+    "description": "Above the line many scientists use for the start of space. Satellites fly here.",
+    "source": {
+      "title": "Earth's atmosphere: a multi-layered cake",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+    }
+  },
+  {
+    "id": "deep",
+    "name": "Deep space",
+    "fromKm": 35786,
+    "description": "Beyond geostationary orbit. The Roman and Webb telescopes work out here.",
+    "source": {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "casc",
+  "kind": "provider",
+  "name": "CASC",
+  "launchLibraryIds": [88],
+  "summary": "CASC is the state-owned company that builds China's Long March rockets.",
+  "explanation": [
+    "CASC is short for China Aerospace Science and Technology Corporation. It is owned by the Chinese state and develops the [[long-march|Long March]] family of rockets.",
+    "CASC does much more than launch. Its website describes work on satellites and on services that use satellite data. It also says CASC makes China's long-range nuclear missiles. Imagine one group that makes the lorries, the goods inside them and part of the delivery service.",
+    "A company within the group, China Great Wall Industry Corporation, offers Long March launches to customers abroad. It publishes a record of Long March flights that starts in April 1970. The news on CASC's own website reports launches of internet satellites and of satellites that watch Earth."
+  ],
+  "facts": [
+    {
+      "label": "Main rockets",
+      "value": "Long March family",
+      "source": 1
+    },
+    {
+      "label": "First flight in the launch record",
+      "value": "24 April 1970",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "CASC home page",
+      "publisher": "CASC",
+      "url": "http://english.spacechina.com/"
+    },
+    {
+      "title": "Long March launch record, to July 2022",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://www.cgwic.com/Launchservice/LaunchRecord.html"
+    },
+    {
+      "title": "Launch Library: CASC",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/"
+    },
+    {
+      "title": "About us",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://www.cgwic.com/About/index.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "nova",
+  "kind": "rocket",
+  "name": "Nova",
+  "launchLibraryIds": [533],
+  "summary": "Nova is a rocket from Stoke Space that is planned to become fully reusable.",
+  "explanation": [
+    "[[stoke-space|Stoke Space]] wants every part of Nova to fly again: the lower [[stage]], the upper stage and the nose cone.",
+    "An upper stage that returns from [[orbit]] has to be protected from heat. Stoke's answer is a metal heat shield with its own cooling, a bit like the radiator that keeps a car engine from overheating.",
+    "The first version is called Nova Pathfinder. Its job is to test the hardest parts in flight while also carrying customers. It has seven engines on the first stage and is listed at 2,500 kilograms to [[low-earth-orbit|low Earth orbit]]. A later version, Block 2, is planned to lift more."
+  ],
+  "facts": [
+    {
+      "label": "First-stage engines",
+      "value": "7",
+      "source": 1
+    },
+    {
+      "label": "Pathfinder to low Earth orbit",
+      "value": "2,500 kg",
+      "source": 1
+    },
+    {
+      "label": "Goal",
+      "value": "First stage designed for 100 uses",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nova Pathfinder",
+      "publisher": "Stoke Space",
+      "url": "https://www.stokespace.com/pathfinder"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "sputnik-rocket",
+    "note": "Date of the Sputnik 1 launch. The missile it came from had flown before.",
+    "height": 29.2,
+    "firstFlight": "1957-10-04",
+    "country": "Soviet Union",
+    "known": "Launched the first satellite",
+    "heightSource": {
+      "title": "Sputnik launch vehicle",
+      "publisher": "RussianSpaceWeb",
+      "url": "https://russianspaceweb.com/sputnik_lv.html"
+    },
+    "flightSource": {
+      "title": "Dawn of the Space Age",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/"
+    }
+  },
+  {
+    "id": "juno-1",
+    "note": "Date of the Explorer 1 launch.",
+    "height": 21.7,
+    "firstFlight": "1958-01-31",
+    "country": "United States",
+    "known": "Launched the first American satellite",
+    "heightSource": {
+      "title": "About Explorer 1",
+      "publisher": "NASA JPL",
+      "url": "https://explorer1.jpl.nasa.gov/about"
+    },
+    "flightSource": {
+      "title": "About Explorer 1",
+      "publisher": "NASA JPL",
+      "url": "https://explorer1.jpl.nasa.gov/about"
+    }
+  },
+  {
+    "id": "vostok-rocket",
+    "note": "Another figure on the source page is 41 metres.",
+    "height": 38.4,
+    "firstFlight": "1960-12-22",
+    "country": "Soviet Union",
+    "known": "Carried the first person into space",
+    "heightSource": {
+      "title": "Vostok launch vehicle",
+      "publisher": "RussianSpaceWeb",
+      "url": "https://russianspaceweb.com/vostok_lv.html"
+    },
+    "flightSource": {
+      "title": "Vostok launch vehicle",
+      "publisher": "RussianSpaceWeb",
+      "url": "https://russianspaceweb.com/vostok_lv.html"
+    }
+  },
+  {
+    "id": "gemini-titan-ii",
+    "height": 32.9,
+    "firstFlight": "1964-04-08",
+    "country": "United States",
+    "known": "Prepared NASA for the Moon",
+    "heightSource": {
+      "title": "Rocket Garden",
+      "publisher": "Kennedy Space Center Visitor Complex",
+      "url": "https://www.kennedyspacecenter.com/blog/rocket-garden"
+    },
+    "flightSource": {
+      "title": "60 years ago: Gemini 1",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/60-years-ago-gemini-1-flies-a-successful-uncrewed-test-flight"
+    }
+  },
+  {
+    "id": "saturn-v",
+    "height": 111,
+    "firstFlight": "1967",
+    "country": "United States",
+    "known": "Took people to the Moon",
+    "heightSource": {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    },
+    "flightSource": {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    }
+  },
+  {
+    "id": "ariane-1",
+    "height": 47.4,
+    "firstFlight": "1979-12-24",
+    "country": "Europe",
+    "known": "Began the Ariane family",
+    "heightSource": {
+      "title": "Ariane 1, 2, 3",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane_1_2_32"
+    },
+    "flightSource": {
+      "title": "Ariane 1, 2, 3",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane_1_2_32"
+    }
+  },
+  {
+    "id": "space-shuttle",
+    "height": 56,
+    "firstFlight": "1981-04-12",
+    "country": "United States",
+    "known": "Flew like a rocket, landed like a plane",
+    "heightSource": {
+      "title": "The Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/"
+    },
+    "flightSource": {
+      "title": "Space Shuttle programme",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/space-shuttle/"
+    }
+  },
+  {
+    "id": "long-march",
+    "name": "Long March 2D",
+    "height": 41.1,
+    "firstFlight": "1992-08-09",
+    "country": "China",
+    "known": "Carries satellites to low orbits",
+    "heightSource": {
+      "title": "Long March 2D",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://cgwic.com/Launchservice/LM2D.html"
+    },
+    "flightSource": {
+      "title": "Long March launch record, to July 2022",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://www.cgwic.com/Launchservice/LaunchRecord.html"
+    }
+  },
+  {
+    "id": "pslv",
+    "height": 44,
+    "firstFlight": "1993-09-20",
+    "country": "India",
+    "known": "Can visit several orbits in one flight",
+    "heightSource": {
+      "title": "PSLV",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/PSLV_CON.html"
+    },
+    "flightSource": {
+      "title": "PSLV",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/PSLV_CON.html"
+    }
+  },
+  {
+    "id": "ariane-5",
+    "note": "Height of the later ECA version, at most.",
+    "height": 52.5,
+    "firstFlight": "1996",
+    "country": "Europe",
+    "known": "Launched the James Webb telescope",
+    "heightSource": {
+      "title": "Ariane 5 media kit",
+      "publisher": "ESA",
+      "url": "https://esamultimedia.esa.int/docs/space_transportation/ariane-5_media-kit.pdf"
+    },
+    "flightSource": {
+      "title": "Ariane 5",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_5"
+    }
+  },
+  {
+    "id": "atlas-v",
+    "note": "Height of the shortest version. The tallest is 65.5 metres.",
+    "height": 57.3,
+    "firstFlight": "2002-08-21",
+    "country": "United States",
+    "known": "Comes in many sizes",
+    "heightSource": {
+      "title": "Atlas V poster",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/docs/default-source/rockets/atlasv-cutaway.pdf"
+    },
+    "flightSource": {
+      "title": "Atlas V WGS-2 mission booklet",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/docs/default-source/news-items/av_wgs2_mob.pdf"
+    }
+  },
+  {
+    "id": "falcon-9",
+    "note": "Height of today's version. NASA compared the first one to a 15-floor building.",
+    "height": 70,
+    "firstFlight": "2010-06-04",
+    "country": "United States",
+    "known": "Its first stage lands and flies again",
+    "heightSource": {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    "flightSource": {
+      "title": "Statement on the first Falcon 9 launch",
+      "publisher": "NASA",
+      "url": "https://www3.nasa.gov/home/hqnews/2010/jun/HQ_10-132_SpaceX_Launch.html"
+    }
+  },
+  {
+    "id": "electron",
+    "note": "The first flight reached space, but not orbit.",
+    "height": 18,
+    "firstFlight": "2017-05-25",
+    "country": "New Zealand and United States",
+    "known": "Made for small satellites",
+    "heightSource": {
+      "title": "Electron",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/launch/electron/"
+    },
+    "flightSource": {
+      "title": "Electron test launch",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-makes-it-to-space-2/"
+    }
+  },
+  {
+    "id": "falcon-heavy",
+    "height": 70,
+    "firstFlight": "2018-02-06",
+    "country": "United States",
+    "known": "Three Falcon 9 first stages side by side",
+    "heightSource": {
+      "title": "Falcon Heavy",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-heavy/"
+    },
+    "flightSource": {
+      "title": "Mission and milestones",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/mission/"
+    }
+  },
+  {
+    "id": "sls",
+    "height": 98,
+    "firstFlight": "2022-11-16",
+    "country": "United States",
+    "known": "Sends NASA's Orion towards the Moon",
+    "heightSource": {
+      "title": "Space Launch System",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/space-launch-system/"
+    },
+    "flightSource": {
+      "title": "Space Launch System",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/space-launch-system/"
+    }
+  },
+  {
+    "id": "h3",
+    "note": "Height of the H3-24L version. The first flight did not reach orbit.",
+    "height": 63,
+    "firstFlight": "2023-03-07",
+    "country": "Japan",
+    "known": "Japan's new main rocket",
+    "heightSource": {
+      "title": "H3 launch vehicle",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/projects/rockets/h3/"
+    },
+    "flightSource": {
+      "title": "H3 test flight No. 1",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/press/2023/03/20230307-2_e.html"
+    }
+  },
+  {
+    "id": "starship",
+    "note": "Height of today's version. The first test ended early, about 39 kilometres up.",
+    "height": 124,
+    "firstFlight": "2023-04-20",
+    "country": "United States",
+    "known": "The tallest in this timeline",
+    "heightSource": {
+      "title": "Starship",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/starship/"
+    },
+    "flightSource": {
+      "title": "Starship flight test",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/launches/starship-flight-test"
+    }
+  },
+  {
+    "id": "vulcan",
+    "height": 61.6,
+    "firstFlight": "2024-01-08",
+    "country": "United States",
+    "known": "From the makers of Atlas V",
+    "heightSource": {
+      "title": "Vulcan readied for its second flight",
+      "publisher": "United Launch Alliance",
+      "url": "https://blog.ulalaunch.com/blog/cert-2-vulcan-rocket-readied-for-second-flight-test"
+    },
+    "flightSource": {
+      "title": "Vulcan readied for its second flight",
+      "publisher": "United Launch Alliance",
+      "url": "https://blog.ulalaunch.com/blog/cert-2-vulcan-rocket-readied-for-second-flight-test"
+    }
+  },
+  {
+    "id": "ariane-6",
+    "note": "The source says “over 60 metres”. We draw 60.",
+    "height": 60,
+    "firstFlight": "2024-07-09",
+    "country": "Europe",
+    "known": "Follows Ariane 5",
+    "heightSource": {
+      "title": "Ariane 6 overview",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview"
+    },
+    "flightSource": {
+      "title": "Ariane 6 powers into space",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    }
+  },
+  {
+    "id": "new-glenn",
+    "height": 98,
+    "firstFlight": "2025-01-16",
+    "country": "United States",
+    "known": "Built to fly its first stage again",
+    "heightSource": {
+      "title": "New Glenn on our launch pad",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/news/blue-origin-debuts-new-glenn-on-our-launch-pad"
+    },
+    "flightSource": {
+      "title": "New Glenn reaches orbit",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/news/new-glenn-ng-1-mission"
+    }
+  }
+]

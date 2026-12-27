@@ -1,0 +1,38 @@
+{
+  "id": "polar-orbit",
+  "kind": "term",
+  "name": "Polar orbit",
+  "matches": ["orbit:Polar Orbit"],
+  "summary": "A polar orbit passes over, or close to, the North and South Poles.",
+  "explanation": [
+    "Many satellites travel around Earth more or less from west to east. In a polar [[orbit]], they go from pole to pole instead.",
+    "This is a clever way to see everything. While the [[satellite]] moves north and south, Earth turns underneath it. Each lap covers a new strip of the planet. It is like peeling an orange in long strips until the whole skin has been done.",
+    "Polar orbits are a kind of [[low-earth-orbit|low Earth orbit]], usually 200 to 1,000 kilometres high. The path does not have to cross the exact pole. If it is within about 10 degrees, it still counts. Many weather and mapping satellites use it."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "usually 200 to 1,000 km",
+      "source": 1
+    },
+    {
+      "label": "Direction",
+      "value": "Pole to pole",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Joint Polar Satellite System",
+      "publisher": "NOAA",
+      "url": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/joint-polar-satellite-system"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

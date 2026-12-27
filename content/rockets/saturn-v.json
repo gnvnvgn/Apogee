@@ -1,0 +1,57 @@
+{
+  "id": "saturn-v",
+  "kind": "rocket",
+  "name": "Saturn V",
+  "summary": "The Saturn V is the NASA rocket that carried astronauts to the Moon.",
+  "explanation": [
+    "The Saturn V (say “Saturn five”) was built for one job: sending people to the Moon. It stood 111 metres tall, about the height of a 36-storey building. With full tanks it weighed 2.8 million kilograms, which NASA compares to 400 elephants.",
+    "It was made of three [[stage|stages]], stacked on top of each other. Each stage burned its fuel, dropped away and let the next one take over. The first lifted the rocket to about 68 kilometres. The third pushed the Apollo spacecraft out of Earth [[orbit]] and towards the Moon.",
+    "It first flew in 1967 without a crew. In 1969 it launched Apollo 11, the first mission to land people on the Moon. Its last flight, in 1973, put the Skylab space station into orbit."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "111 m",
+      "source": 1
+    },
+    {
+      "label": "Weight with fuel",
+      "value": "2,800,000 kg",
+      "source": 1
+    },
+    {
+      "label": "Stages",
+      "value": "3 for Moon flights, 2 for Skylab",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "about 118,000 kg",
+      "source": 1
+    },
+    {
+      "label": "To the Moon",
+      "value": "about 43,500 kg",
+      "source": 1
+    },
+    {
+      "label": "First and last flight",
+      "value": "1967 and 1973",
+      "source": 1
+    },
+    {
+      "label": "Flights",
+      "value": "13, counted from the missions NASA lists",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "avio",
+  "kind": "provider",
+  "name": "Avio",
+  "launchLibraryIds": [159],
+  "summary": "Avio is an Italian company that builds the Vega-C rocket.",
+  "explanation": [
+    "Avio makes [[vega-c|Vega-C]], the smaller of Europe's two rockets. Most of the rocket burns solid [[propellant|fuel]], which is packed inside like the powder in a firework.",
+    "Vega-C is good at sharing. Avio has designed special holders that let several satellites travel together, from tiny ones to a large main passenger. The small upper [[stage]] then drops them off in different [[orbit|orbits]], a bit like a school bus with several stops.",
+    "The company says Vega-C can lift up to 2,300 kilograms, 60 percent more than the earlier Vega. It first flew on 13 July 2022. Launches take place at Europe's Spaceport in French Guiana, in South America."
+  ],
+  "facts": [
+    {
+      "label": "Main rocket",
+      "value": "Vega-C",
+      "source": 1
+    },
+    {
+      "label": "First Vega-C flight",
+      "value": "13 July 2022",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vega C",
+      "publisher": "Avio",
+      "url": "https://www.avio.com/vega-c"
+    },
+    {
+      "title": "Vega-C",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

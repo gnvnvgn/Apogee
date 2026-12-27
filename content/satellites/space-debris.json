@@ -1,0 +1,38 @@
+{
+  "id": "space-debris",
+  "kind": "satellite",
+  "name": "Space debris",
+  "satelliteCategory": "debris",
+  "summary": "Space debris is anything people have put in orbit that no longer has a use.",
+  "explanation": [
+    "Space debris ranges from dead satellites and old rocket [[stage|stages]] to tiny flecks of paint. NASA estimates that there are about 100 million pieces around a millimetre in size.",
+    "Even small pieces are dangerous because they are so fast. In [[low-earth-orbit|low Earth orbit]] they travel at 7 to 8 kilometres per second. At that speed you would cross a city in moments. The [[iss|International Space Station]] has steered out of the way 41 times since 1999.",
+    "Our map shows pieces of three satellites. The weather satellite Fengyun-1C was destroyed on purpose in 2007. Iridium 33 and Cosmos 2251 crashed into each other in 2009."
+  ],
+  "facts": [
+    {
+      "label": "Speed in low Earth orbit",
+      "value": "7 to 8 km per second",
+      "source": 1
+    },
+    {
+      "label": "Space station dodges",
+      "value": "41 since 1999",
+      "source": 1
+    },
+    {
+      "label": "Smallest objects tracked routinely",
+      "value": "about 10 cm",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Orbital debris frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://orbitaldebris.jsc.nasa.gov/faq/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

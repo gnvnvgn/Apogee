@@ -1,0 +1,57 @@
+{
+  "id": "mission-type",
+  "kind": "term",
+  "name": "Types of mission",
+  "matches": [
+    "mission:Communications",
+    "mission:Navigation",
+    "mission:Earth Science",
+    "mission:Astrophysics",
+    "mission:Resupply",
+    "mission:Human Exploration",
+    "mission:Test Flight",
+    "mission:Government/Top Secret",
+    "mission:Technology",
+    "mission:Space Situational Awareness",
+    "mission:Lunar Exploration",
+    "mission:Tourism",
+    "mission:Robotic Exploration"
+  ],
+  "summary": "The mission type tells you what a launch is for.",
+  "explanation": [
+    "Rockets are like lorries: from the outside you cannot tell what is inside. The mission type gives you a hint.",
+    "Communications missions carry satellites for TV, phone calls or internet. Navigation satellites help people find their way. Earth science missions watch the weather, the land and the sea. Astrophysics missions study stars and galaxies. Resupply flights bring food and equipment to a [[space-station|space station]], and human exploration means people are on board.",
+    "A test flight checks a new [[rocket]] before it carries something valuable. Some launches are marked “Government/Top Secret”. For those, the public is told little about the [[payload]], so we can tell you little too."
+  ],
+  "facts": [
+    {
+      "label": "Source of the labels",
+      "value": "Launch Library",
+      "source": 4
+    }
+  ],
+  "sources": [
+    {
+      "title": "Launch Library 2",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/docs/"
+    },
+    {
+      "title": "What is a satellite?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/"
+    },
+    {
+      "title": "Space station visiting vehicles",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-visiting-vehicles/"
+    },
+    {
+      "title": "Launch Library: mission types",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/2.3.0/config/mission_types/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "soyuz-2",
+  "kind": "rocket",
+  "name": "Soyuz-2",
+  "launchLibraryIds": [15, 134, 42, 24],
+  "summary": "Soyuz-2 is the modern version of the Russian rocket family that launched the first satellite.",
+  "explanation": [
+    "Soyuz-2 belongs to a famous family of Russian rockets. An early member launched Sputnik, the first satellite in [[orbit]], and later the first person in space.",
+    "The European Space Agency calls Soyuz the workhorse of Russian human spaceflight, used for that longer than any other vehicle. Together with the [[space-shuttle|Space Shuttle]], it carried crews to and from the [[iss|International Space Station]].",
+    "From 2011 to February 2022, Soyuz-2 also flew from Europe's Spaceport in French Guiana. There it was put together lying on its side, then moved 700 metres to the launch pad by rail. That version had an extra upper [[stage]] called Fregat."
+  ],
+  "facts": [
+    {
+      "label": "Type",
+      "value": "Medium-class rocket",
+      "source": 1
+    },
+    {
+      "label": "First flight from French Guiana",
+      "value": "21 October 2011",
+      "source": 1
+    },
+    {
+      "label": "Optional upper stage",
+      "value": "Fregat, on the version flown from French Guiana",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Soyuz",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Soyuz"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

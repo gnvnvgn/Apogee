@@ -1,0 +1,408 @@
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+  --glow: #ffc79a;
+
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  overflow-x: clip;
+}
+
+.main h2 {
+  font-size: clamp(2rem, 3.6vw, 4rem);
+  font-stretch: 112%;
+  line-height: 1.02;
+  overflow-wrap: anywhere;
+}
+
+.gone {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1.5rem;
+  min-height: 100svh;
+  padding: var(--header-height) var(--side);
+  font-size: 1.25rem;
+}
+
+.gone h1 {
+  font-size: var(--size-display);
+  line-height: 1;
+}
+
+/* The first screen: the clock, with Earth and the path of this flight behind it. */
+.opening {
+  --orbit-top: auto;
+  --orbit-right: 0px;
+  --orbit-bottom: 5rem;
+  --orbit-left: 0px;
+  --orbit-high: min(100vw, 70svh);
+
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 2rem;
+  min-height: 100svh;
+  padding: calc(var(--header-height) + clamp(1rem, 4svh, 3rem)) var(--side)
+    calc(var(--orbit-high) + 6rem);
+}
+
+.head {
+  --size-figure: clamp(3rem, 5.4vw, 7rem);
+  --size-figure-short: clamp(3.75rem, 7.6vw, 9.5rem);
+
+  position: relative;
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: clamp(0.75rem, 2svh, 1.25rem);
+  pointer-events: none;
+}
+
+.head :is(a, button) {
+  pointer-events: auto;
+}
+
+.back {
+  color: var(--soft);
+  font-weight: 600;
+}
+
+.head h1 {
+  max-width: 16ch;
+  font-size: clamp(2.25rem, 4.8vw, 5.75rem);
+  font-stretch: 112%;
+  line-height: 0.98;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.names,
+.date {
+  font-size: var(--size-title);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.names > span,
+.when {
+  color: var(--soft);
+}
+
+.head [data-frame] {
+  margin-top: 0.75rem;
+}
+
+.when {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+}
+
+.date {
+  color: var(--glow);
+}
+
+.stale {
+  color: var(--glow);
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  padding: 1.25rem clamp(1.25rem, 2vw, 2rem);
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 1.25rem;
+  background: rgb(5 11 23 / 0.8);
+}
+
+.main dt {
+  color: var(--soft);
+}
+
+.card dd {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+/* Below the first screen everything stands on the same two columns. */
+.mission,
+.pair,
+.press,
+.rocket {
+  display: grid;
+  gap: clamp(3rem, 7svh, 5rem) clamp(3rem, 7vw, 8rem);
+  padding: clamp(4rem, 12svh, 8rem) var(--side);
+}
+
+.mission + .rocket,
+.pair + .press {
+  padding-top: 0;
+}
+
+.path,
+.words {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 1.75rem;
+  min-width: 0;
+  font-size: 1.125rem;
+}
+
+.words > p,
+.words > figure {
+  max-width: 58ch;
+}
+
+.mission blockquote {
+  font-family: var(--font-reading);
+  font-size: clamp(1.25rem, 1.6vw, 1.625rem);
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.main figcaption {
+  margin-top: 0.75rem;
+  color: var(--soft);
+}
+
+.lead {
+  font-size: clamp(1.375rem, 2vw, 2rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.note {
+  max-width: 58ch;
+  color: var(--soft);
+  font-size: 1rem;
+}
+
+.details {
+  display: grid;
+  align-content: start;
+  gap: 1.75rem;
+  min-width: 0;
+}
+
+/* The rocket on its floor. It takes the whole width on a small screen. */
+.stage {
+  --stand-high: 58svh;
+  --stand-wide: 70vw;
+  --stand-span: 88vw;
+  --stand-floor: 9.5rem;
+  --stand-at: 50%;
+
+  position: relative;
+  height: calc(58svh + 13rem);
+  margin-inline: calc(var(--side) * -1);
+}
+
+.window {
+  display: grid;
+  gap: 0.9rem;
+  width: 100%;
+  max-width: 40rem;
+  margin-top: 1rem;
+}
+
+.window b {
+  margin-left: 0.5rem;
+}
+
+.bar {
+  position: relative;
+  height: 0.5rem;
+  border: 1px solid rgb(255 255 255 / 0.4);
+  border-radius: 1rem;
+  background: linear-gradient(90deg, rgb(255 199 154 / 0.1), rgb(255 199 154 / 0.45));
+}
+
+.bar::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: calc(var(--at) * 100%);
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  background: var(--glow);
+  box-shadow: 0 0 0 5px rgb(255 199 154 / 0.22);
+  transform: translate(-50%, -50%);
+}
+
+.ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ends > :last-child {
+  text-align: right;
+}
+
+.facts {
+  display: grid;
+  align-content: start;
+  column-gap: 2rem;
+  width: 100%;
+}
+
+.facts > div {
+  display: grid;
+  align-content: start;
+  gap: 0.1rem;
+  padding-block: 1rem;
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+}
+
+.facts dt {
+  font-size: 1rem;
+}
+
+.facts dd {
+  font-size: clamp(1.1875rem, 1.4vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.company {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  max-width: 58ch;
+}
+
+.news {
+  display: grid;
+  font-size: 1.25rem;
+  list-style: none;
+}
+
+.news li {
+  padding-block: 1rem;
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+}
+
+.news span {
+  color: var(--soft);
+  font-size: 1rem;
+}
+
+.source {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+  padding: 3rem var(--side) 5rem;
+  color: var(--soft);
+}
+
+.source > div {
+  margin-left: -0.75rem;
+}
+
+@media (width >= 40rem) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card {
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-between;
+  }
+}
+
+@media (width >= 60rem) {
+  .opening {
+    --orbit-top: calc(var(--header-height) + 1.5svh);
+    --orbit-right: var(--side);
+    --orbit-bottom: 11rem;
+    --orbit-left: 47vw;
+    --orbit-tall: auto;
+
+    grid-template-rows: 1fr auto;
+    padding-bottom: 1.5rem;
+  }
+
+  .head {
+    align-content: center;
+    max-width: 58%;
+  }
+
+  .card {
+    margin-right: 3.5rem;
+  }
+
+  .mission,
+  .pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rocket[data-stage] {
+    grid-template: auto 1fr / repeat(2, minmax(0, 1fr));
+  }
+
+  /* The rocket stays in view while the words beside it pass by. */
+  .stage {
+    --stand-high: 66svh;
+    --stand-wide: 34vw;
+    --stand-span: 42vw;
+    --stand-floor: 11.5rem;
+
+    position: sticky;
+    top: 0;
+    grid-area: 1 / 2 / span 2;
+    height: 100svh;
+    min-height: 34rem;
+    margin: -12svh calc(var(--side) * -1) 0 calc(var(--side) * -0.5);
+    mask-image: linear-gradient(90deg, transparent, #000 14%);
+  }
+
+  .press {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .head > *,
+  .card {
+    animation: rise 900ms var(--ease) backwards;
+  }
+
+  .head > :nth-child(3) {
+    animation-delay: 80ms;
+  }
+
+  .head > :nth-child(n + 4) {
+    animation-delay: 160ms;
+  }
+
+  .card {
+    animation-delay: 320ms;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .main section:not(:first-of-type) h2,
+    .words > :not(h2, dl),
+    .path > :not(h2, dl),
+    .facts > div {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}

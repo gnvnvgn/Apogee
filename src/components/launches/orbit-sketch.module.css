@@ -1,0 +1,49 @@
+.sketch {
+  width: 100%;
+  overflow: visible;
+  fill: none;
+}
+
+.sketch text {
+  fill: var(--soft);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.path,
+.far,
+.mark {
+  stroke: var(--glow, #ffc79a);
+  stroke-width: 1.5;
+}
+
+.far {
+  stroke-dasharray: 3 4;
+  opacity: 0.55;
+}
+
+.dot {
+  fill: #fff;
+  offset-distance: 62%;
+  offset-rotate: 0deg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dot {
+    animation: fly infinite;
+  }
+
+  [data-paused] .dot {
+    animation-play-state: paused;
+  }
+
+  @keyframes fly {
+    from {
+      offset-distance: 0%;
+    }
+
+    to {
+      offset-distance: 100%;
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "payload",
+  "kind": "term",
+  "name": "Payload",
+  "summary": "The payload is whatever a rocket is carrying to space.",
+  "explanation": [
+    "The payload is the reason for the trip. It can be a [[satellite]], a telescope, supplies for a [[space-station|space station]] or a crew. Everything else on the [[rocket]] is there to get it to the right place.",
+    "The payload is small compared with the rest. [[falcon-9|Falcon 9]] weighs about 549 tonnes at lift-off and can take up to 22.8 tonnes to [[low-earth-orbit|low Earth orbit]]. That is about 4 percent. If a parcel weighed one kilogram, its delivery van would weigh 24.",
+    "Rockets can carry more to a low [[orbit]] than to a high one. That is why you see several numbers for the same rocket. Always check which orbit a number belongs to."
+  ],
+  "facts": [
+    {
+      "label": "Falcon 9 at lift-off",
+      "value": "549,054 kg",
+      "source": 1
+    },
+    {
+      "label": "Falcon 9 payload to low Earth orbit",
+      "value": "up to 22,800 kg",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "What is a satellite?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

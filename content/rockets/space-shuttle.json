@@ -1,0 +1,77 @@
+{
+  "id": "space-shuttle",
+  "kind": "rocket",
+  "name": "Space Shuttle",
+  "summary": "The Space Shuttle was NASA's reusable spacecraft, which took off like a rocket and landed like an aeroplane.",
+  "explanation": [
+    "The Space Shuttle was the world's first reusable spacecraft. It launched upright like a [[rocket]], worked in [[orbit]], then glided back to a runway.",
+    "It had three main parts. The orbiter, the part with wings, carried the crew and cargo. A huge outside tank held fuel for its engines. Two solid [[booster|boosters]] gave most of the push for the first two minutes, then fell away about 45 kilometres up. Everything was used again except the tank.",
+    "Shuttles flew 135 missions between 1981 and 2011. They launched the [[hubble|Hubble Space Telescope]] and helped build the [[iss|International Space Station]]. Two were lost with all seven people on board: Challenger in 1986 and Columbia in 2003."
+  ],
+  "facts": [
+    {
+      "label": "Height on the launch pad",
+      "value": "184 ft (56 m)",
+      "source": 1
+    },
+    {
+      "label": "Orbiter length",
+      "value": "122 ft (37 m)",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "4.5 million lb (about 2,040,000 kg)",
+      "source": 1
+    },
+    {
+      "label": "First launch",
+      "value": "12 April 1981",
+      "source": 2
+    },
+    {
+      "label": "Final landing",
+      "value": "21 July 2011",
+      "source": 2
+    },
+    {
+      "label": "Missions",
+      "value": "135",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/"
+    },
+    {
+      "title": "Space Shuttle programme",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/space-shuttle/"
+    },
+    {
+      "title": "Hubble overview",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/"
+    },
+    {
+      "title": "Challenger STS-51L accident",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/challenger-sts-51l-accident/"
+    },
+    {
+      "title": "STS-107",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/sts-107/"
+    },
+    {
+      "title": "STS-51L",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/sts-51l/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "blue-origin",
+  "kind": "provider",
+  "name": "Blue Origin",
+  "launchLibraryIds": [141],
+  "summary": "Blue Origin is an American company that builds the reusable New Glenn rocket.",
+  "explanation": [
+    "Blue Origin builds [[new-glenn|New Glenn]], a large [[rocket]] for satellites and other heavy loads, and New Shepard, a smaller one. Both take off and land upright, so the main part can fly again up to 25 times.",
+    "The name “Blue Origin” refers to Earth, the blue planet where we all started. The company says it wants millions of people to live and work in space one day, to help protect Earth. That is a hope for the future, not something happening now.",
+    "It also makes engines for others. Two of its BE-4 engines power [[vulcan|Vulcan]], a rocket from another company. This is common in transport: many aeroplanes fly with engines from a separate maker."
+  ],
+  "facts": [
+    {
+      "label": "Rockets",
+      "value": "New Glenn and New Shepard",
+      "source": 1
+    },
+    {
+      "label": "Planned reuse",
+      "value": "up to 25 flights",
+      "source": 1
+    },
+    {
+      "label": "Engines for others",
+      "value": "BE-4, used on Vulcan",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Blue Origin",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/about-blue"
+    },
+    {
+      "title": "New Glenn",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/new-glenn"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

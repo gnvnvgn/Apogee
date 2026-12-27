@@ -1,0 +1,33 @@
+{
+  "id": "geostationary-transfer-orbit",
+  "kind": "term",
+  "name": "Geostationary transfer orbit",
+  "matches": ["orbit:Geostationary Transfer Orbit"],
+  "summary": "A transfer orbit is a stretched path that takes a satellite from a low orbit up to a high one.",
+  "explanation": [
+    "Rockets often do not carry a [[satellite]] all the way to [[geostationary-orbit|geostationary orbit]]. They drop it off on a stretched, egg-shaped path instead. This is the geostationary transfer orbit, or GTO.",
+    "Its low point is near Earth. Its high point, the [[apogee]], is about 35,786 kilometres up. When the satellite reaches that high point, it fires its own engine and makes the path round.",
+    "It is like taking a motorway to the right exit and driving the last part on local roads. The rocket does the hard work close to Earth, and the satellite finishes the trip. That is why rocket makers often list two numbers: one for low orbit and one for GTO."
+  ],
+  "facts": [
+    {
+      "label": "High point",
+      "value": "35,786 km",
+      "source": 1
+    },
+    {
+      "label": "Next step",
+      "value": "The satellite's own engine makes the path round",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

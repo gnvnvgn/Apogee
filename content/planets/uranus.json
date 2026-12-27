@@ -1,0 +1,48 @@
+{
+  "id": "uranus",
+  "kind": "planet",
+  "name": "Uranus",
+  "summary": "Uranus is a cold, blue-green giant that is tipped over on its side.",
+  "explanation": [
+    "Uranus is four times as wide as [[earth|Earth]]. Something made it fall over: its axis is tilted by almost 98°. It may have been hit by an object as big as Earth, long ago.",
+    "Because it lies on its side, the poles point at the Sun in turn. A winter there lasts 21 years.",
+    "Most of Uranus is a hot, thick fluid of water, methane and ammonia. The methane in its air gives it the blue-green colour. It has 13 faint rings and 28 known moons.",
+    "Only one spacecraft has been there. Voyager 2 flew past on 24 January 1986."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "51,118 km",
+      "source": 1
+    },
+    {
+      "label": "Tilt",
+      "value": "97.8°",
+      "source": 1
+    },
+    {
+      "label": "Known moons",
+      "value": "28",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Uranus: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+      "title": "Uranus: exploration",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/uranus/exploration/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

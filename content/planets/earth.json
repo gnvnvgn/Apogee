@@ -1,0 +1,48 @@
+{
+  "id": "earth",
+  "kind": "planet",
+  "name": "Earth",
+  "summary": "Earth is our home and the only place where we know there is life.",
+  "explanation": [
+    "Earth is the third planet from the Sun and the biggest of the four rocky ones. It is about 4.5 billion years old.",
+    "Water covers 71% of it. The ocean is 3.6 km deep on average. The air is mostly nitrogen, and about one fifth is oxygen.",
+    "Earth turns once in 24 hours, which gives us day and night. Its axis is tilted by 23.4°. That is why we have seasons: for part of the year your half of the planet leans towards the Sun.",
+    "Earth has one natural [[satellite]], the Moon. It is about 384,400 km away. You could fit 30 Earths in between."
+  ],
+  "facts": [
+    {
+      "label": "Width",
+      "value": "12,756 km",
+      "source": 1
+    },
+    {
+      "label": "Water",
+      "value": "71% of the surface",
+      "source": 2
+    },
+    {
+      "label": "Moons",
+      "value": "1",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Planetary fact sheet",
+      "publisher": "NASA",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "Earth: facts",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "title": "Apollo 8",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/apollo-8/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

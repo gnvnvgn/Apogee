@@ -1,0 +1,38 @@
+{
+  "id": "kinetica",
+  "kind": "rocket",
+  "name": "Kinetica",
+  "launchLibraryIds": [483, 541],
+  "summary": "Kinetica is a family of rockets from the Chinese company CAS Space.",
+  "explanation": [
+    "Kinetica is the rocket family of [[cas-space|CAS Space]], a Chinese company founded in 2018. Two members are flying: Kinetica-1 and the larger Kinetica-2.",
+    "Kinetica-1 is offered for shared rides, where several small satellites travel on one [[rocket]] and split the cost. This is like a carpool: everyone pays less, but everyone must be going roughly the same way. CAS Space describes Kinetica-2 as its heavy hauler and cargo transporter.",
+    "The company reported the first successful flight of Kinetica-2 in March 2026. It counts 20 orbital launches and 145 satellites delivered so far. We checked those numbers on its website in December 2026."
+  ],
+  "facts": [
+    {
+      "label": "Maker founded",
+      "value": "December 2018",
+      "source": 1
+    },
+    {
+      "label": "Launches to orbit",
+      "value": "20, as listed in December 2026",
+      "source": 1
+    },
+    {
+      "label": "Satellites delivered",
+      "value": "145, as listed in December 2026",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "CAS Space",
+      "publisher": "CAS Space",
+      "url": "https://en.cas-space.com/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

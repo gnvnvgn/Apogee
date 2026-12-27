@@ -1,0 +1,48 @@
+{
+  "id": "roscosmos",
+  "kind": "provider",
+  "name": "Roscosmos",
+  "launchLibraryIds": [63],
+  "summary": "Roscosmos is Russia's space agency and a partner in the International Space Station.",
+  "explanation": [
+    "Roscosmos is the space agency of Russia. It is one of the five agencies behind the [[iss|International Space Station]], together with those of the United States, Europe, Japan and Canada.",
+    "It sends two kinds of spacecraft there. Soyuz capsules carry people. Progress ships carry supplies, like a delivery van that makes regular rounds. A Progress was the first cargo ship to dock with the station, on 8 August 2000.",
+    "The rocket that has carried Russian crews for decades is also called Soyuz. You can read about its modern version, [[soyuz-2|Soyuz-2]]. In December 2026, NASA listed one Soyuz and three Progress ships parked at the station."
+  ],
+  "facts": [
+    {
+      "label": "Role",
+      "value": "Russia's space agency",
+      "source": 1
+    },
+    {
+      "label": "First cargo ship at the station",
+      "value": "Progress, 8 August 2000",
+      "source": 2
+    },
+    {
+      "label": "Crew spacecraft",
+      "value": "Soyuz",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Space station facts and figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "title": "Space station visiting vehicles",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-visiting-vehicles/"
+    },
+    {
+      "title": "Soyuz",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Soyuz"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

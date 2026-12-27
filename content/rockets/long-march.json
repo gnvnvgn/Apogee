@@ -1,0 +1,63 @@
+{
+  "id": "long-march",
+  "kind": "rocket",
+  "name": "Long March",
+  "launchLibraryIds": [10, 517, 17, 61, 518, 478, 510, 84],
+  "summary": "Long March is the name of China's main family of rockets.",
+  "explanation": [
+    "Long March is not one [[rocket]] but a large family. The number tells you which member you are looking at, like model numbers for cars. They are developed by the state company [[casc|CASC]].",
+    "The first, Long March 1, is the first entry in the official launch record, on 24 April 1970. Later members were built for different jobs. Long March 2C and 2D, for example, carry satellites to low [[orbit|orbits]]. Long March 2D is 41 metres tall and weighs about 250 tonnes. It can take 1,300 kilograms to a [[sun-synchronous-orbit|Sun-synchronous orbit]] 645 kilometres up.",
+    "We found official figures for only some versions. Facts here name the version they belong to."
+  ],
+  "facts": [
+    {
+      "label": "First launch in the family",
+      "value": "24 April 1970",
+      "source": 1
+    },
+    {
+      "label": "Long March 2D height",
+      "value": "41 m",
+      "source": 2
+    },
+    {
+      "label": "Long March 2D weight",
+      "value": "about 250 tonnes",
+      "source": 2
+    },
+    {
+      "label": "Long March 2C to low Earth orbit",
+      "value": "3,850 kg",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "Long March launch record, to July 2022",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://www.cgwic.com/Launchservice/LaunchRecord.html"
+    },
+    {
+      "title": "Long March 2D",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://cgwic.com/Launchservice/LM2D.html"
+    },
+    {
+      "title": "Long March 2C",
+      "publisher": "China Great Wall Industry Corporation",
+      "url": "https://www.cgwic.com/Launchservice/LM2C.html"
+    },
+    {
+      "title": "CASC home page",
+      "publisher": "CASC",
+      "url": "http://english.spacechina.com/"
+    },
+    {
+      "title": "Launch Library: CASC",
+      "publisher": "The Space Devs",
+      "url": "https://ll.thespacedevs.com/2.3.0/agencies/88/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

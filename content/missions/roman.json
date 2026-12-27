@@ -1,0 +1,77 @@
+{
+  "id": "roman",
+  "kind": "mission",
+  "name": "Nancy Grace Roman Space Telescope",
+  "summary": "Roman is a NASA space telescope that photographs huge areas of sky in sharp detail.",
+  "explanation": [
+    "Roman launched on 30 August 2026 on a [[falcon-heavy|Falcon Heavy]]. On 8 December it reached its [[orbit]] around a point called [[lagrange-point|L2]], about 1.5 million kilometres from Earth. NASA showed its first images on 7 December.",
+    "Its main mirror is 2.4 metres wide, the same as [[hubble|Hubble]]'s. But each Roman image covers at least 100 times more sky. Compare looking through a drinking straw with looking through a window.",
+    "Roman will help scientists study [[dark-energy|dark energy]], [[dark-matter|dark matter]] and [[exoplanet|planets around other stars]]. It has two instruments: the [[wide-field-instrument|Wide Field Instrument]] and the [[coronagraph|Coronagraph]]. It is named after Nancy Grace Roman, who is called the “mother of Hubble”."
+  ],
+  "facts": [
+    {
+      "label": "Launched",
+      "value": "30 August 2026, 11:26 UTC",
+      "source": 2
+    },
+    {
+      "label": "Arrived at L2",
+      "value": "8 December 2026",
+      "source": 3
+    },
+    {
+      "label": "Mirror",
+      "value": "2.4 m wide",
+      "source": 5
+    },
+    {
+      "label": "Length",
+      "value": "12.7 m",
+      "source": 5
+    },
+    {
+      "label": "Planned main mission",
+      "value": "5 years",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roman Space Telescope",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/"
+    },
+    {
+      "title": "Roman launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+    },
+    {
+      "title": "Roman arrives at L2, 11 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    },
+    {
+      "title": "Roman observatory",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-observatory/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    },
+    {
+      "title": "First images from Roman",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
+    {
+      "title": "Roman Coronagraph achieves key goal, 22 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

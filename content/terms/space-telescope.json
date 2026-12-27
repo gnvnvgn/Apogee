@@ -1,0 +1,57 @@
+{
+  "id": "space-telescope",
+  "kind": "term",
+  "name": "Space telescope",
+  "summary": "A space telescope looks at the universe from above Earth's air.",
+  "explanation": [
+    "Clouds, dust and moving air get in the way of telescopes on the ground. A space telescope leaves all that behind. It also sees kinds of light that never reach the ground, such as some [[infrared]].",
+    "Different telescopes have different jobs, like the lenses in a photographer's bag. [[hubble|Hubble]] sees mostly visible light in fine detail. [[webb|Webb]] looks at faint, distant objects in infrared. [[roman|Roman]] takes in a very wide view.",
+    "The larger the mirror, the more light a telescope collects. Hubble and Roman have mirrors 2.4 metres wide, wider than a tall person. Some telescopes circle Earth. Others stay at [[lagrange-point|L2]], far from its heat and light."
+  ],
+  "facts": [
+    {
+      "label": "Hubble and Roman mirrors",
+      "value": "2.4 m wide",
+      "source": 2
+    },
+    {
+      "label": "Webb and Roman location",
+      "value": "Near L2",
+      "source": 6
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a satellite?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    },
+    {
+      "title": "Roman observatory",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-observatory/"
+    },
+    {
+      "title": "Hubble overview",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/"
+    },
+    {
+      "title": "James Webb Space Telescope",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/webb/"
+    },
+    {
+      "title": "Roman arrives at L2, 11 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

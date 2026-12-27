@@ -1,0 +1,53 @@
+{
+  "id": "lvm3",
+  "kind": "rocket",
+  "name": "LVM3",
+  "launchLibraryIds": [172],
+  "summary": "LVM3 is India's heavy rocket, which takes large satellites towards high orbits.",
+  "explanation": [
+    "LVM3 is the heavy lifter of India's space agency, [[isro|ISRO]]. It used to be called GSLV Mk III. It is 43.5 metres tall and weighs 640 tonnes at lift-off, twice as much as the XL version of [[pslv|PSLV]].",
+    "It has three [[stage|stages]]. Two large solid [[booster|boosters]] provide the huge push needed to leave the ground. A middle stage with two engines takes over. The last stage runs on liquid oxygen and liquid hydrogen, which must be kept extremely cold.",
+    "LVM3 can carry 4,000 kilograms to a [[geostationary-transfer-orbit|transfer orbit]], the first step towards the high path used by many TV and weather satellites. It can take 8,000 kilograms to [[low-earth-orbit|low Earth orbit]]."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "43.5 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "640 tonnes",
+      "source": 1
+    },
+    {
+      "label": "To geostationary transfer orbit",
+      "value": "4,000 kg",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "8,000 kg",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "LVM3",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/GSLVmk3_CON.html"
+    },
+    {
+      "title": "PSLV",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/PSLV_CON.html"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

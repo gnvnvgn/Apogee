@@ -1,0 +1,63 @@
+{
+  "id": "falcon-9",
+  "kind": "rocket",
+  "name": "Falcon 9",
+  "launchLibraryIds": [164],
+  "summary": "Falcon 9 is a SpaceX rocket whose lower part flies back to Earth and is used again.",
+  "explanation": [
+    "Falcon 9 carries satellites, cargo and people into [[orbit]]. It is 70 metres tall, about the height of a 22-storey building, and has two [[stage|stages]].",
+    "The lower stage has nine engines and does the heavy lifting. After it separates, it steers with four fins and lands upright on its legs. SpaceX can then fly it again. Think of an airline: tickets would cost far more if every plane were thrown away after one trip.",
+    "The first landing was on 21 December 2015. On 30 March 2017 a used first stage flew again, which SpaceX describes as a world first for a rocket of this class. In May 2020 a Falcon 9 launched NASA astronauts to the [[iss|space station]]."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "70 m",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "3.7 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "549,054 kg",
+      "source": 1
+    },
+    {
+      "label": "Stages",
+      "value": "2",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "up to 22,800 kg",
+      "source": 1
+    },
+    {
+      "label": "First landing",
+      "value": "21 December 2015",
+      "source": 2
+    },
+    {
+      "label": "First reuse",
+      "value": "30 March 2017",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "Mission and milestones",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/mission/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

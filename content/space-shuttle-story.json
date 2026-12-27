@@ -1,0 +1,287 @@
+{
+  "id": "space-shuttle",
+  "title": "Space Shuttle, to orbit and back",
+  "intro": "On 24 April 1990 the shuttle Discovery took five astronauts and the [[hubble|Hubble Space Telescope]] into space. Five days later it landed on a runway, like a plane.",
+  "introSources": [1],
+  "light": "day",
+  "stagesTitle": "A plane with a tank and two boosters",
+  "stagesIntro": "Most rockets fly once. The Space Shuttle was built to fly again and again. Only the big tank was new each time.",
+  "stagesSources": [2],
+  "stages": [
+    {
+      "part": "orbiter",
+      "name": "Orbiter",
+      "text": "The plane with the crew and the cargo. It was 37 metres long and had three main engines at the back. This is the part that came home.",
+      "sources": [2]
+    },
+    {
+      "part": "tank",
+      "name": "Outside tank",
+      "text": "It held the [[propellant]] for the main engines: very cold liquid hydrogen and oxygen.",
+      "sources": [2]
+    },
+    {
+      "part": "boosters",
+      "name": "Two boosters",
+      "text": "These [[booster|boosters]] gave most of the push for the first two minutes. They burned solid fuel.",
+      "sources": [2]
+    }
+  ],
+  "beats": [
+    {
+      "id": "lift-off",
+      "title": "Lift-off",
+      "status": "Lift-off",
+      "zone": "sky",
+      "state": "lift-off",
+      "time": "0 seconds",
+      "height": 0,
+      "speed": 0,
+      "text": [
+        "It is 8:33 in the morning in Florida. The three main engines are already burning. Then the two boosters light, and Discovery leaves the ground.",
+        "In its cargo bay lies Hubble, a [[space-telescope|space telescope]] 13 metres long. It weighs almost 11,000 kilograms."
+      ],
+      "sources": [1, 3, 4]
+    },
+    {
+      "id": "pressure",
+      "title": "Easing off the engines",
+      "status": "Easing off",
+      "zone": "sky",
+      "state": "pressure",
+      "time": "52 seconds",
+      "height": 7.9,
+      "speed": 1267,
+      "basis": "planned",
+      "text": [
+        "Discovery is already faster than sound, and the air pushes back hard. This is the moment when it pushes hardest.",
+        "So the main engines were turned down for a while, to about two thirds of their power. A few seconds from now they go back up, because higher up the air is thinner."
+      ],
+      "sources": [4, 5]
+    },
+    {
+      "id": "boosters",
+      "title": "The boosters drop off",
+      "status": "Boosters off",
+      "zone": "stratosphere",
+      "state": "boosters",
+      "time": "2 minutes 6 seconds",
+      "height": 48.7,
+      "speed": 4548,
+      "basis": "planned",
+      "text": [
+        "The boosters are empty, so they are let go. They come down on parachutes and land in the Atlantic Ocean.",
+        "Ships pick them up and bring them back. They are cleaned, filled and used again."
+      ],
+      "sources": [2, 4, 5]
+    },
+    {
+      "id": "tank",
+      "title": "The tank falls away",
+      "status": "Tank off",
+      "zone": "orbit",
+      "state": "tank",
+      "time": "8 minutes 31 seconds",
+      "height": 110.3,
+      "speed": 27177,
+      "basis": "planned",
+      "text": [
+        "The main engines stop. Seconds later the orbiter lets go of its tank. Most of the tank breaks up as it falls back through the air.",
+        "Discovery is now fast enough to stay up, but one side of its path is still low. Later it fires two smaller engines to lift its whole path into a high [[orbit]]."
+      ],
+      "sources": [2, 4, 5]
+    },
+    {
+      "id": "hubble",
+      "title": "Hubble is set free",
+      "status": "Hubble free",
+      "zone": "orbit",
+      "state": "hubble",
+      "time": "1 day 7 hours 4 minutes",
+      "height": 614.9,
+      "text": [
+        "The crew lifts Hubble out with a robot arm. One of its two solar panels will not roll out. Two astronauts put on their spacesuits, ready to go outside and help.",
+        "The third try works. The arm lets go, and Hubble flies on its own."
+      ],
+      "sources": [3, 4]
+    },
+    {
+      "id": "entry",
+      "title": "Back into the air",
+      "status": "Back in air",
+      "zone": "orbit",
+      "state": "entry",
+      "time": "5 days 46 minutes",
+      "height": 121.9,
+      "speed": 25898,
+      "basis": "typical",
+      "text": [
+        "To come home, Discovery has to slow down. About 40 minutes ago it fired its two smaller engines for almost five minutes. That was enough to start falling.",
+        "Now it meets the first thin air. The landing is half an hour away. From here on it flies without engines."
+      ],
+      "sources": [4, 6]
+    },
+    {
+      "id": "heat",
+      "title": "The hottest part",
+      "status": "Hottest part",
+      "zone": "edge",
+      "state": "heat",
+      "time": "About 20 minutes",
+      "beforeLanding": true,
+      "height": 70,
+      "speed": 24200,
+      "basis": "typical",
+      "hot": true,
+      "text": [
+        "The air in front of the shuttle cannot get out of the way in time. It is squeezed together and becomes very hot. Special tiles keep that heat out of the cabin.",
+        "A returning shuttle often lost radio contact around this time. Discovery did not: it kept talking to Earth through satellites above it."
+      ],
+      "sources": [2, 4, 6]
+    },
+    {
+      "id": "glide",
+      "title": "A very heavy glider",
+      "status": "Gliding",
+      "zone": "stratosphere",
+      "state": "glide",
+      "time": "5 days 1 hour 10 minutes",
+      "height": 25.3,
+      "speed": 2735,
+      "basis": "typical",
+      "text": [
+        "Discovery is still faster than sound. People on the ground can hear two short bangs as a shuttle comes over.",
+        "It has no engine power to fly around and try again. The crew has to reach the runway in one go."
+      ],
+      "sources": [2, 4, 6]
+    },
+    {
+      "id": "landing",
+      "title": "Wheels on the runway",
+      "status": "Landing",
+      "zone": "sky",
+      "state": "landing",
+      "time": "5 days 1 hour 16 minutes",
+      "height": 0,
+      "speed": 333,
+      "text": [
+        "Discovery touches down at Edwards Air Force Base in California. It is ten to seven in the morning there.",
+        "It rolls on for about a minute and 2.7 kilometres before it stops. It has flown 80 times around Earth."
+      ],
+      "sources": [1, 4]
+    }
+  ],
+  "facts": [
+    {
+      "value": "615",
+      "unit": "km",
+      "label": "How high Discovery was when it set Hubble free",
+      "sources": [3, 4]
+    },
+    {
+      "value": "27,177",
+      "unit": "km an hour",
+      "label": "Speed when the tank fell away, as planned",
+      "sources": [2, 4, 5]
+    },
+    {
+      "value": "5",
+      "unit": "days",
+      "label": "And a little over an hour, from lift-off to the runway",
+      "sources": [4]
+    },
+    {
+      "value": "5",
+      "unit": "people",
+      "label": "On board Discovery",
+      "sources": [1]
+    },
+    {
+      "value": "80",
+      "unit": "laps",
+      "label": "Around Earth in one flight",
+      "sources": [1]
+    }
+  ],
+  "notes": [
+    {
+      "title": "Times",
+      "text": "The times come from NASA's report after this flight. So does the landing speed."
+    },
+    {
+      "title": "Planned figures",
+      "text": "Figures marked \"planned\" come from the flight plan NASA published before the launch."
+    },
+    {
+      "title": "Typical figures",
+      "text": "Figures marked \"typical\" come from NASA's example of a shuttle landing. Every flight was a little different. We converted all figures to kilometres."
+    },
+    {
+      "title": "The drawings",
+      "text": "They are our own and simplified. They are not at one scale, and the angles are not measured. Names and flags are drawn because they were on the real shuttle. Apogee has no link with NASA."
+    }
+  ],
+  "noteSources": [4, 5, 6],
+  "next": [
+    {
+      "title": "135 missions",
+      "text": "Shuttles flew 135 missions, the last one in 2011."
+    },
+    {
+      "title": "Two were lost",
+      "text": "Challenger in 1986 and Columbia in 2003, each with all seven people on board."
+    },
+    {
+      "title": "Hubble",
+      "text": "Read more about the [[space-shuttle|Space Shuttle]] and about [[hubble|Hubble]], which this flight brought to space."
+    }
+  ],
+  "nextSources": [7, 8, 9],
+  "sources": [
+    {
+      "title": "STS-31",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/sts-31/"
+    },
+    {
+      "title": "The Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/"
+    },
+    {
+      "title": "Hubble deployment",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/deployment"
+    },
+    {
+      "title": "STS-31 mission report",
+      "publisher": "NASA, copy at ibiblio",
+      "url": "https://ibiblio.org/apollo/Shuttle/Reports/Mission%20Reports/STS-31%20National%20Space%20Transportation%20System%20Mission%20Report.pdf"
+    },
+    {
+      "title": "STS-31 press kit",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/06/sts-031r-press-kit.pdf"
+    },
+    {
+      "title": "Landing the orbiter at Kennedy Space Center",
+      "publisher": "NASA",
+      "url": "https://www3.nasa.gov/centers/kennedy/pdf/167415main_LandingatKSC-07.pdf"
+    },
+    {
+      "title": "Space Shuttle programme",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/space-shuttle/"
+    },
+    {
+      "title": "Challenger STS-51L accident",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/challenger-sts-51l-accident/"
+    },
+    {
+      "title": "STS-107",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/mission/sts-107/"
+    }
+  ]
+}

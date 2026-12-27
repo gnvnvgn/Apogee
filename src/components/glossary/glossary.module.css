@@ -1,0 +1,315 @@
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+  --glow: #ffc79a;
+
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.top {
+  position: relative;
+  display: grid;
+  gap: clamp(1.5rem, 4svh, 2.5rem);
+  /* On a phone the stars fill the rest of the first screen. */
+  min-height: 100svh;
+  align-content: start;
+  padding: calc(var(--header-height) + clamp(1rem, 5svh, 4rem)) var(--side) 2rem;
+}
+
+.search {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.search input[type="search"] {
+  width: 100%;
+  max-width: 34rem;
+  min-height: 3.5rem;
+  padding: 0 0.25rem;
+  border: 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.6);
+  border-radius: 0;
+  background: linear-gradient(var(--glow), var(--glow)) 0 100% / 0 2px no-repeat;
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--size-title);
+  font-weight: 600;
+  appearance: none;
+  transition: background-size var(--reveal) var(--ease);
+}
+
+.search input[type="search"]:focus {
+  background-size: 100% 2px;
+}
+
+.search input::placeholder {
+  color: #93a5b1;
+  opacity: 1;
+}
+
+.kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  max-width: 40rem;
+  border: 0;
+}
+
+.kinds label {
+  position: relative;
+}
+
+.kinds input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.kinds span {
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding-inline: 1.1rem;
+  border: 1px solid rgb(255 255 255 / 0.5);
+  border-radius: 999px;
+  background: rgb(3 8 20 / 0.5);
+  font-weight: 600;
+  transition:
+    background-color var(--quick) linear,
+    color var(--quick) linear;
+}
+
+.kinds input:hover + span {
+  background: rgb(255 255 255 / 0.16);
+}
+
+.kinds input:checked + span {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+.kinds input:focus-visible + span {
+  outline: 3px solid var(--glow);
+  outline-offset: 3px;
+}
+
+.body {
+  position: relative;
+  padding: 0 var(--side) 20svh;
+}
+
+.words {
+  list-style: none;
+}
+
+.words a {
+  display: block;
+  padding-block: 0.45rem;
+  color: #a3b5c1;
+  font-size: clamp(1.75rem, 3.2vw, 3.25rem);
+  font-stretch: 105%;
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  transition:
+    color 420ms var(--ease),
+    transform 620ms var(--ease);
+}
+
+.words a:hover {
+  background: none;
+}
+
+.words li[data-active] a {
+  color: #fff;
+}
+
+.words li {
+  position: relative;
+}
+
+.words li::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--glow);
+  opacity: 0;
+  translate: 0 -50%;
+  transition: opacity 420ms linear;
+}
+
+.nothing {
+  display: grid;
+  justify-items: start;
+  gap: 1.5rem;
+  min-height: 60svh;
+  font-size: var(--size-title);
+}
+
+.nothing button {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reader {
+  display: none;
+}
+
+/* How high is space? */
+.heights {
+  padding-top: 12svh;
+  background: #04080d;
+}
+
+.heights > div {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0 var(--side) 2rem;
+}
+
+.heights h2 {
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+.heights ol {
+  list-style: none;
+}
+
+.heights li {
+  display: grid;
+  align-content: center;
+  gap: 0.35rem 2rem;
+  min-height: clamp(7rem, 18svh, 12rem);
+  padding: 1.5rem var(--side);
+}
+
+.heights strong {
+  font-size: var(--size-title);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.heights b {
+  font-size: clamp(2.25rem, 5vw, 5rem);
+  font-stretch: 75%;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.heights li > span {
+  max-width: 34ch;
+  color: var(--soft);
+}
+
+@media (width >= 60rem) {
+  .top {
+    min-height: 0;
+    width: 52%;
+    padding-right: 0;
+    padding-bottom: 12svh;
+  }
+
+  .body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .words li[data-active] a {
+    transform: translateX(1.25rem);
+  }
+
+  .words li[data-active]::before {
+    opacity: 1;
+  }
+
+  /* It lies over the stars, so they can be clicked. */
+  .reader {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 100svh;
+    margin-top: calc(-1 * var(--under, 0px));
+    padding-bottom: 7svh;
+  }
+
+  .reader p {
+    max-width: 34ch;
+    font-size: clamp(1.125rem, 1.5vw, 1.5rem);
+    text-align: center;
+    text-shadow: 0 0 16px #03060d;
+  }
+
+  .heights li {
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+  }
+}
+
+/* The search and the preview need scripts. The list works without. */
+@media (scripting: none) {
+  .search,
+  .reader {
+    display: none;
+  }
+
+  .top {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .top > * {
+    animation: rise 900ms var(--ease) backwards;
+  }
+
+  .search {
+    animation-delay: 140ms;
+  }
+
+  .reader p {
+    animation: appear 700ms linear;
+  }
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.25rem);
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .words li,
+    .heights li > * {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 220%;
+    }
+
+    .heights li > * {
+      animation-range: entry 10% entry 80%;
+    }
+  }
+}

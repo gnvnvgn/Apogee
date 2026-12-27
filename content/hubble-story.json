@@ -1,0 +1,226 @@
+{
+  "launched": "1990-04-24T00:00:00Z",
+  "title": "Hubble sees above the air",
+  "intro": "The air blurs what we see of the stars. This [[space-telescope|space telescope]] flies above it and has looked at the universe since 1990.",
+  "introSources": [1, 2],
+  "whole": "It is 13.2 metres long, about the size of a school bus.",
+  "wholeSources": [3],
+  "newest": {
+    "label": "See the latest pictures at NASA",
+    "url": "https://science.nasa.gov/mission/hubble/multimedia/hubble-images/"
+  },
+  "parts": [
+    {
+      "part": "mirror",
+      "name": "Mirror",
+      "text": "It is 2.4 metres wide and very smooth. If it were as big as Earth, its highest bump would be no more than 15 centimetres.",
+      "sources": [4]
+    },
+    {
+      "part": "door",
+      "name": "Door",
+      "text": "It protects the mirrors. It was closed whenever astronauts came to repair Hubble.",
+      "sources": [5]
+    },
+    {
+      "part": "panels",
+      "name": "Solar panels",
+      "text": "Each wing is 7.1 metres long. Together they make about 5,000 watts, and they fill the batteries for the time in the dark.",
+      "sources": [6]
+    },
+    {
+      "part": "camera",
+      "name": "Camera",
+      "text": "Astronauts put in the newest camera, Wide Field Camera 3, in 2009. An older camera, from 2002, works alongside it.",
+      "sources": [7, 8, 9]
+    },
+    {
+      "part": "gyros",
+      "name": "Gyroscopes",
+      "text": "Wheels that spin 19,200 times a minute feel every turn. Hubble points so steadily that it could keep a laser on a human hair 1.6 kilometres away.",
+      "sources": [10]
+    },
+    {
+      "part": "antennas",
+      "name": "Antennas",
+      "text": "Two dishes talk to Earth through other [[satellite|satellites]], almost 36,000 kilometres up.",
+      "sources": [11]
+    }
+  ],
+  "orbit": {
+    "title": "Around the world in 95 minutes",
+    "text": "Hubble flies about 483 kilometres up, at 27,000 kilometres an hour. It makes 15 rounds a day. In every round it is in Earth's shadow for about 36 minutes.",
+    "minutes": 95,
+    "dark": 36,
+    "note": "Earth, its clouds and the height of Hubble are not drawn to scale. The share of time in the dark is about right.",
+    "sources": [1, 12, 6]
+  },
+  "glasses": {
+    "title": "Hubble needed glasses",
+    "text": "The first pictures were blurry. The edge of the main mirror was too flat, by one fiftieth of the thickness of a human hair.",
+    "before": "Blurry",
+    "after": "Corrected",
+    "control": "Move the line between blurry and corrected",
+    "note": "This is our own drawing of a made-up galaxy, not a photo. The page about the mirror at NASA has real pictures from before and after the repair.",
+    "sources": [13, 14]
+  },
+  "visitsTitle": "Five visits by astronauts",
+  "visits": [
+    {
+      "id": "first",
+      "date": "December 1993",
+      "title": "A pair of glasses",
+      "text": "Astronauts put in a new camera and a box with small mirrors. Together they corrected Hubble's sight.",
+      "sources": [14, 13]
+    },
+    {
+      "id": "second",
+      "date": "February 1997",
+      "title": "A new kind of light",
+      "text": "Two new instruments came on board. From then on Hubble could also see [[infrared]] light close to red.",
+      "sources": [15]
+    },
+    {
+      "id": "third",
+      "date": "December 1999",
+      "title": "Hubble wakes up",
+      "text": "Four of the six gyroscopes had failed, and Hubble had gone to sleep. It got six new ones and a faster computer.",
+      "sources": [16]
+    },
+    {
+      "id": "fourth",
+      "date": "March 2002",
+      "title": "New wings",
+      "text": "The new solar panels are a third smaller than the old ones, but make a fifth more power. There was a new camera too.",
+      "sources": [6, 9]
+    },
+    {
+      "id": "fifth",
+      "date": "May 2009",
+      "title": "The last visit",
+      "text": "Two new instruments, two repaired ones, and fresh batteries and gyroscopes. The [[space-shuttle|Space Shuttle]] never came back.",
+      "sources": [8, 6, 10]
+    }
+  ],
+  "goalsTitle": "More than thirty years of work",
+  "goals": [
+    {
+      "value": "1.7 million",
+      "label": "observations and counting",
+      "sources": [17]
+    },
+    {
+      "value": "23,000",
+      "label": "scientific papers, and more, that use what Hubble saw",
+      "sources": [17]
+    },
+    {
+      "value": "13.4 billion",
+      "label": "light-years: the distance to the farthest places it has seen",
+      "sources": [1]
+    }
+  ],
+  "goalsNote": "The figures are from NASA's pages and are rounded down. A light-year is the distance that light travels in a year.",
+  "end": {
+    "title": "Hubble is still at work",
+    "text": "NASA expects it to go on into the next decade. New pictures still come out.",
+    "link": {
+      "label": "Look at Hubble's pictures at NASA",
+      "url": "https://science.nasa.gov/mission/hubble/multimedia/hubble-images/"
+    },
+    "name": "The telescope is named after Edwin Hubble, who showed that the universe is expanding.",
+    "sources": [2, 18]
+  },
+  "sources": [
+    {
+      "title": "About Hubble",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/"
+    },
+    {
+      "title": "Hubble frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/faqs/"
+    },
+    {
+      "title": "Hubble's design",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/"
+    },
+    {
+      "title": "Hubble's optics",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/"
+    },
+    {
+      "title": "Astronaut missions to Hubble",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/"
+    },
+    {
+      "title": "Hubble's electrical power",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/electrical-power/"
+    },
+    {
+      "title": "Hubble's instruments",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/instruments/"
+    },
+    {
+      "title": "Fifth visit, 2009",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-4/"
+    },
+    {
+      "title": "Fourth visit, 2002",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-3b/"
+    },
+    {
+      "title": "Hubble's pointing control",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/pointing-control/"
+    },
+    {
+      "title": "Hubble's communications",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/design-communications/"
+    },
+    {
+      "title": "Hubble observatory",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/"
+    },
+    {
+      "title": "Hubble's mirror flaw",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/"
+    },
+    {
+      "title": "First visit, 1993",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/"
+    },
+    {
+      "title": "Second visit, 1997",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-2/"
+    },
+    {
+      "title": "Third visit, 1999",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-3a/"
+    },
+    {
+      "title": "Hubble by the numbers",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/hubble-by-the-numbers/"
+    },
+    {
+      "title": "Edwin Hubble",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/people/edwin-hubble/"
+    }
+  ]
+}

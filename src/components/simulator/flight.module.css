@@ -1,0 +1,1079 @@
+/* The flight: the plan on the left, the rocket on the right, the console below. */
+.plan,
+.left,
+.right,
+.console {
+  position: relative;
+  border: var(--edge);
+  border-radius: 1.25rem;
+  background: var(--panel);
+}
+
+.plan {
+  padding: 0.7rem 0.9rem 0.75rem;
+}
+
+.plan header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.plan h2 {
+  color: var(--soft);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.plan header p {
+  font-size: 1.375rem;
+  font-stretch: 80%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.plan ol {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 1.7rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+  line-height: 1.2;
+}
+
+/* The line that joins the steps, filled as far as you are. */
+.plan li:not(:last-child)::before {
+  position: absolute;
+  top: 50%;
+  left: 0.5625rem;
+  width: 2px;
+  height: 100%;
+  background: rgb(255 255 255 / 0.2);
+  content: "";
+}
+
+.plan li[data-state="done"]::before {
+  background: var(--glow);
+}
+
+.plan i {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.plan i:empty::after {
+  width: 0.6rem;
+  height: 0.6rem;
+  border: 2px solid rgb(255 255 255 / 0.45);
+  border-radius: 50%;
+  background: #0a1322;
+  content: "";
+}
+
+.plan i svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.plan [data-state="done"] {
+  color: var(--ink);
+}
+
+.plan [data-state="now"] {
+  margin-inline: -0.5rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.6rem;
+  background: rgb(255 199 154 / 0.16);
+  color: #fff;
+  font-weight: 650;
+}
+
+.plan [data-state="now"]::before {
+  left: 1.0625rem;
+}
+
+.plan [data-state="now"] i:empty::after {
+  border-color: var(--glow);
+  background: var(--glow);
+  box-shadow: 0 0 0 4px rgb(255 199 154 / 0.25);
+}
+
+.plan abbr,
+.achieved abbr {
+  margin-left: 0.45rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 0.35rem;
+  background: rgb(255 255 255 / 0.14);
+  color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.plan time {
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+/* What you just achieved. */
+.achieved {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  pointer-events: none;
+}
+
+.achieved p {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 0.7rem;
+  max-width: 27rem;
+  padding: 0.55rem 1.1rem 0.6rem 0.8rem;
+  border: 1px solid rgb(255 199 154 / 0.55);
+  border-radius: 0.95rem;
+  background: rgb(5 11 23 / 0.86);
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.achieved svg {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.achieved strong {
+  display: flex;
+  align-items: center;
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .achieved p {
+    animation: arrive 620ms var(--ease) backwards;
+  }
+
+  .achieved svg path {
+    stroke-dasharray: 16;
+    animation: tick 520ms 260ms var(--ease) backwards;
+  }
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    scale: 0.92;
+    translate: 0 -1rem;
+  }
+}
+
+@keyframes tick {
+  from {
+    stroke-dashoffset: 16;
+  }
+}
+
+.bar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.top {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  text-shadow: 0 1px 10px rgb(0 8 24 / 0.7);
+}
+
+.top dt {
+  font-size: 0.9375rem;
+}
+
+.top dd {
+  min-width: 4.5ch;
+  font-size: 1.6rem;
+  font-stretch: 80%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.top dd span {
+  font-size: 0.6em;
+}
+
+/* The console: instruments above, one strip with the controls below. */
+.controls {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+}
+
+.coach {
+  max-width: 34rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: var(--panel);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.coach[data-urgent] {
+  background: var(--glow);
+  color: #1d1206;
+}
+
+.console {
+  width: min(100%, 46rem);
+  overflow: hidden;
+}
+
+.dials {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 1rem;
+  padding: 0.5rem 0.75rem 0.35rem;
+}
+
+.strip {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.55rem;
+  border-top: var(--edge);
+  background: rgb(255 255 255 / 0.04);
+}
+
+.pilot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0.25rem;
+  border-radius: 0.9rem;
+  background: rgb(255 255 255 / 0.1);
+}
+
+.pilot button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding-inline: 0.7rem;
+  border: 0;
+  border-radius: 0.7rem;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pilot button:hover {
+  background: rgb(255 255 255 / 0.12);
+}
+
+.pilot [aria-pressed="true"] {
+  background: #f4f8fa;
+  color: #0b1f3d;
+}
+
+.pilot svg {
+  width: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.command {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid rgb(255 255 255 / 0.3);
+  border-radius: 0.75rem;
+  background: rgb(255 255 255 / 0.06);
+  color: #fff;
+  font: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.2;
+  text-align: left;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.command > i {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: rgb(255 199 154 / 0.22);
+  transform-origin: 0 50%;
+}
+
+.command strong {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.command > span {
+  flex: none;
+  max-width: 50%;
+  text-align: right;
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.command b {
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.35rem;
+  background: rgb(255 255 255 / 0.14);
+  font-size: 0.8125rem;
+  font-stretch: 88%;
+}
+
+.command:not([aria-disabled="true"]):hover {
+  border-color: #fff;
+}
+
+.command[data-now] {
+  border-color: var(--glow);
+  background: var(--glow);
+  color: #1d1206;
+}
+
+.command[data-now] > i {
+  display: none;
+}
+
+.command[data-now] > span {
+  color: #4a2f16;
+}
+
+.command[data-now] b {
+  background: rgb(29 18 6 / 0.14);
+}
+
+.command[aria-disabled="true"] {
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .command[data-now] {
+    animation: beckon 1.3s ease-in-out infinite;
+  }
+}
+
+@keyframes beckon {
+  50% {
+    box-shadow: 0 0 0 3px rgb(255 199 154 / 0.35);
+  }
+}
+
+.throttle > span,
+.steer label > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.throttle {
+  font-size: 0.9375rem;
+}
+
+.slowed {
+  align-self: center;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--glow);
+  color: #1d1206;
+  font-size: 0.875rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* Round gauges. */
+.dial {
+  position: relative;
+  display: none;
+  width: 7rem;
+}
+
+.dial svg {
+  display: block;
+  fill: none;
+  stroke-linecap: round;
+}
+
+.dial circle {
+  stroke: rgb(255 255 255 / 0.18);
+  stroke-width: 5;
+  transform: rotate(135deg);
+  transform-origin: 60px 60px;
+}
+
+.dial .filled {
+  stroke: var(--glow);
+}
+
+.dial path {
+  stroke: #fff;
+  stroke-linecap: butt;
+  stroke-width: 2;
+}
+
+.dial dl {
+  position: absolute;
+  inset: 0 0 auto;
+  display: grid;
+  place-content: center;
+  height: 7rem;
+  text-align: center;
+}
+
+.dial dt {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.dial dd {
+  font-size: 1.4rem;
+  font-stretch: 80%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  line-height: 1.05;
+}
+
+.dial dd span {
+  display: block;
+  font-size: 0.875rem;
+  font-stretch: 100%;
+  font-weight: 500;
+}
+
+.dial > p {
+  margin-top: -0.6rem;
+  color: var(--soft);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+/* The compass. */
+.course {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  width: min(100%, 17.5rem);
+}
+
+.course > svg {
+  width: 9rem;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.arc {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.55);
+  stroke-width: 2;
+}
+
+.tick {
+  stroke: rgb(255 255 255 / 0.55);
+  stroke-width: 1.5;
+}
+
+.course text {
+  fill: #fff;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.best {
+  fill: var(--glow);
+}
+
+.wish {
+  stroke: #fff;
+  stroke-dasharray: 3 5;
+  stroke-width: 1.5;
+}
+
+.dart {
+  fill: #f4f8fa;
+}
+
+.knob {
+  fill: #fff;
+  stroke: #0b1f3d;
+  stroke-width: 2;
+}
+
+.steer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.6rem;
+  width: 100%;
+}
+
+.steer button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: var(--edge);
+  border-radius: 50%;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.steer button:hover {
+  background: #1b3457;
+}
+
+.steer button svg,
+.sides svg {
+  width: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+/* Where the booster will come down. */
+.aim {
+  display: grid;
+  width: min(100%, 19rem);
+  text-align: center;
+}
+
+.aim > p:first-child {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.aim strong {
+  color: var(--glow);
+  font-variant-numeric: tabular-nums;
+}
+
+.aim[data-good] strong {
+  color: var(--good);
+}
+
+.aim > div > svg {
+  display: block;
+  width: 100%;
+}
+
+.sea {
+  stroke: #5fa7c9;
+  stroke-width: 2;
+}
+
+.vessel {
+  fill: #e6ecef;
+}
+
+.fall {
+  stroke: var(--glow);
+  stroke-dasharray: 3 4;
+  stroke-width: 2;
+}
+
+.point {
+  fill: var(--glow);
+}
+
+.aim[data-good] .point {
+  fill: var(--good);
+}
+
+.aim[data-good] .fall {
+  stroke: var(--good);
+}
+
+.sides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.sides button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  border: var(--edge);
+  border-radius: 0.8rem;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.sides button:hover:not(:disabled) {
+  background: #1b3457;
+}
+
+.sides button[data-needed] {
+  border-color: var(--glow);
+  color: var(--glow);
+}
+
+.sides button:active:not(:disabled) {
+  border-color: var(--glow);
+  background: var(--glow);
+  color: #1d1206;
+}
+
+.sides button:disabled {
+  color: var(--soft);
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* Side panels. */
+.left,
+.right {
+  display: grid;
+  align-content: start;
+  gap: 0.8rem;
+  padding: 0.85rem 0.9rem;
+}
+
+.map {
+  margin: 0;
+}
+
+.map > div {
+  position: relative;
+}
+
+.map svg {
+  display: block;
+  width: 100%;
+  height: 6.5rem;
+}
+
+.map svg :is(path, polyline) {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.45);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.map rect {
+  fill: rgb(143 232 196 / 0.16);
+}
+
+.map .space {
+  stroke-dasharray: 3 5;
+}
+
+.map .trail {
+  stroke: var(--glow);
+  stroke-width: 2.5;
+}
+
+.map .ahead {
+  stroke: #fff;
+  stroke-dasharray: 2 6;
+}
+
+.map span {
+  position: absolute;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--glow);
+  translate: -50% -50%;
+}
+
+.map p {
+  position: absolute;
+  right: 0;
+  font-size: 0.8125rem;
+  translate: 0 -100%;
+}
+
+.map figcaption {
+  margin-top: 0.65rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+
+.gauge {
+  font-size: 0.9375rem;
+}
+
+.gauge p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 0.75rem;
+}
+
+.gauge > i {
+  display: block;
+  height: 0.45rem;
+  margin-top: 0.45rem;
+  border-radius: 9px;
+  background: rgb(255 255 255 / 0.16);
+}
+
+.gauge b {
+  display: block;
+  height: 100%;
+  border-radius: 9px;
+  background: var(--bad);
+}
+
+.gauge[data-level="good"] b {
+  background: var(--good);
+}
+
+.gauge[data-level="high"] b {
+  background: var(--glow);
+}
+
+/* The rocket, cut open. */
+.tanks {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+
+.tanks svg {
+  width: 100%;
+  height: clamp(8rem, 21svh, 13rem);
+}
+
+.tanks path {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.6);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.tanks rect {
+  fill: rgb(255 255 255 / 0.5);
+}
+
+.tanks g[data-on] rect {
+  fill: var(--glow);
+}
+
+.tanks g[data-on] path {
+  stroke: #fff;
+}
+
+.tanks g[data-on][data-low] rect {
+  fill: var(--bad);
+}
+
+.tanks svg [data-gone] {
+  opacity: 0.2;
+}
+
+.tanks ul {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tanks li {
+  color: var(--soft);
+  font-size: 0.9375rem;
+  line-height: 1.2;
+}
+
+.tanks strong {
+  display: block;
+  font-size: 1.375rem;
+  font-stretch: 85%;
+  font-variant-numeric: tabular-nums;
+}
+
+.tanks li[data-on] {
+  color: #fff;
+}
+
+.tanks li[data-on][data-low] strong {
+  color: var(--bad);
+}
+
+@media (width < 64rem) {
+  .deck {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-height: 100svh;
+    padding-block: calc(var(--header-height) + 1rem) 1rem;
+  }
+
+  .left,
+  .right {
+    margin-top: 0.75rem;
+  }
+
+  /* Only the step you did last and the one that comes now. */
+  .plan {
+    padding: 0.5rem 0.9rem;
+  }
+
+  .plan header,
+  .plan li:not([data-near]) {
+    display: none;
+  }
+
+  .controls {
+    margin-top: auto;
+    pointer-events: none;
+  }
+
+  .controls > * {
+    pointer-events: auto;
+  }
+
+  /* Too short to use here. The buttons and the dial do the same. */
+  .steer input[type="range"] {
+    display: none;
+  }
+
+  .steer {
+    align-items: center;
+  }
+
+  .steer label > span {
+    justify-content: center;
+  }
+
+  .course {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 26rem;
+  }
+
+  .course > svg {
+    width: 7.5rem;
+  }
+
+  .bar {
+    justify-content: center;
+  }
+}
+
+@media (width < 34rem) {
+  .achieved p {
+    padding: 0.55rem 1rem 0.6rem 0.8rem;
+    font-size: 0.9375rem;
+  }
+
+  .achieved strong {
+    font-size: 1.0625rem;
+  }
+
+  .throttle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 0.75rem;
+  }
+}
+
+@media (width >= 34rem) {
+  .strip {
+    grid-template-columns: auto minmax(0, 1fr) 8rem;
+    align-items: stretch;
+    gap: 0.55rem;
+  }
+
+  .pilot {
+    padding: 0.2rem;
+    border-radius: 0.75rem;
+  }
+
+  .pilot button {
+    min-height: 2.35rem;
+    border-radius: 0.6rem;
+  }
+
+  /* As high as the buttons beside them. */
+  .strip > :is(.throttle, .gauge) {
+    display: grid;
+    align-content: center;
+    padding-inline: 0.35rem;
+    font-size: 0.875rem;
+    line-height: 1.2;
+  }
+
+  .strip input[type="range"] {
+    height: 1.35rem;
+  }
+}
+
+@media (width >= 64rem) {
+  .deck {
+    display: contents;
+  }
+
+  .top {
+    display: none;
+  }
+
+  .dial {
+    display: block;
+  }
+
+  .plan {
+    grid-row: 1 / 3;
+    grid-column: 1;
+    align-self: start;
+  }
+
+  .achieved {
+    grid-row: 2;
+    grid-column: 2;
+    align-self: start;
+    justify-items: start;
+  }
+
+  /* Beside the rocket, which stands in the middle. */
+  .achieved p {
+    max-width: 19.5rem;
+  }
+
+  .bar {
+    z-index: 2;
+    grid-row: 1;
+    grid-column: 2 / -1;
+    align-self: start;
+    gap: 0.4rem;
+    justify-self: end;
+    flex-wrap: nowrap;
+  }
+
+  .left {
+    grid-row: 2 / 4;
+    grid-column: 1;
+    align-self: end;
+  }
+
+  .right {
+    grid-row: 2 / 4;
+    grid-column: 3;
+    align-self: end;
+  }
+
+  .controls {
+    z-index: 1;
+    grid-row: 2 / 4;
+    grid-column: 2;
+    align-self: end;
+  }
+}
+
+@media (width >= 64rem) {
+  .bar button {
+    min-height: 2.25rem;
+    padding-inline: 0.8rem;
+    font-size: 0.9375rem;
+  }
+
+  .steer button {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .steer input[type="range"] {
+    height: 1.75rem;
+  }
+
+  .sides button {
+    min-height: 2.25rem;
+  }
+}
+
+@media (64rem <= width < 100rem) {
+  .pilot svg {
+    display: none;
+  }
+}
+
+/* A long plan and the map share the left side. */
+@media (width >= 64rem) and (height < 60rem) {
+  .plan [data-far] {
+    display: none;
+  }
+
+  .plan li:has(+ [data-far])::before {
+    display: none;
+  }
+}
+
+@media (64rem <= width < 84rem) {
+  .dials .dial {
+    display: none;
+  }
+
+  .strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .top {
+    display: flex;
+    grid-row: 2;
+    grid-column: 2;
+    align-self: start;
+    margin-top: 4.5rem;
+  }
+}

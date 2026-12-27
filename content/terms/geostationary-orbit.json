@@ -1,0 +1,43 @@
+{
+  "id": "geostationary-orbit",
+  "kind": "term",
+  "name": "Geostationary orbit",
+  "matches": ["orbit:Geostationary Orbit"],
+  "summary": "A satellite in geostationary orbit seems to hang still above one place on Earth.",
+  "explanation": [
+    "At 35,786 kilometres above the equator, a [[satellite]] takes exactly as long to go around Earth as Earth takes to turn. The two move together, like two runners side by side on a track. Seen from the ground, the satellite does not appear to move.",
+    "That is very handy. A TV dish on a house can point at one spot in the sky and stay there. [[weather-satellites|Weather satellites]] can watch the same region all day and see storms grow.",
+    "The height is almost three times the width of Earth. Satellites there travel at about 3 kilometres per second. They usually arrive by way of a [[geostationary-transfer-orbit|transfer orbit]]."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "35,786 km",
+      "source": 1
+    },
+    {
+      "label": "Speed",
+      "value": "about 3 km per second",
+      "source": 1
+    },
+    {
+      "label": "Time for one lap",
+      "value": "23 hours 56 minutes 4 seconds",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Geostationary satellites",
+      "publisher": "NOAA",
+      "url": "https://www.nesdis.noaa.gov/our-satellites/currently-flying/geostationary-satellites"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

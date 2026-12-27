@@ -1,0 +1,38 @@
+{
+  "id": "medium-earth-orbit",
+  "kind": "term",
+  "name": "Medium Earth orbit",
+  "matches": ["orbit:Medium Earth Orbit"],
+  "summary": "Medium Earth orbit is the wide region between low orbits and geostationary orbit.",
+  "explanation": [
+    "Medium Earth orbit, or MEO, begins above [[low-earth-orbit|low Earth orbit]] and ends below [[geostationary-orbit|geostationary orbit]]. That is a huge range, from about 2,000 to 35,786 kilometres.",
+    "Its best-known users are navigation satellites, such as [[gps|GPS]]. From about 20,200 kilometres up, one [[satellite]] can see a large part of Earth. So a group of 24 is enough to cover the whole planet.",
+    "It is a middle road. Think of lamps in a room. Hang them low and you need many. Hang them high and you need fewer, but each must shine further. GPS satellites sit in between and circle Earth twice a day."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "about 2,000 to 35,786 km",
+      "source": 1
+    },
+    {
+      "label": "Best-known user",
+      "value": "GPS, at about 20,200 km",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "GPS space segment",
+      "publisher": "GPS.gov",
+      "url": "https://www.gps.gov/space-segment"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

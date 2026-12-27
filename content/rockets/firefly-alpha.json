@@ -1,0 +1,53 @@
+{
+  "id": "firefly-alpha",
+  "kind": "rocket",
+  "name": "Firefly Alpha",
+  "launchLibraryIds": [551],
+  "summary": "Alpha is a small American rocket that can be made ready quickly.",
+  "explanation": [
+    "Alpha is made by [[firefly|Firefly Aerospace]] in the United States. It is about 31.7 metres tall and has four main engines. It can carry 1,030 kilograms to [[low-earth-orbit|low Earth orbit]], about the weight of a small car.",
+    "Its body is made of carbon composite. This material is strong but light, and every kilogram saved on the rocket can be used for the [[payload]] instead.",
+    "Speed on the ground is a selling point. A spacecraft often reaches the launch site about three months early. Firefly says it was the first company to launch a satellite to orbit with just 24 hours' notice. That matters when a satellite must be replaced in a hurry."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "31.7 m",
+      "source": 1
+    },
+    {
+      "label": "Main engines",
+      "value": "4",
+      "source": 1
+    },
+    {
+      "label": "To low Earth orbit",
+      "value": "1,030 kg",
+      "source": 1
+    },
+    {
+      "label": "To Sun-synchronous orbit",
+      "value": "630 kg",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha",
+      "publisher": "Firefly Aerospace",
+      "url": "https://fireflyspace.com/alpha/"
+    },
+    {
+      "title": "Company",
+      "publisher": "Firefly Aerospace",
+      "url": "https://fireflyspace.com/company/"
+    },
+    {
+      "title": "Basics of Space Flight: launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter14-1/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

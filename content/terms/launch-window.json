@@ -1,0 +1,32 @@
+{
+  "id": "launch-window",
+  "kind": "term",
+  "name": "Launch window",
+  "summary": "A launch window is the period in which a rocket can lift off and still reach its goal.",
+  "explanation": [
+    "Earth turns, and everything in space moves. To meet a moving target, a [[rocket]] must leave at the right time. That period is called the launch window. On a given day it may last only a few hours.",
+    "It is like jumping onto a merry-go-round while it turns. You wait until the right horse comes past. A flight to the [[iss|International Space Station]] has to match the station's path. A flight to another planet may have a window of only a few weeks.",
+    "Safety counts too. If the window closes, the launch must wait for the next one. That is one reason why dates in our launch list can change."
+  ],
+  "facts": [
+    {
+      "label": "Set by",
+      "value": "Safety and the goal of the mission",
+      "source": 1
+    },
+    {
+      "label": "To another planet",
+      "value": "usually a number of weeks",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Basics of Space Flight: launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter14-1/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

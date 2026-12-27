@@ -1,0 +1,47 @@
+{
+  "id": "propellant",
+  "kind": "term",
+  "name": "Rocket fuel (propellant)",
+  "summary": "Propellant is what a rocket burns: a fuel plus the oxygen that makes it burn.",
+  "explanation": [
+    "Fire needs oxygen. There is no air in space, so a [[rocket]] must bring its own oxygen as well as its fuel. The two together are called propellant.",
+    "There are two main types. Solid propellant is a firm block, already mixed, like the filling of a firework. Liquid propellant is kept in tanks and pumped to the engine, more like a car.",
+    "The [[space-shuttle|Space Shuttle]] used both: liquid for its main engines and solid for its two [[booster|boosters]]. [[falcon-9|Falcon 9]] burns kerosene with liquid oxygen. [[new-glenn|New Glenn]] uses liquefied natural gas for its first [[stage]] and liquid hydrogen for its second."
+  ],
+  "facts": [
+    {
+      "label": "Main types",
+      "value": "Solid and liquid",
+      "source": 1
+    },
+    {
+      "label": "Falcon 9",
+      "value": "Kerosene and liquid oxygen",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is a rocket?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket-grades-5-8/"
+    },
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "New Glenn",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/new-glenn"
+    },
+    {
+      "title": "Solid rocket engine",
+      "publisher": "NASA",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/srockth.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

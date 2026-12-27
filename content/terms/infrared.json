@@ -1,0 +1,52 @@
+{
+  "id": "infrared",
+  "kind": "term",
+  "name": "Infrared light",
+  "summary": "Infrared is light that our eyes cannot see but that we can feel as heat.",
+  "explanation": [
+    "Hold your hand near a warm oven. You feel heat without touching it. That is infrared light. A TV remote control also uses it to change the channel.",
+    "Infrared is useful in astronomy for two reasons. First, it passes through dust that blocks ordinary light, so telescopes can see into places where stars are born. Second, the universe is stretching. Light from very distant galaxies is stretched too, and reaches us as infrared.",
+    "Our air blocks part of this light, so the best place to look is space. [[webb|Webb]] and [[roman|Roman]] both see infrared light. They stay far from Earth's warmth, near [[lagrange-point|L2]]."
+  ],
+  "facts": [
+    {
+      "label": "Everyday example",
+      "value": "A TV remote control",
+      "source": 1
+    },
+    {
+      "label": "Seen by",
+      "value": "Webb and Roman",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "Infrared waves",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/ems/07_infraredwaves/"
+    },
+    {
+      "title": "Wide Field Instrument",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+    },
+    {
+      "title": "Roman arrives at L2, 11 December 2026",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+    },
+    {
+      "title": "Hubble and cosmological redshift",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/"
+    },
+    {
+      "title": "Hubble frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/faqs/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

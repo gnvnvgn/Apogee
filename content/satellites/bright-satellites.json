@@ -1,0 +1,44 @@
+{
+  "id": "bright-satellites",
+  "kind": "satellite",
+  "name": "Brightest satellites",
+  "satelliteCategory": "bright",
+  "summary": "These are about 100 of the brightest objects in orbit, the ones you have the best chance to see yourself.",
+  "explanation": [
+    "You do not need a telescope to see a [[satellite]]. Some are bright enough for your eyes alone. The [[iss|International Space Station]] looks like a very bright star that glides across the sky, or like a plane without flashing lights.",
+    "It has no lamps to thank for that. It reflects sunlight, just as the Moon does. That is why the best time is a few hours after sunset or before sunrise. The sky above you is dark then, but high up the Sun still shines on the station.",
+    "This group is a list of about 100 bright objects, kept by CelesTrak. Not all of them work. Names that end in R/B are rocket bodies: parts of old rockets that stayed in [[orbit]]."
+  ],
+  "facts": [
+    { "label": "Do you need a telescope for the ISS?", "value": "No", "source": 2 },
+    {
+      "label": "Best time to look",
+      "value": "Within a few hours of sunrise or sunset",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spot the Station",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/spot-the-station/"
+    },
+    {
+      "title": "Spot the Station: frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions/"
+    },
+    {
+      "title": "Current orbit data, with the group 100 (or so) Brightest",
+      "publisher": "CelesTrak",
+      "url": "https://celestrak.org/NORAD/elements/"
+    },
+    {
+      "title": "Satellite catalogue format",
+      "publisher": "CelesTrak",
+      "url": "https://celestrak.org/satcat/satcat-format.php"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-27"
+}

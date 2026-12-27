@@ -1,0 +1,416 @@
+/*
+ * --p is how far the reader is through a step, from 0 to 1. The script in flight.tsx sets it.
+ * Without it every drawing shows its final state, because --p then counts as 1.
+ */
+.drawing {
+  /* The main movement of a step. */
+  --act: clamp(0, (var(--p, 1) - 0.18) / 0.6, 1);
+  /* What happens after it. */
+  --then: clamp(0, (var(--p, 1) - 0.62) / 0.28, 1);
+
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: url("#hull");
+  stroke: rgb(6 12 24 / 0.38);
+  stroke-width: 0.5px;
+  stroke-linejoin: round;
+}
+
+.colours {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.drawing path,
+.drawing circle {
+  vector-effect: non-scaling-stroke;
+}
+
+.drawing .seam {
+  fill: none;
+  stroke: rgb(14 26 44 / 0.26);
+  stroke-width: 0.6px;
+}
+
+.drawing .lattice {
+  fill: none;
+  stroke: rgb(16 20 26 / 0.85);
+  stroke-width: 0.8px;
+}
+
+.letters {
+  stroke: none;
+  font-weight: 700;
+  opacity: 0.88;
+  text-anchor: middle;
+}
+
+/* Names of details, pointed out while you read. */
+.label {
+  opacity: var(--then);
+}
+
+.drawing .label path {
+  stroke: rgb(255 255 255 / 0.7);
+  stroke-width: 1px;
+}
+
+.drawing .label circle {
+  fill: #fff;
+  stroke: none;
+}
+
+.label text {
+  fill: #fff;
+  stroke: none;
+  font-weight: 600;
+}
+
+/* Fire */
+.fire {
+  --burn: clamp(0, (var(--p, 1) - var(--from)) / 0.16, 1);
+
+  opacity: var(--burn);
+  transform: scale(calc(0.5 + 0.5 * var(--burn)), var(--burn));
+}
+
+.drawing .fire path,
+.drawing .firelight,
+.drawing ellipse {
+  stroke: none;
+}
+
+/* Fire has no hard edges. The blur is in metres, like the drawing. */
+.plume {
+  filter: blur(0.7px);
+}
+
+.flame {
+  filter: blur(0.28px);
+}
+
+.core {
+  filter: blur(0.16px);
+}
+
+.firelight {
+  opacity: clamp(0, (var(--p, 1) - var(--from)) / 0.16, 1);
+  mix-blend-mode: screen;
+}
+
+/* Lines */
+.drawing .arm,
+.drawing .path {
+  fill: none;
+  stroke: #f4f8fa;
+  stroke-width: 1.5px;
+}
+
+.drawing .path {
+  stroke-dasharray: 6 6;
+}
+
+/* Parachute lines, the line of the hook, and a thin light on a dark hull. */
+.drawing .line,
+.drawing .rope,
+.drawing .hook,
+.drawing .edge {
+  fill: none;
+  stroke: rgb(232 238 243 / 0.55);
+  stroke-width: 0.7px;
+}
+
+.drawing .rope {
+  stroke: rgb(240 244 247 / 0.9);
+  stroke-width: 1.2px;
+}
+
+.drawing .hook {
+  stroke: #dfe5ea;
+  stroke-width: 2.4px;
+  stroke-linecap: round;
+}
+
+.drawing .edge {
+  stroke: rgb(220 232 242 / 0.28);
+}
+
+.drawing .rotor {
+  fill: rgb(214 226 236 / 0.24);
+}
+
+.drawing .ripples ellipse {
+  fill: none;
+  stroke: rgb(235 245 250 / 0.5);
+  stroke-width: 0.25px;
+}
+
+/* Air that is squeezed: a thin cloud on the way up, glowing gas on the way down. */
+.drawing .heat path,
+.drawing .air path {
+  stroke: none;
+}
+
+.drawing .air path {
+  fill: url("#vapour");
+  filter: blur(0.8px);
+}
+
+.drawing .heat path {
+  fill: url("#plasma");
+  filter: blur(0.9px);
+}
+
+/* Movement. Each rule ends in the final position when --act is 1. */
+.rise {
+  transform: translateY(calc(6px - 14px * clamp(0, (var(--p, 1) - 0.35) / 0.65, 1)));
+}
+
+.lean {
+  transform: rotate(calc(8deg * var(--act)));
+}
+
+.leanMore {
+  transform: rotate(calc(8deg + 7deg * var(--act)));
+}
+
+.lean,
+.leanMore {
+  transform-origin: 0 -55px;
+}
+
+.shuttleLean {
+  transform: rotate(calc(12deg * var(--act)));
+  transform-origin: 0 -28px;
+}
+
+.leftOff {
+  transform: translate(calc(-13px * var(--act)), calc(14px * var(--act)))
+    rotate(calc(-14deg * var(--act)));
+}
+
+.rightOff {
+  transform: translate(calc(13px * var(--act)), calc(14px * var(--act)))
+    rotate(calc(14deg * var(--act)));
+}
+
+.tankOff {
+  transform: translate(calc(13px * var(--act)), calc(28px * var(--act)))
+    rotate(calc(28deg * var(--act)));
+}
+
+.firstOff {
+  transform: translate(calc(-5px * var(--act)), calc(26px * var(--act)))
+    rotate(calc(-7deg * var(--act)));
+}
+
+.secondOff {
+  transform: translate(calc(-3px * var(--act)), calc(30px * var(--act)))
+    rotate(calc(-8deg * var(--act)));
+}
+
+/* The tower goes after the first stage. */
+.towerOff {
+  transform: translate(calc(11px * var(--then)), calc(2px * var(--then)))
+    rotate(calc(24deg * var(--then)));
+}
+
+.leftOff,
+.rightOff,
+.tankOff,
+.firstOff,
+.secondOff,
+.towerOff {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.pitch {
+  transform: rotate(calc(-30deg + 46deg * var(--act)));
+  transform-origin: 18px -4px;
+}
+
+.turn {
+  transform: rotate(calc(-75deg * clamp(0, (var(--p, 1) - 0.12) / 0.4, 1)));
+  transform-origin: 0 -22px;
+}
+
+/* At the top small jets turn the stage round, so its engines go first. */
+.flip {
+  transform: rotate(calc(-150deg + 130deg * var(--act)));
+  transform-origin: 0 -24px;
+}
+
+.unfold {
+  transform: scale(calc(0.12 + 0.88 * var(--act)), calc(0.5 + 0.5 * var(--act)));
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+.approach {
+  transform: translate(calc(-34px * (1 - var(--act))), calc(-12px * (1 - var(--act))));
+}
+
+/* Only there once the stage is in the water. */
+.water {
+  opacity: clamp(0, (var(--act) - 0.85) * 8, 1);
+}
+
+.ripples {
+  opacity: var(--then);
+  transform: scale(calc(0.5 + 0.5 * var(--then)));
+}
+
+.release {
+  transform: translateY(calc(13px * (1 - var(--act))));
+}
+
+.dock {
+  --ahead: clamp(0, var(--act) * 3.4, 1);
+  --round: clamp(0, (var(--act) - 0.25) * 2.2, 1);
+  --back: clamp(0, (var(--act) - 0.7) * 3.4, 1);
+
+  transform: translateY(calc(-9px * (var(--ahead) - var(--back))))
+    rotate(calc(180deg * var(--round)));
+  transform-origin: 0 -97.1px;
+}
+
+.settle {
+  transform: translate(calc(-16px * (1 - var(--act))), calc(-14px * (1 - var(--act))))
+    rotate(calc(-6deg * (1 - var(--act))));
+}
+
+.touchdown {
+  /* On small screens the text stands right above the drawing. */
+  --drop: -9px;
+
+  transform: translateY(calc(var(--drop) * (1 - var(--act))));
+}
+
+@media (width >= 48rem) {
+  .touchdown {
+    --drop: -38px;
+  }
+}
+
+.lander {
+  transform: translateY(calc(-5px * (1 - var(--act))));
+}
+
+/* The engine is turned down on the way to the ground, and off once the stage stands. */
+.throttle {
+  --off: clamp(0, (var(--p, 1) - 0.77) / 0.09, 1);
+
+  opacity: calc(1 - var(--off));
+  transform: scaleY(calc((1 - 0.6 * var(--act)) * (1 - var(--off))));
+}
+
+/* A leg folds out from against the hull. --fold is its folded angle. */
+.leg {
+  --out: clamp(0, (var(--p, 1) - 0.34) / 0.34, 1);
+
+  transform: rotate(calc(var(--fold) * (1 - var(--out))));
+}
+
+.strut {
+  opacity: clamp(0, (var(--p, 1) - 0.6) * 12, 1);
+}
+
+/* The fins tilt a little, as they do to steer. */
+.fins {
+  transform: scaleX(calc(0.2 + 0.8 * clamp(0, (var(--p, 1) - 0.1) / 0.25, 1)));
+}
+
+.heat,
+.air {
+  opacity: var(--act);
+}
+
+/* Movement that goes on by itself. It stops with the pause button. */
+[data-motion] .flame,
+[data-motion] .plume {
+  animation: flicker 170ms ease-in-out infinite alternate;
+}
+
+[data-motion] .core {
+  animation: flicker 110ms ease-in-out infinite alternate-reverse;
+}
+
+[data-motion] .shake {
+  animation: shake 130ms linear infinite;
+}
+
+[data-motion] .drift {
+  animation: drift 7s ease-in-out infinite alternate;
+}
+
+[data-motion] .heat path,
+[data-motion] .air path {
+  animation: shimmer 420ms ease-in-out infinite alternate;
+}
+
+[data-motion] .path {
+  animation: stream 2400ms linear infinite reverse;
+}
+
+[data-paused] .drawing * {
+  animation-play-state: paused;
+}
+
+@keyframes flicker {
+  from {
+    transform: scale(0.97, 0.95);
+  }
+
+  to {
+    transform: scale(1.03, 1.05);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(0.22px, -0.12px);
+  }
+
+  50% {
+    transform: translate(-0.18px, 0.1px);
+  }
+
+  75% {
+    transform: translate(0.12px, 0.16px);
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translateY(1.2px) rotate(-1.2deg);
+  }
+
+  to {
+    transform: translateY(-1.2px) rotate(1.2deg);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    opacity: 0.72;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes stream {
+  to {
+    stroke-dashoffset: -148;
+  }
+}

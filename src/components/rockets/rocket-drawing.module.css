@@ -1,0 +1,11 @@
+.drawing {
+  display: block;
+  flex: none;
+  overflow: visible;
+}
+
+.light {
+  position: absolute;
+  width: 0;
+  height: 0;
+}

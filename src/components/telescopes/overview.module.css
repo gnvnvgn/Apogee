@@ -1,0 +1,305 @@
+.main {
+  --side: clamp(1.25rem, 4vw, 4rem);
+
+  /* The pause button stands above the links in the last panel. */
+  --pause-bottom: 6.5rem;
+
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+}
+
+.opening {
+  display: grid;
+  align-items: end;
+  gap: 1rem 3rem;
+  padding: calc(var(--header-height) + clamp(1.25rem, 4svh, 3rem)) var(--side)
+    clamp(1.25rem, 3svh, 2.25rem);
+}
+
+.opening h1,
+.block h2 {
+  font-size: var(--size-display);
+  font-stretch: 112%;
+  line-height: 1;
+}
+
+.opening p {
+  max-width: 40ch;
+  color: var(--soft);
+  font-size: clamp(1.125rem, 1.4vw, 1.375rem);
+}
+
+/* 1. Three telescopes side by side */
+.row {
+  position: relative;
+}
+
+.panels {
+  display: grid;
+  border-block: 1px solid rgb(255 255 255 / 0.22);
+  list-style: none;
+}
+
+.panels li {
+  position: relative;
+  display: flex;
+  overflow: clip;
+  min-height: 34rem;
+  transition: flex-grow 900ms var(--ease);
+}
+
+.panels li + li {
+  border-top: 1px solid rgb(255 255 255 / 0.22);
+}
+
+/* Light falls in from the upper left, where the lamp of the scene is too. */
+.panels li::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    150deg,
+    rgb(68 104 146 / 0.42),
+    rgb(20 38 62 / 0.2) 45%,
+    transparent 75%
+  );
+  opacity: 0;
+  transition: opacity 900ms linear;
+}
+
+.panels li[data-active]::before {
+  opacity: 1;
+}
+
+.drawing {
+  position: absolute;
+  inset: 9% 12% 42%;
+  opacity: 0.75;
+}
+
+.panels[data-three] .drawing {
+  visibility: hidden;
+}
+
+/* While the models load nothing shows. If that takes too long, the drawings do. */
+@media (scripting: enabled) {
+  .panels:not([data-three], [data-flat]) .drawing {
+    animation: wait 6s;
+  }
+}
+
+@keyframes wait {
+  from,
+  to {
+    opacity: 0;
+  }
+}
+
+.canvas {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 900ms linear;
+}
+
+.panels[data-three] + .canvas {
+  opacity: 1;
+}
+
+.words {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-self: end;
+  justify-items: start;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 1.75rem var(--side);
+}
+
+.words h2 {
+  font-size: clamp(2rem, 3.2vw, 3.5rem);
+  font-stretch: 108%;
+  line-height: 1;
+}
+
+.words p {
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+.links > a:first-child {
+  white-space: nowrap;
+}
+
+.panels li[data-active] .links > a:first-child {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+  margin-top: 0.4rem;
+}
+
+.pictures {
+  padding-block: 0.7rem;
+  white-space: nowrap;
+}
+
+/* 2. The mirrors and the table */
+.block {
+  display: grid;
+  gap: clamp(2rem, 6svh, 4rem);
+  padding: clamp(5rem, 14svh, 9rem) var(--side);
+}
+
+.heading {
+  display: grid;
+  gap: 1rem;
+}
+
+.heading p,
+.note {
+  max-width: 52ch;
+  color: var(--soft);
+  font-size: 1.125rem;
+}
+
+.mirrors {
+  display: flex;
+  align-items: end;
+  gap: clamp(1rem, 4vw, 5rem);
+  list-style: none;
+}
+
+/* One metre is as wide for all of them: 6.5 + 2.4 + 2.4 metres and a person. */
+.mirrors li {
+  --metre: min(5.4vw, 5.6rem, 7.4svh);
+
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.mirrors svg {
+  display: block;
+  width: calc(var(--wide) * var(--metre));
+  height: calc(var(--high) * var(--metre));
+  overflow: visible;
+}
+
+.mirrors strong {
+  display: block;
+  font-size: clamp(1.5rem, 3.6vw, 4rem);
+  font-stretch: 75%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.mirrors span {
+  white-space: nowrap;
+  color: var(--soft);
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.scroll table {
+  width: 100%;
+  min-width: 46rem;
+  border-collapse: collapse;
+}
+
+.scroll th,
+.scroll td {
+  padding: 1rem 2rem 1rem 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.2);
+  text-align: start;
+  vertical-align: top;
+}
+
+.scroll thead th {
+  font-size: var(--size-title);
+}
+
+.scroll tbody th {
+  width: 9rem;
+  color: var(--soft);
+  font-weight: 500;
+}
+
+.scroll td a {
+  display: block;
+  width: fit-content;
+}
+
+@media (width >= 60rem) {
+  .first {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 100svh;
+  }
+
+  .opening {
+    grid-template-columns: auto minmax(20rem, 34rem);
+    justify-content: space-between;
+  }
+
+  .opening h1 {
+    white-space: nowrap;
+  }
+
+  .row {
+    min-height: 34rem;
+  }
+
+  .panels {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    border-bottom: 0;
+  }
+
+  .panels li {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .panels li + li {
+    border-top: 0;
+    border-left: 1px solid rgb(255 255 255 / 0.22);
+  }
+
+  .panels li[data-active] {
+    flex-grow: 1.42;
+  }
+
+  .words {
+    padding: 2rem clamp(1.25rem, 2.6vw, 3rem);
+  }
+}
+
+@media (width < 60rem) {
+  .panels li {
+    min-height: 78svh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panels li {
+    transition: none;
+  }
+}

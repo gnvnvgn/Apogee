@@ -1,0 +1,42 @@
+{
+  "id": "wide-field-instrument",
+  "kind": "instrument",
+  "name": "Wide Field Instrument",
+  "summary": "The Wide Field Instrument is Roman's main camera, which photographs very large areas of sky.",
+  "explanation": [
+    "This is the main camera of the [[roman|Roman Space Telescope]]. It takes pictures of about 300 megapixels. Each one covers a patch of sky bigger than the full Moon looks to us.",
+    "Hubble's [[infrared]] pictures are about 200 times smaller. Imagine photographing a whole wall in one shot, when before you had to photograph it brick by brick. In its first five years, Roman should cover more than 50 times as much sky as [[hubble|Hubble]] did in its first 30.",
+    "The camera sees infrared light, which passes through dust that blocks ordinary light. It has 18 detectors that turn starlight into electrical signals. Scientists will use it to study [[dark-energy|dark energy]] and to find [[exoplanet|planets]]."
+  ],
+  "facts": [
+    {
+      "label": "Picture size",
+      "value": "about 300 megapixels",
+      "source": 1
+    },
+    {
+      "label": "Detectors",
+      "value": "18",
+      "source": 1
+    },
+    {
+      "label": "Light",
+      "value": "Infrared",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wide Field Instrument",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+    },
+    {
+      "title": "First images from Roman",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

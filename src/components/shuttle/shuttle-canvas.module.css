@@ -1,0 +1,63 @@
+.canvas {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+main[data-three="flight"][data-flying] > .canvas {
+  opacity: 1;
+  transition: opacity 500ms linear;
+}
+
+main:has(> .canvas) :is([data-drawing], [data-opening] figure) {
+  position: relative;
+}
+
+main > .canvas ~ * :global(canvas.still) {
+  position: absolute;
+  z-index: 1;
+  inset: -14% 0;
+  width: 100%;
+  height: 128%;
+  pointer-events: none;
+}
+
+/*
+ * The model takes the place of the drawings. They stay there, unseen, for clicks on a part
+ * and for the place of the ground. While the model loads nothing shows, so nobody first sees
+ * the old picture. After six seconds, or without 3D, the drawings do show.
+ */
+@media (scripting: enabled) {
+  main:not([data-three="none"])
+    > .canvas
+    ~ *
+    :is([data-drawing], figure)
+    > [data-state]
+    > :not([data-scenery]) {
+    opacity: 0;
+  }
+
+  /* The flight sets how clear some loose parts of a drawing are. The model wins. */
+  main:is([data-three="flight"], [data-three="stills"])
+    > .canvas
+    ~ *
+    [data-drawing]
+    > [data-state]
+    > :not([data-scenery]) {
+    opacity: 0 !important;
+  }
+
+  main:not([data-three]) > .canvas ~ * :is([data-drawing], figure) > [data-state] > * {
+    animation: reveal 1ms 6s forwards;
+  }
+}
+
+@keyframes reveal {
+  to {
+    opacity: 1;
+  }
+}

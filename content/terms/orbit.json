@@ -1,0 +1,38 @@
+{
+  "id": "orbit",
+  "kind": "term",
+  "name": "Orbit",
+  "matches": ["orbit:Elliptical Orbit"],
+  "summary": "An orbit is the repeating path of one object around another in space.",
+  "explanation": [
+    "Imagine throwing a ball. It curves down and hits the ground. Throw it harder and it lands further away. If you could throw it fast enough, the ground would curve away as quickly as the ball fell. The ball would keep falling and never land. That is an orbit.",
+    "So a [[satellite]] does not float because gravity is gone. Gravity is what keeps it on its path. It stays up because it also moves sideways at great speed.",
+    "Close to Earth, that speed is about 7.8 kilometres per second. One lap then takes around 90 minutes. Higher orbits are slower and longer. All orbits are slightly stretched circles, called ellipses."
+  ],
+  "facts": [
+    {
+      "label": "Speed close to Earth",
+      "value": "about 7.8 km per second",
+      "source": 2
+    },
+    {
+      "label": "Shape",
+      "value": "An ellipse",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is an orbit?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-5-8/"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

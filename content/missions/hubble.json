@@ -1,0 +1,52 @@
+{
+  "id": "hubble",
+  "kind": "mission",
+  "name": "Hubble Space Telescope",
+  "summary": "Hubble is a space telescope that has photographed the universe since 1990.",
+  "explanation": [
+    "Hubble was launched by the [[space-shuttle|Space Shuttle]] Discovery in 1990. It circles Earth a few hundred kilometres up, above most of the air.",
+    "Why put a telescope there? Air blurs light and blocks part of it. Looking up from the ground is a bit like looking up from the bottom of a swimming pool. From space, the view is steady and sharp.",
+    "Astronauts visited Hubble five times to repair it and fit better instruments. It has now made more than 1.7 million observations. It can see visible light, some ultraviolet and some [[infrared]]. It is named after the astronomer Edwin Hubble."
+  ],
+  "facts": [
+    {
+      "label": "Launched",
+      "value": "1990",
+      "source": 1
+    },
+    {
+      "label": "Repair visits",
+      "value": "5",
+      "source": 1
+    },
+    {
+      "label": "Observations",
+      "value": "more than 1.7 million",
+      "source": 1
+    },
+    {
+      "label": "Mirror",
+      "value": "2.4 m wide",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hubble overview",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/"
+    },
+    {
+      "title": "Hubble frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/faqs/"
+    },
+    {
+      "title": "Roman frequently asked questions",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

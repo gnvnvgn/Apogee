@@ -1,0 +1,10 @@
+.term {
+  text-decoration: underline dotted;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+  transition: background-color var(--quick);
+}
+
+.term:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}

@@ -1,0 +1,48 @@
+{
+  "id": "eris",
+  "kind": "rocket",
+  "name": "Eris",
+  "launchLibraryIds": [460],
+  "summary": "Eris is a small rocket designed and launched in Australia.",
+  "explanation": [
+    "Eris is made by [[gilmour-space|Gilmour Space]], a company from the Gold Coast in Australia. It is meant to carry small satellites to [[low-earth-orbit|low Earth orbit]].",
+    "Its main engines are hybrids. Most rockets use either liquid or solid [[propellant|fuel]]. A hybrid uses one of each: a solid fuel, and a separate liquid or gas that lets it burn. Close the tap and the fire goes out, a bit like a gas cooker. A purely solid rocket has no such tap.",
+    "Eris launches from Bowen Orbital Spaceport in Queensland. In July 2025 it made its first test flight there. Gilmour Space describes it as Australia's first attempt to reach [[orbit]] with its own rocket."
+  ],
+  "facts": [
+    {
+      "label": "Main engines",
+      "value": "Hybrid",
+      "source": 1
+    },
+    {
+      "label": "Launch site",
+      "value": "Bowen Orbital Spaceport, Australia",
+      "source": 1
+    },
+    {
+      "label": "First test flight",
+      "value": "July 2025",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eris launch vehicle",
+      "publisher": "Gilmour Space",
+      "url": "https://www.gspace.com/launch"
+    },
+    {
+      "title": "About Gilmour Space",
+      "publisher": "Gilmour Space",
+      "url": "https://www.gspace.com/about"
+    },
+    {
+      "title": "In-space propulsion, on hybrid rockets",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

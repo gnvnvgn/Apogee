@@ -1,0 +1,48 @@
+{
+  "id": "space-station",
+  "kind": "satellite",
+  "name": "Space stations",
+  "satelliteCategory": "stations",
+  "summary": "A space station is a home and laboratory in orbit where people live for months.",
+  "explanation": [
+    "A space station is a very large [[satellite]] with people inside. Crews can stay for months. One left in July 2026 after eight months. They do experiments and keep everything working. The best known is the [[iss|International Space Station]]. China has its own station too.",
+    "Our “Space stations” map also shows the spacecraft that visit. Some bring crews. Others bring food, tools and fuel, like delivery vans at a remote house. When they are docked, they move together with the station, so their dots sit on top of each other.",
+    "Stations circle in [[low-earth-orbit|low Earth orbit]], close enough for crews and supplies to reach them. They go around Earth in about 90 minutes."
+  ],
+  "facts": [
+    {
+      "label": "Orbit",
+      "value": "Low Earth orbit",
+      "source": 1
+    },
+    {
+      "label": "Time for one lap",
+      "value": "about 90 minutes",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Space station facts and figures",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "title": "Space station visiting vehicles",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/international-space-station/space-station-visiting-vehicles/"
+    },
+    {
+      "title": "China Manned Space",
+      "publisher": "China Manned Space Engineering Office",
+      "url": "http://en.cmse.gov.cn/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

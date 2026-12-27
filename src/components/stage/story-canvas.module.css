@@ -1,0 +1,99 @@
+/* These stories bring their own ground and sea, so the drawn ones never show. */
+@media (scripting: enabled) {
+  main:not([data-three="none"]):has(> .own)
+    > *
+    :is([data-drawing], figure)
+    > [data-state]
+    > [data-scenery] {
+    opacity: 0 !important;
+  }
+}
+
+/* A picture in the page fades out where its sea or ground would stop. */
+main:has(> .own) :global(canvas.still) {
+  mask-image: linear-gradient(transparent, #000 10%, #000 86%, transparent);
+}
+
+.tags {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+main:not([data-three="flight"][data-flying]) > .tags {
+  visibility: hidden;
+}
+
+.tags > span {
+  position: absolute;
+  top: -0.7em;
+  left: 0;
+  color: #fff;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-shadow: 0 0 0.6rem rgb(4 12 32 / 0.9);
+  white-space: nowrap;
+}
+
+.tags > span[data-left] {
+  translate: -100% 0;
+}
+
+/* The line to the thing that the word is about. */
+.tags i {
+  position: absolute;
+  top: 0.7em;
+  left: -0.4rem;
+  width: var(--long);
+  height: 1px;
+  background: linear-gradient(90deg, rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.25));
+  rotate: var(--turn);
+  transform-origin: 0 50%;
+}
+
+.tags [data-left] i {
+  left: calc(100% + 0.4rem);
+}
+
+/* Ground or sea behind the words and the ruler: both sides get darker. */
+main:has(> .own)[data-three="flight"]
+  > section:is(:nth-last-child(1 of [data-zone]:is(section)), :has([data-state="moon"])) {
+  &::after {
+    height: 22svh;
+  }
+
+  & > :first-child::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgb(4 10 22 / 0.78) 26%, transparent 58%),
+      linear-gradient(270deg, rgb(4 10 22 / 0.62) 9%, transparent 24%);
+    opacity: calc(
+      clamp(0, (var(--arrive, 1) - 0.86) * 8, 1) - clamp(0, var(--depart, 0) * 5, 1)
+    );
+    pointer-events: none;
+  }
+}
+
+/* What was said stands in the dark sky, clear of everything else. */
+.tags > span[data-quote] {
+  top: calc(var(--header-height) + 3svh);
+  right: 15rem;
+  left: auto;
+  width: min(27rem, 32vw);
+  font-family: var(--font-reading);
+  font-size: clamp(1.3rem, 1.9vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.22;
+  white-space: normal;
+}
+
+.tags [data-quote] b {
+  font-weight: inherit;
+  opacity: clamp(0, var(--seen) * 15 - var(--i), 1);
+}

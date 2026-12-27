@@ -1,0 +1,713 @@
+/* The workshop: tabs with cards below the rocket, figures beside it. */
+.dock,
+.side,
+.challenges {
+  position: relative;
+  border: var(--edge);
+  border-radius: 1.5rem;
+  background: var(--panel);
+}
+
+.dock {
+  min-width: 0;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.4rem;
+  border-bottom: var(--edge);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tabs button {
+  display: grid;
+  flex: 1 0 auto;
+  min-height: 3rem;
+  padding: 0.35rem 1.1rem;
+  border: 0;
+  border-radius: 1.1rem;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.25;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tabs span {
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.tabs button:hover {
+  background: rgb(255 255 255 / 0.1);
+}
+
+.tabs [aria-selected="true"] {
+  background: #f4f8fa;
+  color: #0b1f3d;
+}
+
+.tabs [aria-selected="true"] span {
+  color: #3c4c63;
+}
+
+.tabs button:focus-visible {
+  outline-offset: -3px;
+}
+
+.panel {
+  display: flex;
+  gap: 1.5rem;
+  min-height: 11.25rem;
+  padding: 0.85rem 1.1rem 1.1rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .panel {
+    animation: settle 380ms var(--ease) backwards;
+  }
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    translate: 0 0.6rem;
+  }
+}
+
+/* A question with a card for every answer. */
+.choice {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.choice legend {
+  padding: 0 0 0.45rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+
+.choice > div {
+  display: grid;
+  flex: 1;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 0.5rem;
+}
+
+.choice label {
+  position: relative;
+  cursor: pointer;
+}
+
+.choice input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choice label > span {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  height: 100%;
+  min-height: 6.5rem;
+  padding: 0.6rem 0.5rem;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 0.05);
+  line-height: 1.25;
+  text-align: center;
+  transition:
+    background-color var(--quick) linear,
+    border-color var(--quick) linear;
+}
+
+.choice strong {
+  margin-top: 0.4rem;
+  font-weight: 650;
+}
+
+.choice small {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.choice label:hover > span {
+  border-color: rgb(255 255 255 / 0.45);
+  background: rgb(255 255 255 / 0.1);
+}
+
+.choice input:checked + span {
+  border-color: var(--glow);
+  background: rgb(255 199 154 / 0.16);
+  box-shadow: inset 0 0 0 1px var(--glow);
+}
+
+.choice input:focus-visible + span {
+  outline: 3px solid var(--glow);
+  outline-offset: 2px;
+}
+
+.choice[data-large] label > span {
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  justify-items: start;
+  column-gap: 0.75rem;
+  text-align: left;
+}
+
+.choice[data-large] :is(img, svg) {
+  grid-row: 1 / -1;
+  align-self: center;
+}
+
+.choice img {
+  width: clamp(5.5rem, 8vw, 9rem);
+  height: auto;
+}
+
+.choice[data-large] strong {
+  grid-row: 2;
+  margin: 0;
+  font-size: 1.0625rem;
+}
+
+.choice[data-large] small {
+  grid-row: 3;
+}
+
+.dot {
+  width: 1.15rem;
+  height: 2.1rem;
+  border-radius: 50% 50% 50% 50% / 32% 32% 68% 68%;
+}
+
+.paint {
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 2px solid rgb(160 172 184 / 0.9);
+  border-radius: 50%;
+}
+
+/* Real rockets on their side, at one scale. */
+.copies {
+  --metre: calc(13.5rem / 111);
+
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.copies li {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 0.05);
+  transition: border-color var(--quick) linear;
+}
+
+.copies li:hover {
+  border-color: rgb(255 255 255 / 0.45);
+}
+
+.copies li[data-on] {
+  border-color: var(--glow);
+  background: rgb(255 199 154 / 0.16);
+  box-shadow: inset 0 0 0 1px var(--glow);
+}
+
+.copies button {
+  display: grid;
+  align-content: start;
+  padding: 0.7rem 0.9rem 0;
+  border: 0;
+  border-radius: 1rem;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+
+.copies strong {
+  font-size: 1.125rem;
+}
+
+.copies small {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+/* This rocket can take you to the Moon. */
+.moon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  justify-self: start;
+  margin-top: 0.4rem;
+  padding: 0.15rem 0.65rem 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: var(--glow);
+  color: #1d1206;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.moon svg {
+  width: 1rem;
+  fill: currentColor;
+}
+
+.figure {
+  position: relative;
+  height: 1.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.figure svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  overflow: visible;
+  transform: translate(calc(var(--metre) * var(--tall)), 0.875rem) rotate(90deg)
+    translateX(-50%);
+  transform-origin: 0 0;
+}
+
+.figure path:first-child {
+  stroke: rgb(255 255 255 / 0.7);
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+}
+
+.copies a {
+  display: flex;
+  align-items: center;
+  min-height: 2.1rem;
+  padding: 0 0.9rem 0.25rem;
+  color: var(--soft);
+  font-size: 0.875rem;
+  text-underline-offset: 0.2em;
+}
+
+.copies a:hover {
+  color: #fff;
+}
+
+.examples {
+  flex: 0 0 14.5rem;
+}
+
+.examples h3 {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.examples > div {
+  display: flex;
+  margin-block: 0.5rem 0.6rem;
+  border: var(--edge);
+  border-radius: 999px;
+}
+
+.examples button {
+  flex: 1 1 auto;
+  min-height: 2.5rem;
+  padding-inline: 0.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.examples button:hover {
+  background: rgb(255 255 255 / 0.12);
+}
+
+.examples [aria-pressed="true"] {
+  background: #f4f8fa;
+  color: #0b1f3d;
+}
+
+.examples p {
+  color: var(--soft);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+/* The figures of this rocket. */
+.side {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.meter p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 0.75rem;
+}
+
+.meter > div {
+  position: relative;
+  height: 0.45rem;
+  margin-top: 0.45rem;
+  border-radius: 9px;
+  background: rgb(255 255 255 / 0.16);
+}
+
+.meter i {
+  display: block;
+  height: 100%;
+  border-radius: 9px;
+  background: var(--bad);
+  transition: width var(--move) var(--ease);
+}
+
+.meter[data-good] i {
+  background: var(--good);
+}
+
+.meter b {
+  position: absolute;
+  top: -0.3rem;
+  width: 2px;
+  height: 1.05rem;
+  background: #fff;
+}
+
+.verdict {
+  padding-left: 1rem;
+  border-left: 3px solid var(--bad);
+}
+
+.verdict[data-good] {
+  border-color: var(--good);
+}
+
+.verdict h2 {
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.verdict p {
+  margin-top: 0.3rem;
+  color: var(--soft);
+  line-height: 1.4;
+}
+
+/* Challenges fold out over the picture. */
+.challenges h2 > button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  width: 100%;
+  padding: 0.8rem 1.25rem 0.9rem;
+  border: 0;
+  border-radius: 1.5rem;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.0625rem;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.challenges h2 > button:hover {
+  background: rgb(255 255 255 / 0.08);
+}
+
+.challenges small {
+  margin-left: 0.6rem;
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.challenges h2 svg {
+  grid-row: 1;
+  grid-column: 2;
+  width: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  transition: rotate var(--move) var(--ease);
+}
+
+.challenges [aria-expanded="true"] svg {
+  rotate: 180deg;
+}
+
+.steps {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 0.3rem;
+}
+
+.steps i {
+  flex: 1;
+  height: 0.3rem;
+  border-radius: 9px;
+  background: rgb(255 255 255 / 0.18);
+}
+
+.steps [data-done] {
+  background: var(--glow);
+}
+
+.goal {
+  display: none;
+}
+
+.challenges > div {
+  padding: 0.25rem 1.25rem 1.1rem;
+}
+
+.challenges > div[hidden] {
+  display: none;
+}
+
+.challenges ol {
+  display: grid;
+  gap: 0.85rem;
+  max-height: 20rem;
+  margin: 0;
+  padding: 0 0.4rem 0 0;
+  overflow-y: auto;
+  scrollbar-color: rgb(255 255 255 / 0.35) transparent;
+  scrollbar-width: thin;
+  list-style: none;
+}
+
+.challenges li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.7rem;
+}
+
+.challenges h3 {
+  font-size: 1.0625rem;
+  font-weight: 650;
+}
+
+.challenges p {
+  color: var(--soft);
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.records {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1rem;
+  margin-block: 0.9rem 0.6rem;
+  padding-top: 0.8rem;
+  border-top: var(--edge);
+}
+
+.records dt {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.records dd {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.link {
+  min-height: 1.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+/* Names that hang beside the rocket, each on a thin line. */
+.labels {
+  display: none;
+}
+
+@media (width < 64rem) {
+  .dock {
+    order: -2;
+  }
+
+  .side {
+    order: -1;
+  }
+
+  .panel {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .copies {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr));
+  }
+
+  .examples {
+    flex: none;
+  }
+
+  .choice > div {
+    grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+    grid-auto-flow: row;
+  }
+
+  .choice[data-large] > div {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  }
+
+  .choice label > span {
+    min-height: 5.5rem;
+  }
+}
+
+@media (width >= 64rem) {
+  .challenges {
+    z-index: 3;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+  }
+
+  /* Open, it lies over the figures instead of pushing them away. */
+  .challenges > div {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: -1px;
+    left: -1px;
+    padding-top: 1.1rem;
+    border: var(--edge);
+    border-radius: 1.5rem;
+    background: #0a1322;
+  }
+
+  .side {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: end;
+  }
+
+  .dock {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+
+  .labels {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .labels > div {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .labels button {
+    position: absolute;
+    top: 0;
+    left: 0;
+    min-height: 2.25rem;
+    margin-left: 3.5rem;
+    padding: 0 0.9rem;
+    border: 1px solid rgb(255 255 255 / 0.4);
+    border-radius: 999px;
+    background: rgb(5 11 23 / 0.7);
+    color: #fff;
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    pointer-events: auto;
+    translate: 0 -50%;
+    transition: background-color var(--quick) linear;
+  }
+
+  .labels button::before {
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    width: 3.5rem;
+    height: 1px;
+    background: linear-gradient(90deg, #fff, rgb(255 255 255 / 0.4));
+    content: "";
+  }
+
+  .labels button:hover {
+    background: #1b3457;
+  }
+
+  .labels [aria-pressed="true"] {
+    border-color: var(--glow);
+    background: var(--glow);
+    color: #1d1206;
+  }
+}
+
+@media (64rem <= width < 84rem) {
+  .examples p {
+    display: none;
+  }
+
+  .examples {
+    flex-basis: 12rem;
+  }
+
+  .copies {
+    --metre: calc(10rem / 111);
+  }
+
+  .choice[data-large] label > span {
+    grid-template: auto / 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .choice[data-large] label > span > * {
+    grid-row: auto;
+  }
+}

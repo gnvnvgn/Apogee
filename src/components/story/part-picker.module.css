@@ -1,0 +1,127 @@
+/* The three blocks take their places in the grid of the opening. */
+.picker {
+  display: contents;
+}
+
+.choices {
+  grid-area: choices;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-width: 0;
+  border: 0;
+}
+
+.choices legend {
+  margin-bottom: 0.75rem;
+  color: var(--soft);
+  font-size: 1rem;
+}
+
+.choices label {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+
+/* The real radio button lies invisibly over the text, so all of it can be clicked. */
+.choices input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choices span {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid rgb(255 255 255 / 0.5);
+  background: rgb(4 12 32 / 0.3);
+  font-weight: 600;
+  transition:
+    background-color var(--quick) linear,
+    border-color var(--quick) linear;
+}
+
+.choices input:hover + span {
+  background: rgb(4 12 32 / 0.65);
+}
+
+.choices input:checked + span {
+  border-color: #f4f8fa;
+  background: #f4f8fa;
+  color: #0b2247;
+}
+
+.choices input:focus-visible + span {
+  outline: 3px solid #ffd27a;
+  outline-offset: 3px;
+}
+
+/* All texts share one place, so the page never jumps. */
+.texts {
+  grid-area: texts;
+  display: grid;
+  max-width: 48ch;
+  font-family: var(--font-reading);
+  font-size: var(--size-explanation);
+  line-height: 1.6;
+}
+
+.texts p {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(0.6rem);
+}
+
+.choices:has(label:nth-of-type(1) input:checked) + .texts p:nth-child(1),
+.choices:has(label:nth-of-type(2) input:checked) + .texts p:nth-child(2),
+.choices:has(label:nth-of-type(3) input:checked) + .texts p:nth-child(3),
+.choices:has(label:nth-of-type(4) input:checked) + .texts p:nth-child(4),
+.choices:has(label:nth-of-type(5) input:checked) + .texts p:nth-child(5),
+.choices:has(label:nth-of-type(6) input:checked) + .texts p:nth-child(6),
+.choices:has(label:nth-of-type(7) input:checked) + .texts p:nth-child(7),
+.choices:has(label:nth-of-type(8) input:checked) + .texts p:nth-child(8) {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+.whole {
+  grid-area: rocket;
+  min-width: 0;
+  /* A part that is shown larger stays in its own column. */
+  overflow: clip;
+  mask-image: linear-gradient(transparent, #000 5% 95%, transparent);
+}
+
+.whole [data-part] {
+  cursor: pointer;
+  transition: opacity var(--move) linear;
+}
+
+.whole svg[data-picked] [data-part]:not([data-on]) {
+  opacity: 0.25;
+}
+
+.whole svg:not([data-picked]) [data-part]:hover {
+  filter: brightness(1.12) drop-shadow(0 0 0.6px #ffd27a);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .texts p {
+    transition:
+      opacity var(--move) linear,
+      transform var(--move) var(--ease);
+  }
+
+  .whole svg {
+    transition: transform var(--reveal) var(--ease);
+  }
+}

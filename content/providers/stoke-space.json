@@ -1,0 +1,38 @@
+{
+  "id": "stoke-space",
+  "kind": "provider",
+  "name": "Stoke Space",
+  "launchLibraryIds": [1048],
+  "summary": "Stoke Space is a company working on a rocket in which every part can be reused.",
+  "explanation": [
+    "Stoke Space is developing [[nova|Nova]], a medium-sized [[rocket]]. The company was founded by two aerospace professionals. Its goal is a rocket that can be used again completely, and quickly.",
+    "A rocket that saves only its lower part is like someone returning from every trip with the car but without the caravan. Stoke wants to bring both home.",
+    "The first version, Nova Pathfinder, is a test vehicle that will also serve customers. It is meant to prove the engines and a metal heat shield during real flights. The company also makes Boltline, software that helps engineers organise their work."
+  ],
+  "facts": [
+    {
+      "label": "Rocket",
+      "value": "Nova",
+      "source": 2
+    },
+    {
+      "label": "Goal",
+      "value": "A fully reusable rocket",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "About us",
+      "publisher": "Stoke Space",
+      "url": "https://www.stokespace.com/about-us"
+    },
+    {
+      "title": "Nova Pathfinder",
+      "publisher": "Stoke Space",
+      "url": "https://www.stokespace.com/pathfinder"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

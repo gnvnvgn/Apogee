@@ -1,0 +1,37 @@
+{
+  "id": "apogee",
+  "kind": "term",
+  "name": "Apogee",
+  "summary": "The apogee is the point in an orbit that is furthest from Earth.",
+  "explanation": [
+    "Most orbits are not perfect circles. A [[satellite]] is sometimes closer to Earth and sometimes further away. The furthest point has a name: the apogee. The closest point is called the perigee.",
+    "Think of a swing. At the top of its arc it is highest and slowest. At the bottom it is lowest and fastest. A satellite also slows down on its way to the apogee and speeds up on its way back.",
+    "The apogee is a useful place to fire an engine. A satellite heading for a [[geostationary-orbit|geostationary orbit]] waits until it reaches the apogee, then burns its engine to turn a stretched path into a round one. This website is named after it."
+  ],
+  "facts": [
+    {
+      "label": "Opposite",
+      "value": "Perigee, the closest point",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "What is an orbit?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-an-orbit-grades-5-8/"
+    },
+    {
+      "title": "Types of orbits",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+    },
+    {
+      "title": "Orbits and Kepler's laws",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

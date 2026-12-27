@@ -1,0 +1,70 @@
+.body {
+  max-width: 62ch;
+  font-family: var(--font-reading);
+  font-size: var(--size-explanation);
+  line-height: 1.6;
+}
+
+.body > * + * {
+  margin-top: 1em;
+}
+
+.body h3 {
+  margin-top: 2rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-interface);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.summary {
+  font-family: var(--font-interface);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.story {
+  font-family: var(--font-interface);
+  font-weight: 600;
+}
+
+.facts,
+.sources,
+.reviewed {
+  font-family: var(--font-interface);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1rem;
+  padding-block: 0.5rem;
+}
+
+.facts > div + div {
+  border-top: 1px solid var(--line);
+}
+
+.facts dt,
+.reviewed {
+  color: var(--soft);
+}
+
+.facts dd a {
+  display: inline-block;
+  min-height: 1.5rem;
+  color: var(--soft);
+  font-size: 0.875rem;
+}
+
+.sources {
+  list-style: none;
+}
+
+.sources li {
+  padding-block: 0.25rem;
+}

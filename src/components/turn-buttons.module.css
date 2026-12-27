@@ -1,0 +1,45 @@
+.turn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+
+.turn button {
+  display: grid;
+  place-items: center;
+  min-width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgb(255 255 255 / 0.4);
+  border-radius: 999px;
+  background: rgb(4 10 24 / 0.6);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.turn button:not(.arrow) {
+  padding-inline: 1.1rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.turn button:hover {
+  border-color: var(--glow, #ffc79a);
+  color: #fff;
+}
+
+.arrow svg {
+  width: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+@media (scripting: none) {
+  .turn {
+    display: none;
+  }
+}

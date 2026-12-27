@@ -1,0 +1,393 @@
+/*
+ * Always a pill with an outline. At the top of a page it is as wide as the page. It shrinks
+ * along with the first bit of scrolling. While you scroll on it is a small one, which opens
+ * again when you stop, scroll back, point at it or reach it with the keyboard.
+ */
+.header {
+  --side: clamp(1.25rem, 4vw, 4rem);
+
+  position: fixed;
+  z-index: 10;
+  inset: 0 0 auto;
+  height: var(--header-height);
+  pointer-events: none;
+}
+
+.header.header {
+  background: none;
+}
+
+.header a,
+.header button,
+.header dialog {
+  pointer-events: auto;
+}
+
+.bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  --wide: calc(100% - 2 * clamp(0.75rem, 1.6vw, 1.75rem));
+  --pill: min(62rem, 100% - 1.5rem);
+
+  width: calc(var(--wide) + (var(--pill) - var(--wide)) * var(--shrink, 0));
+  height: 3.5rem;
+  margin: 0.5rem auto 0;
+  padding-inline: 1.5rem 0.75rem;
+  border-radius: 28px;
+  background: color-mix(in srgb, var(--ground) 30%, transparent);
+  pointer-events: auto;
+  transition:
+    width 520ms var(--ease),
+    background-color var(--move) linear;
+}
+
+.header[data-compact] .bar {
+  background: color-mix(in srgb, var(--ground) 84%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  border-radius: 28px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 26%, transparent);
+  fill: none;
+  pointer-events: none;
+}
+
+.surface rect {
+  stroke: var(--ink);
+  stroke-dasharray: var(--progress, 0) 1;
+  stroke-width: 2px;
+}
+
+.home {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  margin-right: auto;
+  font-size: 1.25rem;
+  font-stretch: 112%;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home svg {
+  width: 1.125rem;
+  height: 1.575rem;
+  fill: currentColor;
+  overflow: visible;
+}
+
+.home ellipse {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  filter: drop-shadow(0 0 2px rgb(255 178 110 / 0.75))
+    drop-shadow(0 0 7px rgb(255 150 80 / 0.4));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home ellipse {
+    /* Slow and faint, and only for a short while: then it keeps glowing softly. */
+    animation: glow 2400ms ease-in-out 2;
+  }
+
+  .home:hover ellipse {
+    animation: glow-again 2400ms ease-in-out 2;
+  }
+}
+
+/* The satellite stands at the highest point of its orbit, the apogee. */
+.satellite {
+  offset-path: path("M10 4A7.5 11 0 1 1 10 26A7.5 11 0 1 1 10 4");
+  offset-rotate: 0deg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /*
+   * One lap when a page opens and one more when you point at it. As in a real orbit, it
+   * hurries past Earth and lingers at the top.
+   */
+  .satellite {
+    animation: lap 3400ms 500ms cubic-bezier(0.62, 0, 0.38, 1);
+  }
+
+  .home:is(:hover, :focus-visible) .satellite {
+    animation: lap-again 2600ms cubic-bezier(0.62, 0, 0.38, 1);
+  }
+}
+
+@keyframes lap {
+  to {
+    offset-distance: 100%;
+  }
+}
+
+@keyframes lap-again {
+  to {
+    offset-distance: 100%;
+  }
+}
+
+@keyframes glow {
+  50% {
+    filter: drop-shadow(0 0 2.5px rgb(255 190 130 / 0.95))
+      drop-shadow(0 0 12px rgb(255 150 80 / 0.65));
+  }
+}
+
+@keyframes glow-again {
+  50% {
+    filter: drop-shadow(0 0 2.5px rgb(255 190 130 / 0.95))
+      drop-shadow(0 0 12px rgb(255 150 80 / 0.65));
+  }
+}
+
+.links {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  transition:
+    grid-template-columns var(--reveal) var(--ease),
+    opacity var(--move) linear,
+    visibility var(--move);
+}
+
+.links ul {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  overflow: clip;
+  overflow-clip-margin: 4px;
+  list-style: none;
+}
+
+.links ul::before {
+  content: "";
+  position: absolute;
+  inset-block: 0.25rem;
+  left: 0;
+  width: var(--w, 0);
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 15%, transparent);
+  opacity: 0;
+  transform: translateX(var(--x, 0));
+  transition:
+    transform var(--move) var(--ease),
+    width var(--move) var(--ease),
+    opacity var(--quick) linear;
+}
+
+.links ul[data-lit]::before {
+  opacity: 1;
+}
+
+.links a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: clamp(0.5rem, 1.35vw - 0.1rem, 0.95rem);
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.links a:focus-visible {
+  outline-offset: -3px;
+}
+
+.links ul:not([data-lit]) a[aria-current] {
+  text-decoration: underline;
+}
+
+/* What the page wants to say in the header: a countdown, or the step of a flight. */
+.status {
+  overflow: hidden;
+  min-width: 0;
+  color: var(--flare);
+  font-stretch: 88%;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status:empty {
+  display: none;
+}
+
+.status > * {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.5rem;
+  text-decoration: none;
+}
+
+.status a:hover {
+  text-decoration: underline;
+}
+
+.header:not([data-compact]) .status {
+  display: none;
+}
+
+/* Two short lines: there is more in here. */
+.more {
+  display: none;
+}
+
+@media (width >= 56rem) {
+  .header[data-slim]:not(:hover, :focus-within) .bar {
+    width: 21rem;
+    padding-inline: 1.5rem;
+  }
+
+  .header[data-slim]:not(:hover, :focus-within) .links {
+    grid-template-columns: 0fr;
+    width: 0;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .header[data-slim]:not(:hover, :focus-within) .more {
+    display: block;
+    flex: none;
+    width: 1.25rem;
+    height: 0.5rem;
+    border-block: 2px solid currentColor;
+  }
+}
+
+.menuButton {
+  display: none;
+  min-width: 5rem;
+  min-height: 2.75rem;
+  padding-inline: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.menuButton:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.skip {
+  position: absolute;
+  z-index: 1;
+  top: 0.5rem;
+  left: var(--side);
+  padding: 0.75rem 1.25rem;
+  background: var(--ink);
+  color: var(--ground);
+}
+
+.skip:not(:focus) {
+  transform: translateY(-200%);
+}
+
+.menu {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  border: 0;
+  background: var(--ground);
+  color: var(--ink);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.menu .menuButton {
+  display: block;
+}
+
+.menuBar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: var(--header-height);
+  padding-inline: var(--side);
+}
+
+.menu ul {
+  padding: 1rem var(--side) 3rem;
+  list-style: none;
+}
+
+.menu li {
+  border-top: 1px solid var(--line);
+}
+
+.menu li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.menu li a {
+  display: block;
+  padding-block: 1.25rem;
+  font-size: 1.75rem;
+  font-stretch: 112%;
+  font-weight: 600;
+  line-height: 1.15;
+  text-decoration: none;
+}
+
+.menu li a:hover,
+.menu li a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+
+@media (width < 56rem) {
+  .links {
+    display: none;
+  }
+
+  .menuButton {
+    display: block;
+  }
+
+  /* Without scripts the menu cannot open, so the links stay in the bar. */
+  @media (scripting: none) {
+    .links {
+      display: block;
+    }
+
+    .bar .menuButton {
+      display: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .menu[open] {
+    animation: drop var(--move) var(--ease);
+  }
+
+  @keyframes drop {
+    from {
+      transform: translateY(-3rem);
+    }
+  }
+}
+
+@media print {
+  .header {
+    position: absolute;
+  }
+}

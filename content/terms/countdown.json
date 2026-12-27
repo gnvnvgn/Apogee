@@ -1,0 +1,32 @@
+{
+  "id": "countdown",
+  "kind": "term",
+  "name": "Countdown and T-minus",
+  "summary": "The countdown is the timed list of steps that leads to lift-off.",
+  "explanation": [
+    "“T” is the moment of lift-off. “T-minus 10 minutes” means there are ten minutes to go on the countdown clock.",
+    "The countdown is more than a clock. It is a plan that tells many teams what to do, and when, so they do not get in each other's way. A restaurant kitchen works like that when every dish must be ready together.",
+    "The last day includes filling the tanks and switching on the spacecraft. At set moments, each team says whether it is “go for launch”. In the final minutes, computers run almost everything. If something looks wrong, the launch is stopped. It can then be tried again in a later [[launch-window|launch window]]."
+  ],
+  "facts": [
+    {
+      "label": "Final minutes",
+      "value": "Run mostly by computers",
+      "source": 1
+    },
+    {
+      "label": "Clock often starts",
+      "value": "about 10 days before launch",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Basics of Space Flight: launch",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter14-1/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

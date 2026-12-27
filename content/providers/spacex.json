@@ -1,0 +1,48 @@
+{
+  "id": "spacex",
+  "kind": "provider",
+  "name": "SpaceX",
+  "launchLibraryIds": [121],
+  "summary": "SpaceX is an American company that builds and launches reusable rockets and spacecraft.",
+  "explanation": [
+    "SpaceX launches satellites, cargo and people. Its main [[rocket]] is [[falcon-9|Falcon 9]]. For heavier loads it has [[falcon-heavy|Falcon Heavy]], and it is developing the much larger [[starship|Starship]].",
+    "Its big idea is to use rockets more than once. The company compares its aim to making spaceflight cheaper by flying the most expensive parts again. A Falcon 9 first [[stage]] landed for the first time in December 2015 and a used one flew again in March 2017.",
+    "SpaceX also builds Dragon, a capsule that carries cargo and crews to the [[iss|International Space Station]]. In May 2020 it became the first private company to take people there. It runs [[starlink|Starlink]] too, a network of satellites for internet access."
+  ],
+  "facts": [
+    {
+      "label": "Rockets",
+      "value": "Falcon 9, Falcon Heavy, Starship",
+      "source": 1
+    },
+    {
+      "label": "First booster landing",
+      "value": "21 December 2015",
+      "source": 1
+    },
+    {
+      "label": "First crew to the space station",
+      "value": "launched 30 May 2020",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mission and milestones",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/mission/"
+    },
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "Starlink technology",
+      "publisher": "Starlink",
+      "url": "https://starlink.com/technology"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

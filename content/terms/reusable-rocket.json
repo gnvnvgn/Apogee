@@ -1,0 +1,62 @@
+{
+  "id": "reusable-rocket",
+  "kind": "term",
+  "name": "Reusable rocket",
+  "summary": "A reusable rocket has parts that return to Earth and fly again.",
+  "explanation": [
+    "For a long time, most rockets were used once. The first two [[stage|stages]] of the Moon rocket Saturn V, for example, fell into the sea. Imagine throwing away an aeroplane after every flight, and you can see why space was so expensive.",
+    "The [[space-shuttle|Space Shuttle]] was the first spacecraft that could be used again. [[falcon-9|Falcon 9]] brought the idea to rockets: its first stage lands upright and can be flown again. [[new-glenn|New Glenn]] is designed for the same trick.",
+    "The next step is to save the upper stage too. [[starship|Starship]] and [[nova|Nova]] are designed for that. For now, full reuse is the goal of their makers."
+  ],
+  "facts": [
+    {
+      "label": "First reusable spacecraft",
+      "value": "Space Shuttle",
+      "source": 1
+    },
+    {
+      "label": "First Falcon 9 reuse",
+      "value": "30 March 2017",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Space Shuttle",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/"
+    },
+    {
+      "title": "Falcon 9",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/falcon-9/"
+    },
+    {
+      "title": "Mission and milestones",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/mission/"
+    },
+    {
+      "title": "New Glenn",
+      "publisher": "Blue Origin",
+      "url": "https://www.blueorigin.com/new-glenn"
+    },
+    {
+      "title": "Starship",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/starship/"
+    },
+    {
+      "title": "Nova Pathfinder",
+      "publisher": "Stoke Space",
+      "url": "https://www.stokespace.com/pathfinder"
+    },
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

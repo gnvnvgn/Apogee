@@ -1,0 +1,48 @@
+{
+  "id": "h3",
+  "kind": "rocket",
+  "name": "H3",
+  "launchLibraryIds": [203, 486],
+  "summary": "H3 is Japan's main large rocket, designed to be flexible and good value.",
+  "explanation": [
+    "H3 is Japan's new main rocket. It was developed by the space agency [[jaxa|JAXA]] together with Japanese companies. The version called H3-24L is 63 metres tall, about as high as a 20-storey building.",
+    "Like a car with different engine options, H3 comes in several versions. It can have two or three main engines, and no, two or four side [[booster|boosters]]. There are also two sizes of nose cone. Customers choose the mix that fits their satellite.",
+    "H3 launches from the Tanegashima Space Center in Japan. On its second test flight, on 17 February 2024, JAXA reported that the rocket flew as planned and reached its [[orbit]]."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "63 m (version H3-24L)",
+      "source": 1
+    },
+    {
+      "label": "Main engines",
+      "value": "2 or 3",
+      "source": 1
+    },
+    {
+      "label": "Solid boosters",
+      "value": "0, 2 or 4",
+      "source": 1
+    },
+    {
+      "label": "Second test flight",
+      "value": "17 February 2024",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "H3 launch vehicle",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/projects/rockets/h3/"
+    },
+    {
+      "title": "Result of H3 test flight 2",
+      "publisher": "JAXA",
+      "url": "https://global.jaxa.jp/press/2024/02/20240217-1_e.html"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

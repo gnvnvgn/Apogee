@@ -1,0 +1,52 @@
+{
+  "id": "ariane-5",
+  "kind": "rocket",
+  "name": "Ariane 5",
+  "summary": "Ariane 5 was Europe's main rocket for more than 25 years.",
+  "explanation": [
+    "Ariane 5 flew 117 times between 1996 and 2023, always from French Guiana in South America. The ECA version, which flew most often, was up to 52.5 metres tall. It weighed 780 tonnes at lift-off, about as much as 520 cars.",
+    "Two large solid [[booster|boosters]] stood beside the main [[stage]]. Together they gave most of the push at the start. The ECA version could take more than 11 tonnes to a [[geostationary-transfer-orbit|geostationary transfer orbit]], the path towards the high orbit that many TV satellites use.",
+    "It also launched science missions. The best known are the [[webb|James Webb Space Telescope]] and Rosetta, which visited a comet. [[ariane-6|Ariane 6]] is its successor."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "up to 52.5 m (ECA version)",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "5.4 m",
+      "source": 1
+    },
+    {
+      "label": "Weight at lift-off",
+      "value": "780 tonnes",
+      "source": 1
+    },
+    {
+      "label": "Flights",
+      "value": "117, from 1996 to 2023",
+      "source": 2
+    },
+    {
+      "label": "To geostationary transfer orbit",
+      "value": "more than 11 tonnes",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ariane 5 media kit",
+      "publisher": "ESA",
+      "url": "https://esamultimedia.esa.int/docs/space_transportation/ariane-5_media-kit.pdf"
+    },
+    {
+      "title": "Ariane 5",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_5"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

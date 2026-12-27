@@ -1,0 +1,1056 @@
+{
+  "planets": [
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "hook": "The smallest, closest to the Sun",
+      "title": "A day longer than its year",
+      "intro": "Mercury is the smallest planet and the closest to the Sun. It has almost no air and is covered in craters.",
+      "introSources": [1, 2],
+      "light": "3.2 minutes",
+      "figures": {
+        "diameter": 4879,
+        "spin": 1407.6,
+        "day": 4222.6,
+        "distance": 57.9,
+        "year": 88,
+        "tilt": 0.034,
+        "temperature": 167,
+        "gravity": 3.7,
+        "moons": 0
+      },
+      "view": {
+        "lon": 60,
+        "lat": 8
+      },
+      "size": {
+        "title": "A third of Earth, and a bit",
+        "text": "Mercury is a little more than a third as wide as Earth. If Earth were as big as a football, Mercury would be about as big as an orange.",
+        "sources": [1, 2]
+      },
+      "day": {
+        "title": "Sunrise to sunrise: 176 days",
+        "text": "Mercury flies around the Sun in 88 days but turns very slowly. So one full day, from one sunrise to the next, lasts two of its years.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "Mostly metal",
+        "text": "Mercury's heart is huge for such a small planet. It fills about 85% of the way to the surface.",
+        "isGuess": false,
+        "layers": [
+          {
+            "name": "Metal core",
+            "to": 0.85,
+            "colour": "#e2793c",
+            "text": "About 2,074 km from the centre to its edge. Part of it is molten.",
+            "sources": [2]
+          },
+          {
+            "name": "Rocky shell",
+            "to": 1,
+            "colour": "#8d8178",
+            "text": "The mantle and crust together are only about 400 km thick.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "Caloris Basin",
+          "latitude": 31,
+          "longitude": 162,
+          "zoom": 1.35,
+          "text": "About 1,550 km wide. A huge rock made this hollow early in the history of the Solar System.",
+          "sources": [2]
+        },
+        {
+          "name": "Rachmaninoff",
+          "latitude": 27.6,
+          "longitude": 57.5,
+          "zoom": 1.5,
+          "text": "A crater 306 km wide, made by another big crash. Places on Mercury are named after artists, musicians and writers.",
+          "sources": [2]
+        },
+        {
+          "name": "The dark poles",
+          "latitude": 78,
+          "longitude": 20,
+          "zoom": 1.2,
+          "text": "Some crater floors near the poles never see the Sun. There may be ice there, on a planet that reaches 430 °C.",
+          "sources": [2]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1974",
+          "name": "Mariner 10",
+          "text": "The first spacecraft to visit Mercury flew closest on 29 March.",
+          "sources": [3]
+        },
+        {
+          "date": "2011–2015",
+          "name": "MESSENGER",
+          "text": "The first to go into orbit around Mercury. It stayed for four years.",
+          "sources": [4]
+        },
+        {
+          "date": "2026",
+          "name": "BepiColombo",
+          "text": "This European and Japanese mission left Earth in 2018 and began to orbit Mercury in November 2026.",
+          "sources": [5]
+        }
+      ],
+      "link": "https://science.nasa.gov/mercury/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Mercury: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/"
+        },
+        {
+          "title": "Mariner 10",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/mariner-10/"
+        },
+        {
+          "title": "MESSENGER",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/messenger/"
+        },
+        {
+          "title": "BepiColombo",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/bepicolombo/"
+        }
+      ]
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "hook": "The hottest, under thick clouds",
+      "title": "Hotter than an oven",
+      "intro": "Venus is almost as big as Earth. Its thick air traps so much heat that the ground is about 465 °C.",
+      "introSources": [1, 2],
+      "light": "6 minutes",
+      "figures": {
+        "diameter": 12104,
+        "spin": -5832.5,
+        "day": 2802,
+        "distance": 108.2,
+        "year": 224.7,
+        "tilt": 177.4,
+        "temperature": 464,
+        "gravity": 8.9,
+        "moons": 0
+      },
+      "view": {
+        "lon": 90,
+        "lat": 6
+      },
+      "size": {
+        "title": "Almost Earth's twin",
+        "text": "Venus is only a little smaller than Earth: 12,104 km against 12,756 km. It is the air that makes them so different.",
+        "sources": [1]
+      },
+      "day": {
+        "title": "The Sun rises in the west",
+        "text": "Venus turns the other way from most planets, and very slowly. From one sunrise to the next takes about 117 Earth days.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "A lot like Earth inside",
+        "text": "Venus has an iron core, a mantle of hot rock and a thin crust.",
+        "isGuess": true,
+        "layers": [
+          {
+            "name": "Iron core",
+            "to": 0.5,
+            "colour": "#f0a13e",
+            "text": "Venus is built much like Earth, with metal in the middle.",
+            "sources": [2]
+          },
+          {
+            "name": "Mantle",
+            "to": 0.98,
+            "colour": "#b5502a",
+            "text": "Hot rock. Heat and pressure from deep below feed the volcanoes.",
+            "sources": [2]
+          },
+          {
+            "name": "Crust",
+            "to": 1,
+            "colour": "#d9b98a",
+            "text": "A thin shell of rock with thousands of volcanoes on it.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "Ishtar Terra",
+          "latitude": 65,
+          "longitude": 3,
+          "zoom": 1.25,
+          "text": "A highland in the north, about as big as Australia, near the north pole.",
+          "sources": [2]
+        },
+        {
+          "name": "Aphrodite Terra",
+          "latitude": -6,
+          "longitude": 105,
+          "zoom": 1.15,
+          "text": "A highland along the equator, about as big as South America.",
+          "sources": [2]
+        },
+        {
+          "name": "Pancake domes",
+          "latitude": -30,
+          "longitude": 11.8,
+          "zoom": 1.5,
+          "text": "Thick lava made round, flat hills here. The widest ones on Venus are up to 62 km across.",
+          "sources": [2]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1962",
+          "name": "Mariner 2",
+          "text": "It flew past Venus on 14 December: the first successful mission to another planet.",
+          "sources": [3]
+        },
+        {
+          "date": "1961–1984",
+          "name": "Venera",
+          "text": "Ten probes of the Soviet Union reached the ground. The longest one lasted two hours in the heat.",
+          "sources": [2]
+        },
+        {
+          "date": "1990–1994",
+          "name": "Magellan",
+          "text": "It looked through the clouds with radar and mapped 98% of the surface. Our map of the ground shows that.",
+          "sources": [4]
+        }
+      ],
+      "link": "https://science.nasa.gov/venus/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Venus: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/"
+        },
+        {
+          "title": "Venus: exploration",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/exploration/"
+        },
+        {
+          "title": "Magellan",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/magellan/"
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "hook": "The only one with life, as far as we know",
+      "title": "The one with life",
+      "intro": "Earth is the only place where we know there is life. Water covers 71% of it.",
+      "introSources": [1, 2],
+      "light": "8 minutes",
+      "figures": {
+        "diameter": 12756,
+        "spin": 23.9,
+        "day": 24,
+        "distance": 149.6,
+        "year": 365.2,
+        "tilt": 23.4,
+        "temperature": 15,
+        "gravity": 9.8,
+        "moons": 1
+      },
+      "view": {
+        "lon": 10,
+        "lat": 18
+      },
+      "size": {
+        "title": "Venus is almost as big",
+        "text": "Earth is the largest of the four rocky planets. Venus comes close, with 12,104 km against 12,756 km.",
+        "sources": [1]
+      },
+      "day": {
+        "title": "Leaning over, so we have seasons",
+        "text": "Earth's axis is tilted by 23.4°. In June the north leans towards the Sun and has summer. In December it is the other way around.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "Under your feet",
+        "text": "The ground we stand on is a thin skin. Below it, Earth gets hotter all the way to the middle.",
+        "isGuess": false,
+        "layers": [
+          {
+            "name": "Inner core",
+            "to": 0.192,
+            "colour": "#ffe39a",
+            "text": "A solid ball of iron and nickel, about 1,221 km from the centre to its edge. It is up to 5,400 °C.",
+            "sources": [2]
+          },
+          {
+            "name": "Outer core",
+            "to": 0.553,
+            "colour": "#f2902f",
+            "text": "Liquid metal, about 2,300 km thick.",
+            "sources": [2]
+          },
+          {
+            "name": "Mantle",
+            "to": 0.988,
+            "colour": "#a8401f",
+            "text": "Hot, thick rock, about 2,900 km deep.",
+            "sources": [2]
+          },
+          {
+            "name": "Crust",
+            "to": 1,
+            "colour": "#8fa07a",
+            "text": "About 30 km thick on land, but only about 5 km under the ocean. Here it is drawn too thick.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "Taller than Everest",
+          "latitude": 19.8,
+          "longitude": -155.5,
+          "mark": "Mauna Kea, Hawaii",
+          "zoom": 3.4,
+          "text": "Mauna Kea in Hawaii stands on the sea floor. From its foot to its top it is taller than Mount Everest.",
+          "sources": [2]
+        },
+        {
+          "name": "Mountains under the sea",
+          "latitude": 64.9,
+          "longitude": -18.6,
+          "mark": "Iceland",
+          "zoom": 2.1,
+          "text": "The longest mountain range on Earth lies on the sea floor. Iceland is one of the few places where it rises above the water.",
+          "sources": [2, 6]
+        },
+        {
+          "name": "Lights in the dark",
+          "latitude": 45,
+          "longitude": 12,
+          "zoom": 1.3,
+          "text": "At night you see where people live. Nowhere else have we found any sign of life.",
+          "show": "night",
+          "sources": [2]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1968",
+          "name": "Apollo 8",
+          "text": "The first people to fly around the Moon also were the first to see Earth rise above it.",
+          "sources": [3]
+        },
+        {
+          "date": "1972",
+          "name": "Landsat 1",
+          "text": "The first satellite made to keep an eye on the land of Earth.",
+          "sources": [4]
+        },
+        {
+          "date": "Now",
+          "name": "The space station",
+          "text": "People have lived in orbit around Earth without a break since November 2000.",
+          "sources": [5]
+        }
+      ],
+      "link": "https://science.nasa.gov/earth/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Earth: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/facts/"
+        },
+        {
+          "title": "Apollo 8",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/mission/apollo-8/"
+        },
+        {
+          "title": "Landsat 1",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/landsat-1/"
+        },
+        {
+          "title": "Space station facts and figures",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+        },
+        {
+          "title": "The land of ice and fire",
+          "publisher": "NASA Earth Observatory",
+          "url": "https://earthobservatory.nasa.gov/images/1830/the-land-of-ice-and-fire"
+        }
+      ]
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "hook": "The red desert with giant volcanoes",
+      "title": "A desert that once had rivers",
+      "intro": "Mars is cold, dry and red with rust. Long ago, water flowed over it. Robots now look for signs of old life.",
+      "introSources": [1, 2],
+      "light": "13 minutes",
+      "figures": {
+        "diameter": 6792,
+        "spin": 24.6,
+        "day": 24.7,
+        "distance": 228,
+        "year": 687,
+        "tilt": 25.2,
+        "temperature": -65,
+        "gravity": 3.7,
+        "moons": 2
+      },
+      "view": {
+        "lon": -70,
+        "lat": 4
+      },
+      "size": {
+        "title": "Half as wide as Earth",
+        "text": "Mars is about half as wide as Earth. If Earth were as big as a football, Mars would be about as big as a grapefruit.",
+        "sources": [1, 2]
+      },
+      "day": {
+        "title": "A day almost like ours",
+        "text": "Mars turns once in 24.6 hours, and its axis is tilted by about 25°, close to ours. So it has seasons too, but they last almost twice as long.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "Metal, rock and a crust",
+        "text": "Mars has the same three layers as Earth. NASA gives a range for the size of each one, and we drew the middle.",
+        "isGuess": false,
+        "layers": [
+          {
+            "name": "Metal core",
+            "to": 0.53,
+            "colour": "#e8953c",
+            "text": "Between 1,500 and 2,100 km from the centre to its edge.",
+            "sources": [2]
+          },
+          {
+            "name": "Rocky mantle",
+            "to": 0.985,
+            "colour": "#9c4a2c",
+            "text": "Between 1,240 and 1,880 km thick.",
+            "sources": [2]
+          },
+          {
+            "name": "Crust",
+            "to": 1,
+            "colour": "#c58a5c",
+            "text": "Between 10 and 50 km thick.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "Olympus Mons",
+          "latitude": 18.6,
+          "longitude": -133.8,
+          "zoom": 1.35,
+          "text": "The biggest volcano in the Solar System.",
+          "sources": [2]
+        },
+        {
+          "name": "Valles Marineris",
+          "latitude": -10,
+          "longitude": -68,
+          "zoom": 1.2,
+          "text": "A canyon of about 3,870 km. It would reach from California to New York.",
+          "sources": [2]
+        },
+        {
+          "name": "Jezero Crater",
+          "latitude": 18.4,
+          "longitude": 77.6,
+          "zoom": 1.45,
+          "text": "The Perseverance rover landed here on 18 February 2021 to look for signs of old life.",
+          "sources": [5]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1976",
+          "name": "Viking 1",
+          "text": "It landed on 20 July and sent back the first pictures from the ground of Mars.",
+          "sources": [3]
+        },
+        {
+          "date": "2012",
+          "name": "Curiosity",
+          "text": "This rover, as big as a car, landed in Gale Crater to find out if small life could have lived there.",
+          "sources": [4]
+        },
+        {
+          "date": "2021",
+          "name": "Perseverance",
+          "text": "It looks for signs of old life and collects pieces of rock.",
+          "sources": [5]
+        }
+      ],
+      "link": "https://science.nasa.gov/mars/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Mars: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/"
+        },
+        {
+          "title": "Viking 1",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/viking-1/"
+        },
+        {
+          "title": "Curiosity",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/msl-curiosity/"
+        },
+        {
+          "title": "Perseverance",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/"
+        }
+      ]
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "hook": "The biggest, with a giant storm",
+      "title": "A storm bigger than Earth",
+      "intro": "Jupiter is the largest planet. It has no ground: it is a giant ball of gas and liquid, wrapped in windy clouds.",
+      "introSources": [1, 2],
+      "light": "43 minutes",
+      "figures": {
+        "diameter": 142984,
+        "spin": 9.9,
+        "day": 9.9,
+        "distance": 778.5,
+        "year": 4331,
+        "tilt": 3.1,
+        "temperature": -110,
+        "gravity": 23.1,
+        "moons": 115
+      },
+      "view": {
+        "lon": -70,
+        "lat": -6
+      },
+      "size": {
+        "title": "Eleven Earths side by side",
+        "text": "You could line up 11 Earths across Jupiter. If Earth were a grape, Jupiter would be about as big as a basketball.",
+        "sources": [1, 2]
+      },
+      "day": {
+        "title": "The shortest day of all",
+        "text": "Jupiter spins once in 9.9 hours, faster than any other planet. That pulls its clouds into long stripes.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "Gas that turns into metal",
+        "text": "Deeper down, the weight of everything above squeezes gas into liquid. Deeper still, it starts to act like metal.",
+        "isGuess": true,
+        "layers": [
+          {
+            "name": "Fuzzy core",
+            "to": 0.25,
+            "colour": "#ffd98c",
+            "text": "The Juno spacecraft found that the core has no sharp edge. It is partly mixed with the layer above.",
+            "sources": [2]
+          },
+          {
+            "name": "Metallic hydrogen",
+            "to": 0.5,
+            "colour": "#c99a6b",
+            "text": "From perhaps halfway to the centre, hydrogen conducts electricity like a metal.",
+            "sources": [2]
+          },
+          {
+            "name": "Liquid hydrogen",
+            "to": 0.97,
+            "colour": "#8f6a4c",
+            "text": "The biggest ocean in the Solar System, made of hydrogen instead of water.",
+            "sources": [2]
+          },
+          {
+            "name": "Clouds",
+            "to": 1,
+            "colour": "#e6d3b8",
+            "text": "All the clouds together are only about 71 km thick.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "Great Red Spot",
+          "latitude": -20,
+          "longitude": -47,
+          "zoom": 1.35,
+          "text": "A storm twice as wide as Earth. It has raged for more than 300 years.",
+          "sources": [2]
+        },
+        {
+          "name": "Belts and zones",
+          "latitude": 12,
+          "longitude": 40,
+          "zoom": 1.15,
+          "text": "Dark belts and light zones blow in opposite directions. Winds reach 539 km/h.",
+          "sources": [2]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1973",
+          "name": "Pioneer 10",
+          "text": "The first spacecraft to reach Jupiter flew closest on 4 December.",
+          "sources": [3]
+        },
+        {
+          "date": "1995–2003",
+          "name": "Galileo",
+          "text": "The first to go into orbit around Jupiter. It studied the planet and its big moons.",
+          "sources": [4]
+        },
+        {
+          "date": "Since 2016",
+          "name": "Juno",
+          "text": "It has been in orbit since 4 July 2016 and looks under the clouds.",
+          "sources": [5]
+        }
+      ],
+      "link": "https://science.nasa.gov/jupiter/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Jupiter: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+        },
+        {
+          "title": "Pioneer 10",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/pioneer-10/"
+        },
+        {
+          "title": "Galileo",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/galileo/"
+        },
+        {
+          "title": "Juno",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/juno/"
+        }
+      ]
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "hook": "The one with the great rings",
+      "title": "Rings of ice, wide and thin",
+      "intro": "Saturn is the second largest planet. Its rings are billions of pieces of ice and rock.",
+      "introSources": [1, 2],
+      "light": "80 minutes",
+      "figures": {
+        "diameter": 120536,
+        "spin": 10.7,
+        "day": 10.7,
+        "distance": 1432,
+        "year": 10747,
+        "tilt": 26.7,
+        "temperature": -140,
+        "gravity": 9,
+        "moons": 274
+      },
+      "view": {
+        "lon": 20,
+        "lat": 14
+      },
+      "size": {
+        "title": "Nine Earths wide, without the rings",
+        "text": "Saturn is about nine times as wide as Earth. The rings reach much further, up to 282,000 km from the planet. We show the bright main rings.",
+        "sources": [1, 2]
+      },
+      "day": {
+        "title": "Short days, long seasons",
+        "text": "A day lasts only 10.7 hours, but a year takes about 29 Earth years. Saturn leans over like Earth does, so each season lasts more than seven years.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "Lighter than water",
+        "text": "Saturn is mostly hydrogen and helium. It is the only planet that weighs less than the same amount of water.",
+        "isGuess": true,
+        "layers": [
+          {
+            "name": "Core",
+            "to": 0.22,
+            "colour": "#ffd98c",
+            "text": "Iron and nickel, with rocky material around it.",
+            "sources": [2]
+          },
+          {
+            "name": "Metallic hydrogen",
+            "to": 0.45,
+            "colour": "#c7a273",
+            "text": "Hydrogen under so much pressure that it acts like a metal.",
+            "sources": [2]
+          },
+          {
+            "name": "Liquid hydrogen",
+            "to": 0.97,
+            "colour": "#97794f",
+            "text": "Liquid that slowly becomes gas higher up. There is no ground.",
+            "sources": [2]
+          },
+          {
+            "name": "Clouds",
+            "to": 1,
+            "colour": "#ead9ae",
+            "text": "Winds here reach 500 metres a second.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "The rings",
+          "latitude": 20,
+          "longitude": 30,
+          "zoom": 0.8,
+          "text": "Billions of pieces of ice and rock. Some are as small as dust, a few as big as mountains.",
+          "sources": [2],
+          "show": "wide"
+        },
+        {
+          "name": "Cassini Division",
+          "latitude": 48,
+          "longitude": 40,
+          "zoom": 0.95,
+          "text": "The dark gap in the rings is 4,700 km wide.",
+          "sources": [2, 4],
+          "show": "wide"
+        },
+        {
+          "name": "The hexagon",
+          "latitude": 86,
+          "longitude": 0,
+          "zoom": 1.05,
+          "text": "A wind with six sides blows around the north pole, about 30,000 km across. You can see its shape here.",
+          "sources": [2]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1979",
+          "name": "Pioneer 11",
+          "text": "The first spacecraft to fly past Saturn, on 1 September.",
+          "sources": [3]
+        },
+        {
+          "date": "2004–2017",
+          "name": "Cassini",
+          "text": "It flew around Saturn for 13 years. On 15 September 2017 it dived into the planet.",
+          "sources": [3]
+        },
+        {
+          "date": "2005",
+          "name": "Huygens",
+          "text": "It landed on the moon Titan on 14 January.",
+          "sources": [3]
+        }
+      ],
+      "link": "https://science.nasa.gov/saturn/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Saturn: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/facts/"
+        },
+        {
+          "title": "Saturn: exploration",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/exploration/"
+        },
+        {
+          "title": "Saturn's rings fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/satringfact.html"
+        }
+      ]
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "hook": "The one that rolls on its side",
+      "title": "The planet that fell over",
+      "intro": "Uranus lies on its side and rolls around the Sun. It is a cold giant with a blue-green colour.",
+      "introSources": [1, 2],
+      "light": "2 hours and 40 minutes",
+      "figures": {
+        "diameter": 51118,
+        "spin": -17.2,
+        "day": 17.2,
+        "distance": 2867,
+        "year": 30589,
+        "tilt": 97.8,
+        "temperature": -195,
+        "gravity": 8.7,
+        "moons": 28
+      },
+      "view": {
+        "lon": 0,
+        "lat": 12
+      },
+      "size": {
+        "title": "Four Earths side by side",
+        "text": "Uranus is four times as wide as Earth. If Earth were a small apple, Uranus would be about as big as a basketball.",
+        "sources": [1, 2]
+      },
+      "day": {
+        "title": "Rolling like a ball",
+        "text": "Uranus is tilted by almost 98°. Perhaps an object as big as Earth hit it long ago. Now each pole has 21 years of winter in the dark.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "A hot, icy soup",
+        "text": "Scientists call Uranus an ice giant, but inside it is hot. The \"ice\" is a thick fluid.",
+        "isGuess": true,
+        "layers": [
+          {
+            "name": "Small rocky core",
+            "to": 0.2,
+            "colour": "#c9a27c",
+            "text": "Rock in the middle, small for such a big planet.",
+            "sources": [2]
+          },
+          {
+            "name": "Icy fluid",
+            "to": 0.72,
+            "colour": "#4f8fa8",
+            "text": "Water, methane and ammonia make up more than 80% of the planet.",
+            "sources": [2]
+          },
+          {
+            "name": "Air",
+            "to": 1,
+            "colour": "#a9d9de",
+            "text": "Mostly hydrogen and helium, with a little methane.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "Blue-green air",
+          "latitude": 5,
+          "longitude": 40,
+          "zoom": 1.1,
+          "text": "Methane in the air gives Uranus its colour. Winds blow at up to 900 km/h.",
+          "sources": [2]
+        },
+        {
+          "name": "Faint rings",
+          "latitude": 30,
+          "longitude": 0,
+          "zoom": 0.78,
+          "text": "Uranus has 13 thin rings, and most are dark grey. We drew ten of them, much brighter than they are.",
+          "show": "rings",
+          "sources": [2, 4]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1781",
+          "name": "Found with a telescope",
+          "text": "William Herschel found it. He first thought it was a comet or a star.",
+          "sources": [2]
+        },
+        {
+          "date": "1986",
+          "name": "Voyager 2",
+          "text": "It flew past on 24 January. No other spacecraft has ever been there.",
+          "sources": [3]
+        }
+      ],
+      "link": "https://science.nasa.gov/uranus/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Uranus: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/uranus/facts/"
+        },
+        {
+          "title": "Uranus: exploration",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/uranus/exploration/"
+        },
+        {
+          "title": "Uranus rings fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranringfact.html"
+        }
+      ]
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "hook": "The farthest, with the fastest winds",
+      "title": "The last planet, full of wind",
+      "intro": "Neptune is the planet farthest from the Sun. It is dark and cold, and its winds are faster than on any other planet.",
+      "introSources": [1, 2],
+      "light": "4 hours",
+      "figures": {
+        "diameter": 49528,
+        "spin": 16.1,
+        "day": 16.1,
+        "distance": 4515,
+        "year": 59800,
+        "tilt": 28.3,
+        "temperature": -200,
+        "gravity": 11,
+        "moons": 16
+      },
+      "view": {
+        "lon": -20,
+        "lat": -4
+      },
+      "size": {
+        "title": "Almost four Earths wide",
+        "text": "Neptune is nearly four times as wide as Earth, and a little smaller than Uranus. If Earth were a small apple, Neptune would be about as big as a basketball.",
+        "sources": [1, 2]
+      },
+      "day": {
+        "title": "One year is 165 of ours",
+        "text": "A day lasts about 16 hours, but a trip around the Sun takes about 165 years. Neptune was found in 1846 and finished its first trip since then in 2011.",
+        "sources": [1, 2]
+      },
+      "inside": {
+        "title": "Hot under the cold air",
+        "text": "Neptune is built much like Uranus: a thick, hot fluid around a small core.",
+        "isGuess": true,
+        "layers": [
+          {
+            "name": "Rocky core",
+            "to": 0.24,
+            "colour": "#c9a27c",
+            "text": "About as heavy as Earth.",
+            "sources": [2]
+          },
+          {
+            "name": "Icy fluid",
+            "to": 0.75,
+            "colour": "#3a6ea8",
+            "text": "Water, methane and ammonia make up 80% or more of the planet.",
+            "sources": [2]
+          },
+          {
+            "name": "Air",
+            "to": 1,
+            "colour": "#7fa9e0",
+            "text": "Mostly hydrogen and helium, with a little methane. Deep down it slowly becomes fluid.",
+            "sources": [2]
+          }
+        ]
+      },
+      "places": [
+        {
+          "name": "The spot that went away",
+          "latitude": -16,
+          "longitude": 18,
+          "zoom": 1.4,
+          "text": "Voyager 2 saw this dark storm in 1989. All of Earth would fit in it. The storm has since gone, but it is still on our map.",
+          "sources": [2]
+        },
+        {
+          "name": "The fastest winds",
+          "latitude": 20,
+          "longitude": 120,
+          "zoom": 1.15,
+          "text": "Winds push frozen methane clouds along at more than 2,000 km/h.",
+          "sources": [2]
+        }
+      ],
+      "visits": [
+        {
+          "date": "1846",
+          "name": "Found by doing sums",
+          "text": "Urbain Le Verrier worked out where it had to be. Johann Galle then found it with a telescope.",
+          "sources": [2]
+        },
+        {
+          "date": "1989",
+          "name": "Voyager 2",
+          "text": "It flew past on 25 August and is still the only spacecraft to have been there.",
+          "sources": [3]
+        }
+      ],
+      "link": "https://science.nasa.gov/neptune/",
+      "sources": [
+        {
+          "title": "Planetary fact sheet",
+          "publisher": "NASA",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+        },
+        {
+          "title": "Neptune: facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/"
+        },
+        {
+          "title": "Voyager 2",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/voyager/voyager-2/"
+        }
+      ]
+    }
+  ]
+}

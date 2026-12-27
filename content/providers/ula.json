@@ -1,0 +1,43 @@
+{
+  "id": "ula",
+  "kind": "provider",
+  "name": "United Launch Alliance",
+  "launchLibraryIds": [124],
+  "summary": "United Launch Alliance is an American company that flies the Atlas V and Vulcan rockets.",
+  "explanation": [
+    "United Launch Alliance is often shortened to ULA. It launches satellites and spacecraft for the military, for science and for companies.",
+    "It flies two rockets. [[atlas-v|Atlas V]] is the older one and also carries astronauts in Boeing's Starliner capsule. [[vulcan|Vulcan]] is the newer one and can lift more.",
+    "Both work like a building kit. The company starts with one main rocket and adds [[booster|boosters]] to suit the load. A light satellite needs few or none. A heavy one needs several. ULA says its satellites help with search and rescue, link families across the globe and support scientists who study the solar system and beyond."
+  ],
+  "facts": [
+    {
+      "label": "Rockets",
+      "value": "Atlas V and Vulcan",
+      "source": 2
+    },
+    {
+      "label": "Vulcan to low Earth orbit",
+      "value": "up to 27,200 kg",
+      "source": 3
+    }
+  ],
+  "sources": [
+    {
+      "title": "About ULA",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/about"
+    },
+    {
+      "title": "Atlas V",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/rockets/atlas-v"
+    },
+    {
+      "title": "Vulcan",
+      "publisher": "United Launch Alliance",
+      "url": "https://www.ulalaunch.com/rockets/vulcan-centaur"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

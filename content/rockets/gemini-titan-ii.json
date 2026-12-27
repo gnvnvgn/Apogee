@@ -1,0 +1,47 @@
+{
+  "id": "gemini-titan-ii",
+  "kind": "rocket",
+  "name": "Gemini-Titan II",
+  "summary": "Gemini-Titan II is the rocket that carried pairs of NASA astronauts into orbit in the 1960s.",
+  "explanation": [
+    "NASA needed practice before it could go to the Moon. The Gemini project gave it that practice, in a spacecraft with two seats. To launch it, NASA had the Titan II changed, a missile of the US Air Force. With Gemini on top it was 32.9 metres tall.",
+    "The first test, without a crew, was on 8 April 1964. The rocket had two [[stage|stages]]. After five and a half minutes the spacecraft was in [[orbit]].",
+    "In total there were 12 Gemini missions, and 10 of them carried astronauts. The last flew in November 1966. NASA says they showed all the techniques that the Apollo flights to the Moon needed."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "108 ft (32.9 m)",
+      "source": 1
+    },
+    {
+      "label": "First launch",
+      "value": "8 April 1964",
+      "source": 2
+    },
+    {
+      "label": "Stages",
+      "value": "2",
+      "source": 2
+    },
+    {
+      "label": "Gemini missions",
+      "value": "12, of which 10 with a crew",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rocket Garden",
+      "publisher": "Kennedy Space Center Visitor Complex",
+      "url": "https://www.kennedyspacecenter.com/blog/rocket-garden"
+    },
+    {
+      "title": "60 years ago: Gemini 1",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/60-years-ago-gemini-1-flies-a-successful-uncrewed-test-flight"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-26"
+}

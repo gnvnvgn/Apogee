@@ -1,0 +1,43 @@
+{
+  "id": "gps",
+  "kind": "satellite",
+  "name": "GPS satellites",
+  "satelliteCategory": "gps",
+  "summary": "GPS satellites send signals that let your phone work out where it is.",
+  "explanation": [
+    "GPS is short for Global Positioning System. The United States runs it, for civilian as well as military users. At least 24 satellites are kept working, and the US Space Force normally flies more as spares.",
+    "Each satellite keeps sending out radio signals. Your phone listens to several at once and uses them to work out its position. The satellites are spread out so that at least four are in view from almost anywhere on Earth.",
+    "They circle about 20,200 kilometres up, in [[medium-earth-orbit|medium Earth orbit]]. That is far higher than the [[iss|International Space Station]]. Each one goes around Earth twice a day."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "about 20,200 km",
+      "source": 1
+    },
+    {
+      "label": "Laps of Earth",
+      "value": "2 a day",
+      "source": 1
+    },
+    {
+      "label": "Working satellites",
+      "value": "at least 24, 95% of the time",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "GPS space segment",
+      "publisher": "GPS.gov",
+      "url": "https://www.gps.gov/space-segment"
+    },
+    {
+      "title": "What is a satellite?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}

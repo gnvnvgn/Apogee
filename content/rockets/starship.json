@@ -1,0 +1,48 @@
+{
+  "id": "starship",
+  "kind": "rocket",
+  "name": "Starship",
+  "launchLibraryIds": [522],
+  "summary": "Starship is SpaceX's largest rocket, designed so that every part can be used again.",
+  "explanation": [
+    "Starship is really two vehicles. The lower one is a [[booster]] called Super Heavy, with 33 engines. The upper one, also called Starship, is the spacecraft. Together they are 124 metres tall. That is 13 metres taller than the [[saturn-v|Saturn V]] Moon rocket.",
+    "SpaceX wants to reuse both parts. Super Heavy is designed to fly back to the launch site and be caught by the launch tower. In this form the rocket is meant to lift more than 100 tonnes into [[orbit]].",
+    "These are SpaceX's design goals. Its page says Starship is being designed for flights to Earth orbit, the Moon and Mars, with both crew and cargo."
+  ],
+  "facts": [
+    {
+      "label": "Height",
+      "value": "124 m",
+      "source": 1
+    },
+    {
+      "label": "Width",
+      "value": "9 m",
+      "source": 1
+    },
+    {
+      "label": "Engines at lift-off",
+      "value": "33",
+      "source": 1
+    },
+    {
+      "label": "To orbit",
+      "value": "more than 100 tonnes (design goal)",
+      "source": 1
+    }
+  ],
+  "sources": [
+    {
+      "title": "Starship",
+      "publisher": "SpaceX",
+      "url": "https://www.spacex.com/vehicles/starship/"
+    },
+    {
+      "title": "What was the Saturn V?",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/"
+    }
+  ],
+  "reviewed": true,
+  "reviewedOn": "2026-12-25"
+}
