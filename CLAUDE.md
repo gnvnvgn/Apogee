@@ -48,6 +48,13 @@ Aim for an editorial, mission-control feel: confident type, a clear grid, real d
 - Every rocket, provider, mission or other name on a screen is a `<Term>`, or a `<LiveTerm>` when it comes from live data. See `content/README.md`.
 - First deep dives: Saturn V, Space Shuttle, Falcon 9.
 
+## On a new computer
+
+- GitHub (`gnvnvgn/Apogee`, branch `main`) is the only copy that travels. A Claude account does not carry project files along.
+- First time: check that Node.js 24.15 or later is there, run `npm ci`, then start `apogee` from `.claude/launch.json`. No API key is needed.
+- Start of a session: `git fetch`, and pull if `main` is behind and there are no local changes. End of a session: remind the owner that work that is not pushed stays on that computer.
+- Before a first commit there, set a GitHub `noreply` address as `user.email` for this repository. The repository is public.
+
 ## Way of working
 
 - Phases run in order: 0 setup, 1 inspiration, 2 art direction, 3 data, 4 content, 5 screens. Meet each exit check before the next phase.

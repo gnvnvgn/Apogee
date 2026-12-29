@@ -4,14 +4,19 @@ A free, public guide to rockets, launches, satellites and space telescopes, in p
 
 ## Run it on your computer
 
-You need [Node.js](https://nodejs.org) 24.15 or later.
+**Windows, without typing:** choose **Code > Download ZIP** on GitHub, unpack it in a short folder such as Documents, and double-click `start.cmd`. It offers to install Node.js if you do not have it, installs the packages once, and opens the site in your browser.
+
+**With Claude Code:** open an empty folder and ask: "Clone https://github.com/gnvnvgn/Apogee and run the website."
+
+**By hand, on any system**, with [Node.js](https://nodejs.org) 24.15 or later:
 
 ```
-npm install
-npm run dev
+git clone https://github.com/gnvnvgn/Apogee.git
+cd Apogee
+node scripts/start.mjs
 ```
 
-Then open http://localhost:3000. No account or API key is needed. The first visit to a live page downloads its data and can take a few seconds.
+The site runs at http://localhost:3000, or at the next free port. No account or API key is needed. The first visit to a live page downloads its data and can take a few seconds.
 
 Settings are optional: copy `.env.example` to `.env.local` to change them. Never commit `.env.local`.
 

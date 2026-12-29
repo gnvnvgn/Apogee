@@ -332,3 +332,9 @@ The user asked for the Roman page, and for a glossary and a launch list in the s
 - **The smallest paid plan is enough.** With 12 visitors at a time asking for pages, films and maps as fast as they could, the server stayed under 270 MB of the 512 MB.
 - **One server only.** A disk belongs to one server, so the site cannot be spread over several, and it is away for a moment during an update.
 - **No downloads during a build.** `/api/sky` waits for a real visitor. Before, a first build cut its downloads short and blocked them for 15 minutes.
+
+## 43. The same site on every computer (28 December 2026)
+
+- **GitHub carries the project.** A Claude account does not copy files between computers. `CLAUDE.md` tells Claude how to set up a new one.
+- **One file to double-click.** `start.cmd` checks for Node.js and asks before installing it. The rest is in `scripts/start.mjs`, which also works on a Mac and Linux.
+- **It runs the development server.** That starts without a build and always shows the current files. A page takes a moment longer the first time.
